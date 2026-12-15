@@ -1,0 +1,141 @@
+# Soru–cevap çalışması. Sorular ünite metninden kurulmuştur; cevaplar ünite metnindeki bilgilerdir.
+[Soru–cevap çalışması]
+? Fetva, istiftâ, müsteftî, iftâ, müftî, müftâ-bih, âdâbü'l-müftî ve alâmâtü'l-iftâ kavramlarını tanımlayınız.
+> 1: Fetva ve Temel Kavramlar
+= Fetva: Fakih bir kişinin sorulan fıkhî bir meseleye yazılı veya sözlü olarak verdiği cevap, ortaya koyduğu hüküm.
+= İstiftâ: Fıkhî bir meselenin hükmünü fetvaya yetkili kişilerden sormak; müsteftî soran kişidir (sâil).
+= İftâ: Meselenin hükmünü sözlü veya yazılı olarak cevaplandırmak; müftî verdiği fetva ile hükmü açıklayandır (mucîb).
+= Müftâ-bih: Bir hadise hakkındaki görüşlerden fetva için tercih edilen.
+= Âdâbü'l-müftî: Müftünün fetva verirken, müsteftînin fetva isterken riayet etmeleri gereken usul ve kaideler (âdâbü'l-fetvâ, resmü'l-müftî).
+= Alâmâtü'l-iftâ: Muhtelif görüşlerden hangisinin fetvaya daha elverişli olduğunu gösteren tabirler ("Bununla fetva verilir, fetva bunun üzerinedir, sahih olan budur" gibi).
+? Fetva ile kazâ arasındaki temel farkları maddeler halinde yazınız.
+> 1: Fetva ve Kazâ (Yargı) Arasındaki Farklar
+> 10: Fetva ile Kazâ Arasındaki Temel Farklar
+= Bağlayıcılık: Fetva istişârîdir, bağlayıcılığı dinî ve vicdanîdir; kazâ bağlayıcıdır ve devlet gücüyle icra edilir.
+= Genellik: Fetva geneldir, herkesi ilgilendirir (deniz suyu hadisi); kazâ ferdîdir, yalnız davanın taraflarını bağlar.
+= Kapsam: Fetva ibadetler dahil bütün şer'î hükümleri kapsar; kazâ yalnız yargılama ve kanunlaştırma konusu olabilen hadiselerde geçerlidir.
+= Yetki: Kazâ devletin hakkıdır, görev verilmeyen müctehid hüküm veremez; iftâ ilmî bir yetenektir, ehil her müslüman fetva verebilir.
+= Yönü: Fetva meselenin dinî (vicdanî), kazâ hukukî yönünü ilgilendirir; müftü Kur'an ve Sünnet'e, hâkim ayrıca şahitlik ve ikrar gibi hüccetlere bağlıdır.
+? Fetva emini kimdir ve görevleri nelerdir?
+> 1: Fetva Emini
+= Fetva emini, Fetvâhâne'nin başında bulunan, şeyhülislama yöneltilen şer'î meselelerin fetvalarını hazırlamak veya hazırlatmak ve şer'iyye mahkemelerinin ilâmlarını tetkik etmekle mükellef kimsedir.
+= Görevleri: Fetvahâne'nin genel idaresi, mahkeme kararlarını denetleyip onaylamak, şeyhülislâm ile alt kurullar arasında köprü olmak ve personel atamalarında görüş bildirmek.
+= Osmanlı'da 124 şeyhülislâma karşılık 69 fetva emini tespit edilmiştir; bazıları (Atâullah Mehmed Efendi gibi) şeyhülislâm olmuştur.
+? Sahâbe döneminde fetvanın durumunu ve sahâbî fakihlerin gruplarını anlatınız.
+> 1: Fetva Tarihi: Sahâbe Dönemi
+= Hadis rivayet edenlerin hepsi hüküm çıkaramazdı; fetva ehli fakihlerin sayısı 150 civarındadır.
+= Birinci grupta yedi sahâbî (Hz. Ömer, Hz. Ali, İbn Mes'ûd, İbn Ömer, İbn Abbas, Zeyd b. Sâbit, Hz. Âişe) vardır; her birinin fetvaları büyük bir cilt eder.
+= İkinci grup yirmi civarıdır (Hz. Ebû Bekir, Hz. Osman, Enes b. Mâlik, Ebû Hüreyre); üçüncü grupta 120 kadar sahâbî vardır ve fetvalarının tamamı bir cilde sığar.
+= Hz. Ebû Bekir ve Hz. Ömer şûra ictihadı yaptırmış, Hz. Ömer ashabın Medine'den ayrılmasını yasaklamış; Hz. Osman izin verince 2000 kadar sahâbî Kûfe, Basra, Dımaşk gibi şehirlere yerleşmiştir.
+? Din İşleri Yüksek Kurulu'nun fetva stratejisini ve yöntemini değerlendiriniz.
+> 1: Din İşleri Yüksek Kurulu'nun Fetva Siyaseti
+= Kurul birliği koruyan bir üslup kullanmış, siyasetten uzak durmuş; ahvâl-i şahsiyye ve muamelât sorularını mahkemeye tevdi etmiş, bunlara resmî olmayan şifahî cevaplar vermiştir.
+= Ehl-i Sünnet ve özellikle Hanefî çizgiye bağlı kalmış; illet değiştiğinde veya hükmün dayanağı isabetsiz çıktığında diğer mezheplere başvurmuştur.
+= Güncel olmayan meselelerde fukahanın görüşlerini nakletmiş, güncel meselelerde (organ nakli gibi) içtihat yapmış; ancak muayyen bir içtihat usulü belirlememiştir.
+? Heyet içtihadının günümüzdeki önemini ve fıkıh meclislerine dair endişeleri yazınız.
+> 1: Heyet İçtihadı ve Fıkıh Meclisleri
+= Heyet içtihadı, bir grup müctehidin şer'î-zannî hükmü elde etmek için birlikte gayretidir; bütün fakihleri toplamadığı için usûlî icmâ sayılmaz.
+= Günümüzde meselelerin mahiyetini tespit etmek zorlaşmış, uzmanlara danışmak zaruret haline gelmiştir; İbn Bâz'ın barış fetvası vakıa tespitindeki hataya örnektir.
+= Medyadaki dağınık fetvalar karşısında halkı başıboşluktan kurtarır, bütün dünya müslümanlarını ilgilendiren meselelerde ciddiyete uygun düşer, İslâm birliğine katkı sağlar.
+= Endişeler: üyelerin ehliyeti ve seçimi, şerh düşme hakkı, kararı okumadan imza, meclislerin bağımsızlığı ve birbiriyle iletişimi.
+? İbn Kemal'in tabakâtü'l-fukahâ tasnifini örnekleriyle yazınız.
+> 2: Yedi Tabaka: Toplu Bakış
+= 1. Şeriatta müctehidler: dört imam gibi usul ve fürûda kimseyi taklit etmeyenler.
+= 2. Mezhepte müctehidler: Ebû Yûsuf, İmam Muhammed; usulde imama tâbi, fürûda muhalefet edebilirler.
+= 3. Mesâilde müctehidler: Hassâf, Tahâvî, Kerhî, Halvânî, Serahsî, Pezdevî, Kādîhân; rivayet bulunmayan meselelerde ictihad ederler.
+= 4. Ashâbü't-tahrîc: Râzî (Cessâs); mücmel sözleri açıklarlar.
+= 5. Ashâbü't-tercîh: Kudûrî, Merğînânî; rivayetleri "evlâ, esah" diye tercih ederler.
+= 6. Ashâbü't-temyîz: Kenz, Muhtâr, Vikāye ve Mecma' sahipleri; kuvvetli ve zayıfı ayırırlar.
+= 7. Sırf mukallidler: hiçbirini ayırt edemeyen "gece oduncusu" gibi olanlar.
+? İbn Kemal'in tasnifine yöneltilen eleştirileri yazınız.
+> 2: Tasnife Yöneltilen Eleştiriler
+= Tasnifi Mercânî (Nâzûratü'l-hak), Leknevî (Umdetü'r-ri'âye) ve Kevserî (Hüsnü't-tekāzî) eleştirmiştir.
+= 2. tabakadakiler mutlak müctehid sayılmalıdır; Leknevî'ye göre İmameyn usulde de muhalefet ettiği için mutlak müctehiddir.
+= 3. ile 4., 4. ile 5. ve 5. ile 6. tabakalar arasındaki farklar belirsizdir; 4. ve 5. tabakanın birleştirilmesi gerekir.
+= 7. tabakadakilerin fıkıh bilgisi olmadığı için tabaka sayılmamaları gerekir.
+? Fetvada muteber olmayan kaynakların özelliklerini örnekleriyle yazınız.
+> 3: Kaynak Olarak Kullanılmayacak Eserler
+= Aşırı kısalık: Haskefî'nin ed-Dürrü'l-muhtâr'ı, İbn Nüceym'in el-Eşbâh'ı.
+= Yazarın durumunun bilinmemesi: Kuhistânî'nin Câmiu'r-rumûz'u, Molla Miskîn'in Kenz şerhi.
+= Zayıf rivayetleri toplama: Zâhidî'nin el-Kunye'si.
+= Nüshanın nadir ve hatalı olması: Aynî'nin el-Binâye'si, Ebü'l-Leys'in Nevâzil'i.
+= Nispetin şüpheli olması: Ebû Yûsuf'a nispet edilen el-Mehâric ve'l-hiyel.
+= Fıkıh dışı olma: Umdetü'l-kārî, Mebâriku'l-ezhâr, Mirkātü'l-mefâtîh.
+? Mercûh görüşle fetvanın hükmünü ve istisnalarını örnekleriyle açıklayınız.
+> 3: Mercûh Görüşle Amel
+= Asıl olan râcih görüşle fetva vermektir; mercûh görüşle fetva cehalet ve icmâya muhalefettir, oyun amaçlı yapılması fısktır.
+= İstisna gerekçeleri zaruret, maslahat, örfün değişmesi ve fesâdü'z-zamândır.
+= Örnekler: Ebû Yûsuf'un ihtilamda imsak görüşü zaruret halinde; Ebüssuûd'un İmam Muhammed'in "velisiz nikâh olmaz" görüşünü esas alması; mefkûdun eşi için Mâlikîlerin dört yıllık bekleme süresi; Merğînânî'nin yaradan sızan sıvı içtihadının özür sahiplerine uygulanması.
+? Hanefî mezhebinde meselelerin üç tabakasını ve bu tabakalardaki eserleri yazınız.
+> 4: Hanefî Literatüründe Rivayet ve Eser Tabakaları
+= Zâhirü'r-rivâye: İmam Muhammed'den mütevâtir veya meşhur yolla gelen altı kitap: el-Asl (el-Mebsût), ez-Ziyâdât, el-Câmiu's-sağîr, el-Câmiu'l-kebîr, es-Siyerü's-sağîr, es-Siyerü'l-kebîr.
+= Nâdirü'r-rivâye: Keysâniyyât, Hârûniyyât, Cürcâniyyât, Rakkıyyât; Hasan b. Ziyâd'ın el-Mücerred'i, Ebû Yûsuf'un el-Emâlî'si ve münferit rivayetler.
+= Vâkıât ve nevâzil: Müteahhirînin rivayet bulunmayan meselelerdeki istinbatları; ilk derleme Ebü'l-Leys es-Semerkandî'nin Kitâbü'n-Nevâzil'idir.
+? el-Câmiu's-sağîr ve es-Siyerü'l-kebîr'in telif sebeplerini yazınız.
+> 4: Birinci Tabaka: Zâhirü'r-Rivâye (Mesâilü'l-Usûl)
+= el-Câmiu's-sağîr: Ebû Yûsuf, kendisinin Ebû Hanîfe'den yaptığı rivayetleri bir kitapta toplamasını İmam Muhammed'den istemiş; Muhammed toplayıp arz etmiş, Ebû Yûsuf kitabı çok beğenip yanından ayırmamıştır.
+= es-Siyerü'l-kebîr: Evzâî es-Siyerü's-sağîr'i görünce Iraklıların siyerden anlamadığını söylemiş; bu söz İmam Muhammed'e ulaşınca başka bir şeyle meşgul olmadan es-Siyerü'l-kebîr'i yazmış, Evzâî de kitabı görünce hayran kalmıştır.
+? Şâfiî mezhebinde mezhep içi kaynak hiyerarşisini açıklayınız.
+> 4: Şâfiî Mezhebi: Şeyhayn Arasındaki Hiyerarşi
+> 4: Şâfiî Mezhebi: Müteahhirûn Hiyerarşisi
+= Şeyhayn'dan (Râfiî ve Nevevî) önceki kitaplara, mezhebin görüşü olduğuna dair zann-ı galib oluşmadıkça güvenilmez.
+= Râfiî ve Nevevî ittifak ederse mezhebin görüşü odur; ihtilafta Nevevî tercih edilir; ikisi de görüş bildirmemişse Sübkî gibi sonrakilere bakılır.
+= Nevevî'nin kitapları arasında sıra et-Tahkîk, el-Mecmû', et-Tenkîh, er-Ravda, el-Minhâc... şeklindedir.
+= Minhâc'ın iki mu'temed şerhi: Mısır'da Remlî'nin Nihâyetü'l-muhtâc'ı, Hicaz, Yemen ve Şam'da İbn Hacer'in Tuhfetü'l-muhtâc'ı.
+? "Hadis sahih ise mezhebim odur" sözünü fetva usulü açısından değerlendiriniz.
+> 5: Hanefî Mezhebi Örneği
+> 5: Şâfiî Mezhebi Örneği
+= Bu söz mezhep taassubunu reddeder, sünneti merkeze koyar ve ilmî tevazuyu gösterir.
+= Ancak bununla amel, muhkem ve mensûhu bilen müctehidlere mahsustur; avamın bir âlimi taklit etmesi zorunludur.
+= Sahih hadisle amel için istinbata yakın ilmî altyapı, imamın hadisi bilmediğine dair zann-ı galib ve hadisin mensûh ya da tevil edilmiş olmadığının tespiti gerekir.
+= İbn Âbidîn bu ilkeyi "mezhepte bulunan bir görüşe muvafık olduğu zaman" kaydıyla anlar; Nevevî de bunu yüksek dereceli müctehidler için teknik bir ruhsat sayar.
+? Müftînin mezhep dışına çıkmasını gerektiren sebepleri örnekleriyle yazınız.
+> 5: Mezhep Dışına Çıkmayı Gerektiren Sebepler
+= Mezhebin delilinin olmaması veya zayıflığı; mezhebin deliline muhalif daha kuvvetli delil (at zekâtı); hükmün tarihsel-siyasî arka planı (velâü'l-muvâlât, ikinci cemaat).
+= Maslahata değil mefsedete götürmesi (nikâhta iki şahit); toplumsal ihtiyacı karşılayamaması (üç talak); mezhepte görüş bulunmaması; yaşamayan örf (görme muhayyerliği, sağlık harcamaları).
+= Zaruret ve mübrem ihtiyaç (şarta bağlı talak); yanlış bilgiye dayanma (hamileliğin süresi, hamrın sirkeye dönüşmesi); kitlesel zorluk (hac menâsiki); devlet başkanının emri.
+? Tahrîci tanımlayınız ve gerekçesi ile delilini bilmeden tahrîc yapılıp yapılamayacağını açıklayınız.
+> 6: Tahrîc Metodolojisi ve İllet Bilgisi Zarureti
+> 6: Sonuç ve Değerlendirme
+= Tahrîc, hakkında nass veya imamdan sarih rivayet bulunmayan meselenin hükmünü imamın diğer görüşlerinden, usulünden veya illetlerinden hareketle ortaya çıkarmaktır.
+= Temel vasıtası kıyastır; imamın hükmüne dayanak olan illeti bilmeyen biri hükmü başka meseleye taşıyamaz. Delili bilmeyenin işlemi tahrîc değil, zannî bir benzetme veya hatalı kıyastır.
+= Mukallid bir âlimin ise delilini bilmese de mezhebin muteber kaynaklarında tercih edilmiş görüşleri nakletmesi, nakil faaliyeti olarak caiz görülmüştür.
+? Ebû Hanîfe'nin "Neye dayanarak söylediğimizi bilmedikçe bizim görüşümüzle fetva vermek sahih değildir" sözünün anlamını açıklayınız.
+> 6: Ebû Hanîfe'nin "Delilimizi Bilmedikçe" Sözünün Anlamı
+= İlk akla gelen mana, imamın delilini bilmeden onun görüşüyle fetva vermemektir; bu müctehid müftîye mahsustur ve uzak bir ihtimaldir.
+= Daha uygun mana, imamın usulünden tahrîc ve istinbat yoluyla fetva vermektir.
+= Söz mezhepte müctehidin istinbat ve tahrîc yoluyla verdiği fetvalara yorulur; 3., 4. ve 5. tabakalar bu gruba girer, diğerleri nakille yetinir.
+? Hanefî mezhebinde imamlar ihtilaf ettiğinde rivayetler arasında tertibi açıklayınız.
+> 7: Rivayetler Arasında Tertip
+= Önce Ebû Hanîfe'nin görüşü, o yoksa Ebû Yûsuf'un, o da yoksa İmam Muhammed'in, sonra Züfer ve Hasan b. Ziyâd'ın görüşü alınır.
+= İmam bir tarafta, Sâhibeyn diğer tarafta ise üç görüş vardır: mutlak olarak İmam'ın görüşü, mutlak muhayyerlik, müctehid–mukallid ayrımı; en sahihi üçüncüsüdür (Kādîhân).
+= İmameyn ancak bir gerekçeyle tercih edilir: İmam'ın delilinin zayıflığı, zaruret ve teâmül, zaman ve örfün değişmesi (şahitlerin tezkiyesi örneği).
+? Alâmâtü'l-iftâyı tanımlayınız ve lafızlar arasındaki üstünlüğü açıklayınız.
+> 8: Alâmâtü'l-İftâ
+> 8: Lafızlar Arasındaki Üstünlük
+= Alâmâtü'l-iftâ, görüşlerden hangisinin fetvaya daha uygun olduğunu gösteren tabirlerdir: aleyhi'l-fetvâ, bihî yüftâ, bihî ne'huzu, aleyhi'l-i'timâd, hüve's-sahîh, hüve'l-esah vb.
+= "Aleyhi amelü'l-ümme" ve "aleyhi'l-icmâ" en kuvvetlidir; fetva kelimesi geçenler geçmeyenlerden, hasr ifade edenler etmeyenlerden kuvvetlidir.
+= "Bihî yüftâ" "el-fetvâ aleyhi"den, "el-ahvat" "el-ihtiyât"tan üstündür; sahîh–esah konusunda bir görüşe göre sahîh, cumhura göre esah üstündür.
+? Mefhûm-ı muhâlefenin çeşitlerini örnekleriyle yazınız ve hücciyeti konusundaki görüşleri açıklayınız.
+> 9: Mefhûmü'l-Muhâlefe ve Çeşitleri
+> 9: Mefhûm-ı Muhâlifin Hüccet Sayılıp Sayılmayacağı
+= Sıfat (sâime olan davardan zekât), şart (hamile iseler nafakalarını verin), gāye (fecre kadar yiyin), aded (yüz değnek), lakab (koyunlarda zekât vardır).
+= Cumhura göre nasslarda da hüccettir; Şâfiîler lakab dışındakilere itibar eder.
+= Hanefîlere göre Şâriin kelâmında hüccet değildir, çünkü Şâriin bütün maksatları kuşatılamaz; insanların sözlerinde ise (lakab hariç) itibar edilir.
+? Örfün değişmesiyle hükümlerin değişmesini örnekleriyle açıklayınız; genel ve özel örfün hükmünü yazınız.
+> 9: Örfün Değişmesiyle Hükümlerin Değişmesi
+> 9: Örfün Kısımları ve Hükmü
+= Mezhep imamlarının kendi zamanlarının örfüne göre verdiği hükümler zamanın değişmesiyle değişir; bu mezhep dışına çıkmak değildir, çünkü imam o zamanda yaşasaydı aynı hükmü verirdi.
+= Örnekler: Kur'an talimi için isti'câr, sultan dışındakilerin ikrahı, vergi memurunun ve ecîr-i müşterekin tazmini, zâhir adaletle yetinmeme; günümüzde başı açık gezmek, garanti şartlı satış, elektronik kabz.
+= Genel örf genel hüküm doğurur, nassı ve kıyası tahsis edebilir ama nassı terk ettiremez; özel örf yalnız kendi ehlini bağlar, tahsis edemez.
+? Diyânî–kazâî hüküm ayrımının dayanağını ve bu ayrımı ortaya çıkaran esasları yazınız.
+> 10: Ayrımın Dayanağı
+> 10: Diyânî–Kazâî Hüküm Ayrımını Ortaya Çıkaran Esaslar
+= Dayanak: "Ben de bir beşerim... zâhir delillere istinaden kime kardeşinin hakkını vermiş olursam ona cehennemden bir ateş parçası vermiş olurum" hadisi.
+= Hadisin ahkâmı: hâkim zâhire göre hükmeder; kazâî hüküm helali haram, haramı helal kılmaz; diyâneten geçersiz olsa da kazâî hüküm geçerlidir; haksız taraf kazâî hükme göre hareket etmemelidir.
+= Esaslar: fiillerin murakabesi, zâhir–bâtın ayrımı, Allah hakkı–kul hakkı ayrımı, hukukî müeyyide, hakkın istîfâsı.
+? İftâ vesikasının bölümlerini yazınız.
+> 11: İftâ Vesikası
+> 11: Bir Fetva Örneği
+= Dua ve münâcât; soru başlangıcı; soru; rica ve istirham ("beyan buyurulup musâb oluna"); "Allāhü a'lem" ibaresi; cevap (el-cevâb); fetvayı verenin ismi; tevazu ifadesi ("el-fakīr, el-hakīr"); Allah'tan af dileği ("ufiye anh"); fetvanın dayandığı kaynak.
+= Ebüssuûd'un mest fetvasında bu bölümlerin hepsi görülür; Osmanlı fetvalarında "Allāhü a'lem" çoğunlukla "el-Cevâb"dan sonra yazılır.

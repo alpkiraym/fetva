@@ -1,0 +1,553 @@
+# El ile hazırlanmış sorular. Biçim: ? ünite | soru / + doğru / - çeldirici / = açıklama
+? 1 | "Fetva" kelimesi hangi kökten türemiştir ve sözlükte ne demektir?
++ "Yiğit, delikanlı" anlamındaki fetâ kökünden; güçlükleri çözen kuvvetli cevap
+- "Sormak" anlamındaki suâl kökünden; sorulan soru
+- "Açmak" anlamındaki feth kökünden; hükmü açan kapı
+- "Hükmetmek" anlamındaki kazâ kökünden; bağlayıcı karar
+= Fetva "yiğit, delikanlı" anlamındaki fetâ kökünden türer; sözlükte "bir olayın hükmünü açıklayan, güçlükleri çözen kuvvetli cevap" demektir.
+? 1 | Fıkhî bir meselenin hükmünü fetvaya yetkili kişilerden sormaya ne ad verilir?
++ İstiftâ
+- İftâ
+- Müftâ-bih
+- Alâmâtü'l-iftâ
+= Sormaya istiftâ (suâl), soran kişiye müsteftî (sâil), cevaplamaya iftâ, cevaplayana müftî (mucîb) denir.
+? 1 | İslâm âlimlerinin genel kabulüne göre müftünün fetvası nasıl nitelendirilir?
++ Şer'-i münzel olan Kitap ve Sünnet'in açıklaması olan şer'-i müevvel
+- Bağlayıcı bir kazâî hüküm
+- Kitap ve Sünnet'le eşit değerde yeni bir şer'
+- Sadece bir kişisel kanaat
+= Müftünün fetvası "şer'-i müevvel"dir ve "şer'-i münzel" olan Kitap ve Sünnet'in açıklamasıdır.
+? 1 | Abdurrahman b. Ebû Leylâ'nın 120 sahâbîye dair anlattığı hadise neyi gösterir?
++ Sahâbenin fetva vermekten çekinip soruyu birbirine havale ettiğini
+- Sahâbenin her soruya hemen cevap verdiğini
+- Sahâbenin yalnız Hz. Ömer'e fetva verme izni tanıdığını
+- Sahâbe arasında fetva ehlinin 120 kişi olduğunu
+= Ona göre sahâbîlerden birine soru sorulunca diğerine, o da bir başkasına havale eder, mesele ilk sahâbîye dönerdi; bu, fetvanın ağır mesuliyetinden kaynaklanan çekingenliği gösterir.
+? 1 | Osmanlı'da ilk müftü kabul edilen ve ilk fetvahâne nüvesinin atıldığı dönemin şeyhülislâmı sırasıyla kimlerdir?
++ Molla Fenârî – Zenbilli Ali Efendi
+- Edebâli – Ebüssuûd Efendi
+- Dursun Fakih – Molla Fenârî
+- Ebüssuûd Efendi – Atâullah Mehmed Efendi
+= İlk müftünün Molla Fenârî olduğu kabul edilir; kurumsal anlamda ilk fetvahâne nüvesi Kanûnî devrinde Şeyhülislâm Zenbilli Ali Efendi döneminde atılmıştır.
+? 1 | Sahâbe döneminde fetva ehli fakihlerin sayısı ve en çok fetva veren birinci gruptaki sahâbî sayısı hangisinde doğru verilmiştir?
++ 150 civarı – 7
+- 2000 kadar – 20
+- 120 kadar – 150
+- 20 civarı – 4
+= Rivayetlerden hüküm çıkarabilen sahâbîlerin sayısı 150 civarındadır; birinci grupta yedi sahâbî (Hz. Ömer, Ali, İbn Mes'ûd, İbn Ömer, İbn Abbas, Zeyd b. Sâbit, Hz. Âişe) vardır.
+? 1 | Tâbiîn döneminde ehl-i hadîs ve ehl-i re'y ekollerinin imamları kimlerdir?
++ Saîd b. Müseyyeb – İbrâhim en-Nehaî
+- İbrâhim en-Nehaî – Saîd b. Müseyyeb
+- Mâlik b. Enes – Ebû Hanîfe
+- Zeyd b. Sâbit – Abdullah b. Mes'ûd
+= Hicazlıların (ehl-i hadîs) imamı Saîd b. Müseyyeb, Iraklıların (ehl-i re'y) imamı İbrâhim en-Nehaî idi.
+? 1 | Din İşleri Yüksek Kurulu hangi kanunla kurulmuştur?
++ 1965'te 633 sayılı kanunla
+- 1923'te Diyânet İşleri Reisliği'nin kuruluşuyla
+- 1950'de 5634 sayılı kanunla
+- 2010'da kanun değişikliğiyle
+= 1923'te Heyet-i Müşâvere, 1950'de Müşâvere ve Dinî Eserleri İnceleme Kurulu kurulmuş; 1965'te 633 sayılı kanunla Din İşleri Yüksek Kurulu oluşturulmuştur.
+? 1 | Heyet içtihadı ile icmâ arasındaki ilişki hakkında hangisi doğrudur?
++ Heyet içtihadı bütün fakihleri bir araya getirmediği için usûlî manada icmâ sayılmaz
+- Heyet içtihadı usûlî manada icmâdır
+- İcmâ heyet içtihadının bir türüdür
+- Heyet içtihadı tek kişinin muhalefetiyle bozulur
+= Usûlî manada icmâ tek kişinin muhalefetiyle bozulur; heyet içtihadı ise bütün fakihleri toplamadığı için icmâ sayılmaz.
+? 1 | Ebüssuûd Efendi'nin padişaha sunulup tasdik edilen "fetvâ-yı şerîfe"leri neden bütün kadıları bağlardı?
++ Devlet başkanının ictihadî meselelerden birini tercih etmesi halinde onunla işlem yapılacağı prensibi gereği
+- Ebüssuûd Efendi müctehid-i mutlak olduğu için
+- Fetvalar zâhirü'r-rivâyeye dayandığı için
+- Her fetva Din İşleri Yüksek Kurulu'nca onaylandığı için
+= Padişahın tasdik ettiği fetvalar, devlet başkanının ictihadî meselelerden birini tercih ettiğinde onunla işlem yapılacağı prensibi (Mecelle md. 1801) gereği bütün kadıları bağlardı.
+? 2 | İbn Kemal'in yedili tasnifinde Hassâf, Tahâvî, Kerhî, Serahsî ve Kādîhân hangi tabakadadır?
++ Mesâilde (rivayet bulunmayan meselelerde) müctehidler
+- Mezhepte müctehidler
+- Ashâbü't-tahrîc
+- Ashâbü't-temyîz
+= Bunlar usul ve fürûda imama muhalefet etmez; yalnız imamdan rivayet bulunmayan meselelerde onun usulüne göre ictihad ederler.
+? 2 | "Bu daha evlâdır, bu rivayet daha sahihtir, bu kıyasa daha uygundur" diyerek rivayetleri tercih eden tabaka hangisidir?
++ Ashâbü't-tercîh (Kudûrî, Merğînânî)
+- Ashâbü't-tahrîc (Cessâs)
+- Ashâbü't-temyîz (Kenz sahibi)
+- Mezhepte müctehidler (Ebû Yûsuf)
+= Tercih ehlinin görevi bu tür ifadelerle bazı rivayetleri diğerlerine üstün tutmaktır; Kudûrî ve Hidâye sahibi Merğînânî bu tabakadandır.
+? 2 | Kenz, Muhtâr, Vikāye ve Mecma' gibi muteber metinlerin yazarları hangi tabakada yer alır?
++ Ashâbü't-temyîz
+- Ashâbü't-tercîh
+- Mesâilde müctehidler
+- Sırf mukallidler
+= Bunlar kuvvetli, daha kuvvetli ve zayıfı, zâhir ve nâdir rivayetleri ayırt eden mukallidlerdir; merdûd görüşleri kitaplarına almazlar.
+? 2 | Kemalpaşazâde tabakâtü'l-müctehidîn'i hangi vesileyle yazmıştır?
++ Evlâd-ı evlâda yapılan vakfa kızdan olan oğulların girip girmediğine dair risalesinde yaptığı tercihin kuvvetini göstermek için
+- Kanûnî'nin emriyle fetvahâneyi düzenlemek için
+- Ebüssuûd Efendi'nin fetvalarını eleştirmek için
+- Şâfiîlerin müftî taksimine cevap vermek için
+= Yavuz Sultan Selim döneminde gündeme gelen vakıf meselesine dair risalesinin sonuna, yaptığı tercihin kuvvetini belirtmek için eklemiştir.
+? 2 | Şâfiîlerin müftî taksiminde tahrîc yoluyla fetva veren grup hangisidir?
++ Mezhepte mukayyet müctehidler (ashâbü'l-vücûh)
+- Mutlak müntesip müctehidler
+- Mezhebi iyi anlayan ve doğru nakleden fakihler
+- Müstakil müftüler
+= Şâfiîlerde müstakil müftü mutlak müctehiddir; müstakil olmayanlardan mutlak müntesip müctehid ictihadla, ashâbü'l-vücûh tahrîcle, diğer ikisi nakille fetva verir.
+? 2 | İbn Kemal'in tasnifini eleştirenler ve eserleri hangi seçenekte doğru eşleştirilmiştir?
++ Leknevî – Umdetü'r-ri'âye
+- Mercânî – Hüsnü't-tekāzî
+- Kevserî – Nâzûratü'l-hak
+- İbn Âbidîn – Umdetü'r-ri'âye
+= Mercânî Nâzûratü'l-hak'ta, Leknevî Umdetü'r-ri'âye'de, Kevserî Hüsnü't-tekāzî'de tasnifi eleştirmiştir.
+? 2 | Leknevî İmameynin (Ebû Yûsuf ve İmam Muhammed) konumu hakkında ne söyler?
++ Ebû Hanîfe'ye muhalefetleri çok olduğundan mutlak müctehid kabul edilmeleri doğrudur
+- Ashâbü't-tercîh tabakasındandırlar
+- Usulde ve fürûda Ebû Hanîfe'ye tamamen tâbidirler
+- Şâfiî'nin usulüne bağlı müntesip müctehiddirler
+= Leknevî, İmameynin usulde de muhalefet ettiklerini dikkate alarak onları mutlak müctehid saymanın doğru olduğunu söyler; Nevevî ve İbnü's-Salâh ise müntesip müctehid sayar.
+? 2 | Mukallid müftünün fakihlerin tabakalarını bilmesi neden gereklidir?
++ Farklı iki görüşü ayırt edip aralarında tercih yapabilecek basireti kazanmak için
+- Kendisi yeni bir mezhep kurabilmek için
+- Tabakât kitapları zâhirü'r-rivâyeden sayıldığı için
+- Kazâ görevi alabilmek için
+= Görüşüyle fetva verdiği kişinin tabakasını bilen müftî, birbirine zıt iki görüş arasında tercih yapabilecek kudrete sahip olur.
+? 3 | Fetvada muteber olmayan kaynak ölçütleriyle eser eşleştirmelerinden hangisi yanlıştır?
++ Fıkıh dışı olması – Zâhidî, el-Kunye
+- Aşırı kısa olması – Haskefî, ed-Dürrü'l-muhtâr
+- Nispetin şüpheli olması – el-Mehâric ve'l-hiyel
+- Nüshanın nadir ve hatalı olması – Aynî, el-Binâye
+= Zâhidî'nin el-Kunye'si fıkıh dışı değil, zayıf rivayetleri toplamasıyla bilinir; fıkıh dışı örnekler Umdetü'l-kārî, Mebâriku'l-ezhâr ve Mirkātü'l-mefâtîh'tir.
+? 3 | el-Cevhere sahibinin Kur'an okuma karşılığında ücretle kiralama hakkındaki nakliyle ilgili hangisi doğrudur?
++ Sırf tilavet için isti'câr müftâ-bih değildir; zaruretle caiz görülen Kur'an talimidir
+- Sırf tilavet için isti'câr üç imama göre caizdir
+- İbadetlerde isti'câr mutlak olarak caizdir
+- Müteahhirîn tilaveti de talimle aynı tutmuştur
+= Üç imama göre ibadetlerde isti'câr bâtıldır; müteahhirîn devlet hazinesinden ödenek kesilince zaruretten dolayı yalnız Kur'an talimi için cevaz vermiştir.
+? 3 | Helak iddiasıyla rehnin tazmininde "delil yoksa tazmin, delil varsa tazmin yok" görüşü kime aittir?
++ İmam Mâlik
+- Ebû Hanîfe
+- İmam Şâfiî
+- İmam Muhammed
+= Bu İmam Mâlik'in görüşüdür; Hanefîlere göre delil olsun olmasın rehnin kıymeti ile borçtan az olanı kadar tazmin edilir.
+? 3 | Ebüssuûd Efendi fesâdü'z-zamân gerekçesiyle hangi mercûh görüşü mahkemelere talimat olarak esas almıştır?
++ İmam Muhammed'in "Velisiz nikâh olmaz" görüşünü
+- Ebû Yûsuf'un ihtilamda imsak görüşünü
+- Mâlikîlerin mefkûdun eşi için dört yıl bekleme görüşünü
+- İmam Züfer'in para vakfı görüşünü
+= Ebû Hanîfe ve Ebû Yûsuf'a göre yetişkin kız velisiz evlenebilir; Ebüssuûd suistimaller sebebiyle İmam Muhammed'in mercûh görüşünü esas almış, böylece bu görüş kamu otoritesiyle müftâ-bih olmuştur.
+? 3 | Zayıf kavil ile amel konusunda Şâfiîlerin görüşü hangisidir?
++ Kişinin kendi ameli için caizdir; fetva ve kazâda caiz değildir
+- Hiçbir şekilde caiz değildir
+- Fetvada caiz, kazâda caiz değildir
+- Kazâda caiz, kişinin kendi amelinde caiz değildir
+= Şâfiîlere göre zayıf kavil kişinin şahsî ameli için caiz, fetva ve kazâda caiz değildir; Hanefîlere göre hiçbir şekilde caiz değildir (zaruret hariç).
+? 3 | Fetva ile kaynak ilişkisi bakımından hangisi doğrudur?
++ Müctehid imamlardan sonra müftülerin ana kaynağı fıkıh kitapları ve fetva mecmuaları olmuştur
+- Müftî her fıkıh kitabına aynı derecede itibar edebilir
+- Kaynak seçiminde öncelik müteahhirûn eserlerinindir
+- Tefsir ve hadis kitapları fetvanın birincil kaynağıdır
+= Fetva nasslardan ictihadla ya da mezhep birikiminden tahrîc veya nakille verilir; kaynak seçiminde öncelik mütekaddimûnundur.
+? 3 | Merğînânî'nin yaradan sürekli sızan sıvının abdesti bozmayacağı içtihadıyla ilgili hangisi doğrudur?
++ Mezhepte mercûhtur ama özür sahiplerine kolaylık için onunla amele cevaz verilmiştir
+- Mezhepte râcihtir ve herkes için müftâ-bihtir
+- İmam Şâfiî'nin görüşüdür
+- Metrûk olduğu için hiç kimse onunla amel edemez
+= Bu içtihat mercûhtur; özür sahiplerine kolaylık için onunla amel caiz görülmüş, İbn Âbidîn de cilt rahatsızlığı nedeniyle bununla amel ettiğini bildirmiştir.
+? 3 | "Sadece kitap okuyarak müftü olunmaz" ilkesi kaynaklardan faydalanma âdâbından hangisine aittir?
++ Hoca faktörü
+- Tahkik ve karşılaştırma
+- Delillendirme
+- İktisâr
+= Fıkıh ilmini yetkin bir hocadan öğrenmeden sırf kitaplara bakarak fetva vermek caiz görülmemiştir.
+? 4 | Şâfiî mezhebinde Râfiî ile Nevevî bir meselede ihtilaf ederse ne yapılır?
++ Nevevî'nin görüşü tercih edilir
+- Râfiî'nin görüşü tercih edilir
+- Müftî muhayyerdir
+- Sübkî'nin görüşü esas alınır
+= İki imam ittifak ederse mezhebin görüşü odur; ihtilaf ederlerse Nevevî tercih edilir; ikisi de görüş belirtmemişse Sübkî gibi sonrakilere bakılır.
+? 4 | Nevevî'nin kitapları arasında çelişki olduğunda en kuvvetli kabul edilen eser hangisidir?
++ et-Tahkîk
+- el-Minhâc
+- Şerhu Müslim
+- er-Ravda
+= Sıralama et-Tahkîk, el-Mecmû', et-Tenkîh, er-Ravda, el-Minhâc... şeklindedir; el-Minhâc 5. sırada olsa da mezhebin omurgasıdır.
+? 4 | Mısırlı Şâfiî âlimlerin esas aldığı Minhâc şerhi hangisidir?
++ Şemseddin er-Remlî'nin Nihâyetü'l-muhtâc'ı
+- İbn Hacer el-Heytemî'nin Tuhfetü'l-muhtâc'ı
+- Hatîb eş-Şirbînî'nin Muğni'l-muhtâc'ı
+- Nevevî'nin el-Mecmû''ü
+= Mısırlılar Remlî'yi, Hicaz, Yemen, Şam ve Kürt âlimleri İbn Hacer el-Heytemî'yi esas almıştır.
+? 4 | Aşağıdakilerden hangisi zâhirü'r-rivâye kitaplarından değildir?
++ el-Hârûniyyât
+- ez-Ziyâdât
+- es-Siyerü'l-kebîr
+- el-Câmiu's-sağîr
+= el-Hârûniyyât İmam Muhammed'in nâdirü'r-rivâye kitaplarındandır; zâhirü'r-rivâye el-Asl, ez-Ziyâdât, iki Câmi' ve iki Siyer'dir.
+? 4 | İmam Muhammed'in "sağîr" ve "kebîr" diye anılan eserleri arasındaki fark nedir?
++ Sağîrler Ebû Yûsuf'a arz edilmiştir, kebîrler arz edilmemiştir
+- Sağîrler nâdirü'r-rivâye, kebîrler zâhirü'r-rivâyedir
+- Sağîrler son yazılanlar, kebîrler ilk yazılanlardır
+- Sağîrlerde delil vardır, kebîrlerde yoktur
+= "Sağîr" teliflerin tamamı Ebû Yûsuf ile Muhammed'in ittifak ettiği rivayetleri içerir ve Ebû Yûsuf'a arz edilmiştir; "kebîr"ler arz edilmemiştir.
+? 4 | İmam Muhammed'in fıkıhta en son yazdığı ve Evzâî'nin eleştirisi üzerine telif ettiği eser hangisidir?
++ es-Siyerü'l-kebîr
+- el-Asl
+- el-Câmiu'l-kebîr
+- er-Rakkıyyât
+= Evzâî Iraklıların siyerden anlamadığını söyleyince İmam Muhammed es-Siyerü'l-kebîr'i yazmıştır; bu onun son eseridir ve ona devletler hukukunun kurucusu unvanını kazandırmıştır.
+? 4 | Zâhirü'r-rivâyedeki altı kitabı el-Kâfî'de toplayan ve el-Kâfî'yi 30 cilt halinde şerh eden âlimler sırasıyla kimlerdir?
++ Hâkim eş-Şehîd – Şemsüleimme es-Serahsî
+- Serahsî – Hâkim eş-Şehîd
+- Ebü'l-Leys es-Semerkandî – Kādîhân
+- Halvânî – Hâherzâde
+= Hâkim eş-Şehîd altı kitabı el-Kâfî'de toplamış, Serahsî de bunu Özkent hapishanesinde iken 30 ciltlik el-Mebsût olarak şerh etmiştir.
+? 4 | Hanefî fetâvâ / nevâzil literatüründe bize ulaşan ilk derleme hangisidir?
++ Ebü'l-Leys es-Semerkandî'nin Kitâbü'n-Nevâzil'i
+- Fetâvâ Kādîhân
+- Sadrüşşehîd'in el-Vâkıât'ı
+- el-Fetâva'l-Hindiyye
+= Ebû Yûsuf ve Muhammed'in öğrencilerinin ve sonrakilerin fetvalarını toplayan ilk eser Ebü'l-Leys es-Semerkandî'nin Kitâbü'n-Nevâzil'idir.
+? 4 | İbn Âbidîn'e göre zâhirü'r-rivâye ile nâdirü'r-rivâyede geçen meselelerle fetva verme bakımından fark nedir?
++ Zâhirü'r-rivâyedekilerle açık tashih olmasa da fetva verilir; nâdirdekilerle ancak tashih edilmişse
+- Her ikisiyle de tashih şartı olmadan fetva verilir
+- Nâdirdekilerle tashihsiz, zâhirdekilerle tashihli fetva verilir
+- Nâdirü'r-rivâye ile hiçbir şekilde fetva verilmez
+= İbn Âbidîn zâhirü'r-rivâyede geçen meselelerle tashih beyanı olmasa da, nâdirde geçenlerle ancak tashih şartıyla fetva verileceğini söyler.
+? 4 | "İmam'dan iki rivayet vardır" ifadesi ne anlama gelir?
++ İki rivayetten hangisinin sonra olduğu bilinmemektedir
+- Rivayet usul kitapları dışında gelmiştir
+- İki rivayet de mensûhtur
+- İmam iki görüşü aynı anda benimsemiştir
+= "İki rivayet var" denmesi sonrakinin bilinmemesindendir; "ondan bir rivayettir" denince ise rivayet çoğunlukla usul kitapları dışında gelmiştir.
+? 5 | "Hadis sahih ise mezhebim odur" sözüyle amel etmek kime mahsustur?
++ Muhkem ve mensûhu bilen, mezhepte veya meselede müctehid olan kimseye
+- Hadis kitabında "sahih" ibaresini gören her müslümana
+- Sadece Arapça bilen kimseye
+- Mezhep imamının bütün öğrencilerine ve avama
+= İbn Âbidîn ve Nevevî'ye göre bu ilke, nassları değerlendirebilecek ictihad ehline mahsustur; avamın bir âlimi taklit etmesi zorunludur.
+? 5 | Bâkıllânî ve Cüveynî'ye göre ulemanın değerlendirmeye almadığı bir hadis hakkında ne söylenebilir?
++ Ya sahih değildir ya da mensûhtur
+- Mutlaka sahihtir ve hemen amel edilmelidir
+- Sadece avam için geçerlidir
+- Âhâd olduğu için delil olmaz ama sahihtir
+= Onlara göre sabit ve mensûh olmayan haber bir şekilde icmâ ehline ulaşır; ulemanın değerlendirmeye almadığı hadis ya sahih değildir ya mensûhtur.
+? 5 | "Herkesin sözü kabul de edilebilir, reddedilebilir; ancak şu kabrin sahibi müstesna" sözü hangi imama aittir?
++ İmam Mâlik
+- İmam Şâfiî
+- Ahmed b. Hanbel
+- Ebû Hanîfe
+= İmam Mâlik bu sözle mutlak otoritenin sadece Hz. Peygamber olduğunu belirtmiştir.
+? 5 | İmamdan sarih bir ifade gelmeyen, tahrîcle elde edilmiş bir hüküm için nasıl ifade kullanılmalıdır?
++ "Ebû Hanîfe'nin metodu (mezhebinin kıyası) budur"
+- "Ebû Hanîfe şöyle demiştir"
+- "Ebû Hanîfe'den iki rivayet vardır"
+- "Bu, zâhirü'r-rivâyedir"
+= Tahrîcle elde edilen hükmün mezhebe nispeti caizdir ama imamdan açık ifade yoksa "Ebû Hanîfe şöyle dedi" denmez.
+? 5 | Fahrulislâm Pezdevî'ye göre mezhepte salâbet ve taassup hakkında hangisi doğrudur?
++ Salâbet vâcip, taassup caiz değildir
+- Salâbet de taassup da caizdir
+- Salâbet caiz değil, taassup vâciptir
+- İkisi de vâciptir
+= Salâbet kişinin hak gördüğü mezhebe uygun davranmasıdır ve vâciptir; taassup diğer mezhebin imamına karşı haddi aşmaktır ve caiz değildir.
+? 5 | Ebû Yûsuf'un "Sizi at ve köle zekâtından muaf tuttum" hadisiyle Ebû Hanîfe'den ayrılması mezhep dışına çıkma sebeplerinden hangisine örnektir?
++ Mezhebinin deliline muhalif daha kuvvetli bir delil bulunması
+- Mezhepteki hükmün siyasete bağlı olması
+- Kitlesel olarak zor durumda kalınması
+- Devlet başkanının emretmesi
+= Ebû Hanîfe Hz. Ali ve Nehaî'ye dayanarak atlardan zekât alınacağını söylerken Ebû Yûsuf daha kuvvetli bulduğu hadise dayanmıştır.
+? 5 | Hacda Arafat'tan akşam ezanından önce ayrılmaya cevaz veren Şâfiî görüşünün uygulanması hangi ilkeye örnektir?
++ Kitlesel zorlukta başka mezhepte bu zorluğu gideren hükmün bulunması
+- Yaşamayan örfe göre verilmiş fetvanın değişmesi
+- Mezhebin görüşünün yanlış bilgiye dayanması
+- Metrûk görüşle fetva
+= Milyonlarca müslümanın menâsiki usulünce eda edebilmesi için Şâfiî (Arafat) ve Mâlikî (Müzdelife) görüşleri uygulanabilir.
+? 5 | 1917 Hukuk-ı Aile Kararnamesi'nde küçüklerin evlendirilmesine dair madde kimlerin içtihadına göre düzenlenmiştir?
++ İbn Şübrüme ve Ebû Bekir el-Esamm
+- Ebû Hanîfe ve İmam Muhammed
+- İmam Mâlik ve İmam Şâfiî
+- Evzâî ve Süfyân es-Sevrî
+= Bu madde dört mezhebin dışında İbn Şübrüme ile Ebû Bekir el-Esamm'ın içtihatlarına göre düzenlenmiş olup dört mezhebin dışına çıkmaya örnektir.
+? 5 | Telfik hakkında hangisi doğrudur?
++ Amelde gerçekleşir ve müftînin değil müsteftînin sorunudur
+- Müftînin her parçayı ayrı inceleyerek verdiği fetva telfiktir
+- Bütün mezheplerce teşvik edilmiştir
+- Sadece kazâda söz konusudur
+= Telfik, mukallidin bir amelin parçalarını farklı mezheplere göre eda etmesidir; müftî her parçayı bağımsız inceleyip hükme bağladığında bu ictihaddır, telfik değildir.
+? 6 | Tahrîcin temel vasıtası nedir ve tahrîc yapanın neyi bilmesi kaçınılmazdır?
++ Kıyas – imamın hükmüne dayanak olan illeti
+- İcmâ – sahâbe kavillerini
+- İstihsan – örfü
+- Nakil – imamın biyografisini
+= Tahrîcin temel vasıtası kıyastır; illeti bilmeyenin yaptığı işlem tahrîc değil, zannî bir benzetme veya hatalı kıyas olur.
+? 6 | Tahrîc vesilesiyle ortaya çıkarılan hükme ne ad verilir?
++ el-Kavlü'l-muharrec
+- Mansûs
+- Müftâ-bih
+- Mercû'un anh
+= Açıkça belirtilen asıl görüşe mansûs, tahrîcle çıkarılan hükme el-kavlü'l-muharrec denir.
+? 6 | İbnü's-Salâh'a göre mukallid müftî hakkında hangisi yanlıştır?
++ Naklettiği hükmün âyet ve hadis delilini bilmesi şarttır
+- Hakikatte müftü değil, mecazen müftüdür
+- Yaptığı iş imamının görüşünü nakil ve hikâyedir
+- Hükmün mezhep kaynaklarında sahih şekilde yer aldığını bilmesi şarttır
+= İbnü's-Salâh'a göre mukallidin delili bilmesi şart değildir; şart olan naklin sıhhatini bilmesidir.
+? 6 | Delil ve gerekçeyi bilmeden hüküm üretmeye kalkışmayı "karanlıkta yürümeye" benzeten âlim kimdir?
++ Şâtıbî
+- İbnü's-Salâh
+- İbn Âbidîn
+- Debûsî
+= Şâtıbî el-Muvâfakât'ta bu benzetmeyi yapar; ancak avamın müctehide uymasını zorunlu görür.
+? 6 | Ebû Hanîfe'nin "Neye dayanarak söylediğimizi bilmedikçe bizim görüşümüzle fetva vermek sahih değildir" sözünün daha uygun manası hangisidir?
++ İmamın usulünden tahrîc ve istinbat yoluyla fetva vermek
+- Her mukallidin vitrin vâcipliğinin delilini ezberlemesi
+- Hiç kimsenin Hanefî mezhebine göre fetva verememesi
+- Sadece zâhirü'r-rivâyeden nakil yapılabilmesi
+= İlk akla gelen mana (her hükmün delilini bilmek) uzaktır; daha uygun mana imamın usulüne göre tahrîc ve istinbattır. Bu söz 3., 4. ve 5. tabakaları kapsar.
+? 6 | Debûsî'nin zikrettiği tahrîc örneğinde Hanefîlerin dayandığı asıl kaide nedir?
++ Muktedînin namazı imamın namazına bağlıdır
+- Muktedînin namazı imamın namazından bağımsızdır
+- Sehiv secdesi muktedîye her durumda vâciptir
+- Farz kılan nafile kılana uyabilir
+= Hanefîlere göre muktedînin namazı sıhhat ve fesatta imamınkine bağlıdır; Şâfiî'ye göre bağlı değildir. Fer'î meseleler bu kaideden tahrîc edilmiştir.
+? 6 | İbn Âbidîn'e göre mukallid müftî hakkında hangisi doğrudur?
++ Kıyas ve tahrîc yapamaz, mevcut olanı nakleder
+- Müftâ-bih görüşü bilmesine gerek yoktur
+- Delilini bildiği her hükümde tahrîc yapabilir
+- Muteber kitaplardan nakil yapamaz
+= İbn Âbidîn'e göre mukallid müftî müftâ-bih görüşü bilmeli, muteber kitaplardan delilini bilmese de nakledebilir, fakat kıyas ve tahrîc yapamaz.
+? 7 | Şâfiî mezhebinde Şâfiî'nin Irak dönemindeki eski görüşüne ne ad verilir ve kural olarak hangisi tercih edilir?
++ Kavl-i kadîm; kural olarak kavl-i cedîd tercih edilir
+- Kavl-i cedîd; kural olarak kavl-i kadîm tercih edilir
+- Vecih; kural olarak vecih tercih edilir
+- Garîb; kural olarak garîb tercih edilir
+= Irak dönemi görüşlerine kavl-i kadîm, Mısır dönemi görüşlerine kavl-i cedîd denir; 20 kadar mesele dışında cedîd ile fetva verilir.
+? 7 | Şâfiî mezhebinde ashâbın mezhep usulüne dayanarak çıkardıkları ve Şâfiî'ye nispet edilmeyen hükümlere ne denir?
++ Vecih (vücûh, evcüh)
+- Kavl
+- Azhar
+- Meşhur
+= Vecihler mezhebin çerçevesi içinde kabul edilir ama Şâfiî'ye nispet edilmez.
+? 7 | Hanefî tercih kurallarına göre zevi'l-erhâm konularında kimin görüşüyle fetva verilir?
++ İmam Muhammed
+- Ebû Hanîfe
+- Ebû Yûsuf
+- Züfer
+= İbadette Ebû Hanîfe, kazâda Ebû Yûsuf, zevi'l-erhâmda İmam Muhammed'in görüşüyle fetva verilir.
+? 7 | Ebû Hanîfe ile İmam Muhammed birlikteliğine ne ad verilir?
++ Tarafeyn
+- Şeyhayn
+- İmameyn
+- Sâhibeyn
+= Ebû Hanîfe ile Ebû Yûsuf şeyhayn, Ebû Hanîfe ile Muhammed tarafeyn, Ebû Yûsuf ile Muhammed imameyn (sâhibeyn) diye anılır.
+? 7 | Ebû Hanîfe bir tarafta, ittifak eden Sâhibeyn diğer tarafta olduğunda en sahih kabul edilen ve Kādîhân'ın da benimsediği görüş hangisidir?
++ Müctehid müftî delile bakarak seçer, mukallid müftî Ebû Hanîfe'nin görüşünü alır
+- Mutlak olarak Ebû Hanîfe'nin görüşü alınır
+- Müftî mutlak olarak muhayyerdir
+- Mutlak olarak Sâhibeynin görüşü alınır
+= Üç görüşten üçüncüsü en sahihidir; müctehid ile mukallid müftî farklı değerlendirilir.
+? 7 | Meşâyihin kaç meselede İmam Züfer'in görüşünü tercih ettiği bilinmektedir?
++ On yedi
+- On bir
+- Yirmi iki
+- Yirmi
+= Meşâyih on yedi meselede Züfer'in görüşünü tercih etmiştir; tercih edilen görüşün Sâhibeyn'e ait olması şart değildir.
+? 7 | Necmeddin en-Nesefî'ye göre istihsanın kıyasa tercih edilmediği istisnaî mesele sayısı kaçtır?
++ Yirmi iki
+- On bir
+- On yedi
+- Yedi
+= İstihsan kıyasa tercih edilir; bunun istisnası on bir meseledir, Necmeddin en-Nesefî bu sayıyı yirmi ikiye çıkarmıştır.
+? 7 | "Kavâid-i külliyyeden fetva verilmez" denmesinin gerekçesi nedir?
++ Kaideler ekserîdir, küllî değildir
+- Kaideler zâhirü'r-rivâyede yer almaz
+- Kaideleri sadece kadılar kullanabilir
+- Kaideler mercûh görüşlere dayanır
+= Kaideler çoğunluk için geçerlidir, her meseleyi kapsamaz; ancak müctehid müftî bu kaidelerden fetva verebilir.
+? 7 | Mukallid müftînin fetvasını aldığı ashâb-ı tercihin iki özelliği nedir?
++ Hanefî mezhebinin görüşlerinin arındırılmasına kendilerini adamaları ve içtihat ehli olmaları
+- Mezhep kurucusu olmaları ve hadis hafızı olmaları
+- Kadılık yapmış olmaları ve fetva emini olmaları
+- Şâfiî usulünü bilmeleri ve dört metni yazmaları
+= Ashâb-ı tercih mezhebin görüşlerini arındırmaya kendini adamış ve içtihat ehli kimselerdir; mukallid müftî onların tercihini alır.
+? 8 | Alâmâtü'l-iftâ lafızlarından hangisi icmâ bildirdiği için en kuvvetli kabul edilir?
++ Aleyhi amelü'l-ümme
+- Hüve's-sahîh
+- Hüve'l-eşbeh
+- Hüve'l-ahvat
+= "Aleyhi amelü'l-ümme" ve "aleyhi'l-icmâ" fetva üzerinde icmâ bildirdiği için en kuvvetli ifadelerdir.
+? 8 | Fetva kelimesi içeren lafızlar arasında hangileri daha makbuldür?
++ "Aleyhi'l-fetvâ" gibi hasr ifade edenler
+- Hasr ifade etmeyenler
+- İsm-i tafdîl kalıbında olanlar
+- "Hüve'l-muhtâr" gibi olanlar
+= İçinde fetva kelimesi bulunan ifadelerden hasr ifade edenler etmeyenlerden daha makbuldür.
+? 8 | Bir görüşe göre "es-sahîh" diyenin görüşünün "el-esah" diyenin görüşüne tercih edilmesinin gerekçesi nedir?
++ Sahîhin karşıtı fâsittir, esahhın karşıtı ise sahîhtir
+- Sahîh lafzı Kur'an'da geçer, esah geçmez
+- Esah lafzı yalnız Şâfiîlerce kullanılır
+- Sahîh lafzı zâhirü'r-rivâyede geçer
+= "Esah" diyen diğer görüşü de sahih sayar; "sahîh" diyene göre ise diğeri fâsittir. İkisinin sahihliğinde birleştiği görüşü almak evlâdır. Cumhura göre ise esah üstündür.
+? 8 | Bir görüşün tashihi el-Hâniyye'de, diğerininki el-Bezzâziyye'de bulunursa hangisi tercih edilir?
++ Kādîhân'ın (el-Hâniyye) tashihi
+- el-Bezzâziyye'deki tashih
+- Müftî muhayyerdir
+- İkisi de bırakılır
+= Sahih görüşler arasında ihtilaf varsa daha âlim olanın tashihi tercih edilir; bu örnekte Kādîhân'ın tashihi alınır.
+? 8 | Hidâye, Bedâi' ve Mebsût gibi müdellel kitaplar râcih görüşü nasıl gösterir?
++ İmam'ın görüşünü ve delilini, diğerlerinin istidlaline cevap verecek şekilde sona bırakarak
+- Râcih görüşü her zaman ilk sırada vererek
+- Râcih görüşün yanına "aleyhi'l-fetvâ" yazarak
+- Râcih görüşü dipnotta vererek
+= Bu kitaplar İmam'ın görüşünü sona bırakır, delilini diğerlerine cevap verecek şekilde zikreder; Kādîhân ve Mülteka ise râcihi önce verir.
+? 8 | Tashih edilmiş iki görüşten birini öne çıkaran tercih ettirici sebeplerden biri değildir?
++ Görüşün daha az sayıda kitapta geçmesi
+- Görüşün zâhirü'r-rivâye olması
+- Görüşün vakıf için daha faydalı olması
+- Görüşün istihsana dayanması
+= Tercih ettirici sebepler arasında zâhirü'r-rivâye olmak, vakfa faydalı olmak, istihsana dayanmak, metinlerde bulunmak, İmam'ın görüşü olmak, çağa uygunluk ve delilin açıklığı sayılır.
+? 8 | Bir yerde mutlak olarak üç görüş zikredilmişse hangisi tercih edilmez?
++ Ortadaki görüş
+- Birinci görüş
+- Üçüncü görüş
+- Delili zikredilen görüş
+= Üç görüş zikredilirse ya birinci ya da üçüncü görüş tercihe değerdir; ortadaki tercih edilmez.
+? 8 | "Bir meselede tashih edilmiş iki görüş olduğunda müftî muhayyerdir" sözü hangi durumda geçerlidir?
++ Görüşlerden birinde tercih ettirici bir sebep bulunmadığında
+- Her durumda mutlak olarak
+- Görüşlerden biri zâhirü'r-rivâye olduğunda
+- Görüşlerden biri metinlerde geçtiğinde
+= Bu söz mutlak değildir; tashihten önce veya sonra tercih ettirici sebep bulunmadığında geçerlidir.
+? 9 | Hanefîlerdeki "delâletü'n-nass" cumhurun hangi kavramına karşılık gelir?
++ Mefhûmü'l-muvâfaka
+- Mefhûmü'l-muhâlefe
+- Delâletü'l-mantûk
+- Mefhûmü'l-lakab
+= Mefhûmü'l-muvâfaka, fahve'l-hıtâb, lahnü'l-hıtâb ve kıyâs-ı celî olarak da anılır; Hanefîlerde delâletü'n-nass karşılığıdır.
+? 9 | "Fecir ağarıncaya kadar yiyin, için" âyetinden fecirden sonra yiyip içmenin haram olduğunun anlaşılması hangi mefhuma örnektir?
++ Mefhûmü'l-gāye
+- Mefhûmü's-sıfat
+- Mefhûmü'ş-şart
+- Mefhûmü'l-aded
+= "Hattâ" kelimesi hükmün sınırını gösterir; sınırdan sonra hükmün geçerli olmadığına delâlet eden bu mefhum gāye mefhumudur.
+? 9 | Hanefîlere göre mefhûm-ı muhâlefenin hücciyeti hakkında hangisi doğrudur?
++ Şâriin kelâmında hüccet değildir, insanların sözünde hüccettir
+- Şâriin kelâmında ve insanların sözünde hüccettir
+- Hiçbir sözde hüccet değildir
+- Sadece mefhûm-ı lakab hüccettir
+= Hanefîler Şâriin sözündeki bütün maksatların kuşatılamayacağını, insanların maksatlarının ise kuşatılabileceğini söyler; bu yüzden şer'î nasslarda mefhûm-ı muhâlefeye itibar etmezler.
+? 9 | Şâfiîlere göre mefhûm-ı muhâlefe çeşitlerinden hangisi muteber değildir?
++ Mefhûmü'l-lakab
+- Mefhûmü's-sıfat
+- Mefhûmü'ş-şart
+- Mefhûmü'l-aded
+= Şâfiîlere göre lakab mefhumu dışındaki mefhûm-ı muhâlefe çeşitleri muteberdir.
+? 9 | "Âdet muhakkemdir" kaidesinin dayandırıldığı söz hangisidir?
++ "Müslümanların güzel gördüğü şey Allah katında da güzeldir"
+- "Hadis sahih ise mezhebim odur"
+- "Ben de bir beşerim"
+- "Fetva vermeye en cüretkâr olanınız"
+= Örf ve âdetin delil değeri bu söze dayandırılır; fakihler "örf ile sabit olan nass ile sabit gibidir" demişlerdir.
+? 9 | Hangisi örfün ve zamanın değişmesiyle Ebû Hanîfe'nin görüşüne muhalif fetva verilen meselelerden biri değildir?
++ Sâime hayvanlardan zekât alınması
+- Kur'an talimi için isti'câr
+- Sultan dışındakilerin ikrahının geçerli olması
+- Vergi memurunun tazmini
+= İsti'câr, ikrah, vergi memurunun ve ecîr-i müşterekin tazmini ile zâhir adaletle yetinmeme örfe bağlı değişen meselelerdir; sâime zekâtı mefhum örneğidir.
+? 9 | Genel ve özel örf hakkında hangisi doğrudur?
++ Genel örf nassı tahsis edebilir, özel örf tahsis edemez
+- Özel örf nassı tahsis edebilir, genel örf edemez
+- Her ikisi de nassı tamamen terk ettirebilir
+- Tek bir beldenin örfü nassı tahsis etmeye yeterlidir
+= Genel örf genel hüküm doğurur ve nassı tahsis edebilir; özel örf yalnız kendi ehlini bağlar ve tahsis edemez. Nassı ortadan kaldıran örf ise geçersizdir.
+? 9 | Mecelle'deki "Ezmânın tagayyürü ile ahkâmın tagayyürü inkâr olunamaz" kaidesi hangi kavramı ifade eder?
++ Tegayyür-i ezmân
+- Umûm-i belvâ
+- Hiyel-i şer'iyye
+- Telfik
+= Tegayyür-i ezmân, zamanın değişmesiyle hükümlerin değişmesini ifade eder.
+? 10 | Kazâî ve diyânî hüküm ayrımında hırsızın elinin kesilmesi ve cehenneme atılması sırasıyla hangi hükme örnektir?
++ Kazâî – diyânî
+- Diyânî – kazâî
+- Kazâî – kazâî
+- Diyânî – diyânî
+= Dünyevî sonuç doğuran hüküm kazâî (el kesme), uhrevî sonuç doğuran hüküm diyânîdir (cehenneme atılma).
+? 10 | Bir müctehidin, kendi ictihadına aykırı olarak başka bir müctehidden çıkan fetva ve kadı hükmü karşısındaki durumu nedir?
++ Fetvayla amel etmesi caiz değildir, ama kadının hükmüne uymak zorundadır
+- Fetvaya da kadının hükmüne de uymak zorundadır
+- Fetvaya uymak zorunda, kadının hükmüne uymak zorunda değildir
+- İkisine de uymak zorunda değildir
+= Fetva bağlayıcı değildir, kazâ bağlayıcıdır; müctehid kendi ictihadına aykırı da olsa kadının hükmüne uymak mecburiyetindedir.
+? 10 | Hind'in kocasının malından örfe göre almasına izin verilmesini kazâî hüküm sayan fakihlere göre sonuç nedir?
++ Kadının kocasının malından harcama yapabilmesi hâkimden alacağı özel hükme bağlıdır
+- Her kadın bu izinden doğrudan faydalanabilir
+- İzin yalnız Hind'e mahsus bir fetvadır, başkası faydalanamaz ama hâkime de gidemez
+- Kocanın rızası olmadan hiçbir şekilde alınamaz
+= Fetva sayanlara göre geçimi sağlanmayan her kadın faydalanabilir; kazâî hüküm sayanlara göre hâkimden özel hüküm alınmalıdır.
+? 10 | Diyânî–kazâî ayrımının dayandığı hadisin ahkâmından biri değildir?
++ Kazâî hüküm haramı helal kılar
+- Hâkim zâhire göre hüküm vermek zorundadır
+- Diyâneten geçersiz olsa da kazâî hüküm geçerlidir
+- Haksız olan işin iç yüzünü biliyorsa kazâî hükme göre hareket etmemelidir
+= Kazâî hüküm helali haram, haramı helal kılmaz; haksız taraf aldığı şeyin "ateşten bir parça" olduğunu bilmelidir.
+? 10 | Kaydedilmeyen nikâhın kazâen olmasa da diyâneten mehir ve nafaka sorumluluğu doğurması hangi esasa örnektir?
++ Hukukî müeyyide esası
+- Fiillerin murakabesi esası
+- Hakkın istîfâsı esası
+- Allah hakkı–kul hakkı ayrımı
+= Hukukî müeyyide esasına göre diyânî hak mahkemede ispat edilemeyip âhirete kalan, kazâî hak ise mahkemede ispatlanan haktır.
+? 10 | Gasbedilen mal gâsıbın elinde aynen bulunmuyor fakat aynı cinsten bir mal varsa hak sahibi ne yapabilir?
++ İhkāk-ı hak ile alabilir
+- Hiçbir şekilde alamaz
+- Ancak farklı cinsten mal alabilir
+- Mutlaka mahkemeye başvurmalıdır
+= Mal aynen elindeyse ittifakla alınır; aynı cinsten mal varsa ihkāk-ı hak ile alınabilir; farklı cins ise mahkemeye başvurulur.
+? 10 | Kadının "Bu namaz sahihtir, şu namaz bâtıldır" diye hüküm verememesi fetva ile kazâ arasındaki hangi farka örnektir?
++ Kapsam
+- Bağlayıcılık
+- Devlet otoritesi
+- Genellik ve özellik
+= Fetva ibadetler dahil bütün şer'î hükümleri kapsar; kazâ yalnız yargılama ve kanunlaştırma konusu olabilen hadiselerde cereyan eder.
+? 11 | İbn Kayyim'in "el-Müftî muhbirun ani'llâh lâ hâkimun" ilkesi neyi ifade eder?
++ Müftü Allah adına hükmeden değil, O'ndan haber verendir
+- Müftü Allah adına bağlayıcı hüküm koyar
+- Müftü yalnız kazâî konularda haber verir
+- Müftü hâkimden üstündür
+= Bu ilke sebebiyle fetva dili kesinlik dili değildir; müftü ilâhî hükmü anlamaya çalışır.
+? 11 | Tek cümle olan ve delil zikretmeyen fetva türü hangisidir?
++ Veciz fetva
+- Mufassal fetva
+- Şifahî fetva
+- Heyet fetvası
+= Veciz fetva tek cümledir, delil zikredilmez; Osmanlı resmî fetvaları böyledir. Mufassal fetvada deliller ve tercih gerekçesi detaylı sunulur.
+? 11 | Müftünün sorulmayanı cevaplamaması ve vesvese doğuracak ayrıntıya girmemesi hangi ilkedir?
++ İktisâr
+- Teemmül
+- Tevakkuf
+- Takyîr
+= İktisâr ilkesine göre müftî sorulmayanı cevaplamaz, vesvese doğuracak ayrıntıya girmez.
+? 11 | Osmanlı müftülerinin fetvalarında "vallāhü a'lem" ibaresi çoğunlukla nerede yazılırdı?
++ Fetvanın başında, "el-cevâb" kelimesinden sonra
+- Fetvanın en sonunda, imzadan sonra
+- Soru kısmının başında
+- Hiç yazılmazdı
+= Fetvanın sonunda yazılması gereken bu ibare Osmanlı fetvalarında ekseriyetle "el-cevâb"dan sonra, başta yazılmıştır.
+? 11 | Fetva metinlerinde erkekler için hangi adlar kullanılır?
++ Zeyd, Amr, Bekir
+- Hind, Zeyneb
+- Ahmed, Mehmed
+- Hâlid, Hind
+= Gerçek adlar yerine erkekler için Zeyd, Amr, Bekir, Hâlid, Velîd; kadınlar için Hind, Zeyneb kullanılır.
+? 11 | Osmanlı'da bir fetvanın yolculuğunda cevabı hazırlayıp (müsvedde) şeyhülislamın onayına sunan kimdir?
++ Fetva emini
+- Fetvahane kâtibi
+- Kadı
+- Müsteftî
+= Kâtipler soruyu "mesele" formatına döker, fetva emini cevabı hazırlar, şeyhülislam kontrol edip imzalar.
+? 11 | Fetvanın fıkıh kitaplarındaki dayanağı olarak bazen fetva kâğıdının altına düşülen nota ne ad verilir?
++ Nukūl
+- Ketebehû
+- Mesele
+- Pusula
+= Nukūl (nakil), fetvanın fıkıh kitaplarındaki dayanağıdır; ketebehû imza, mesele soru kısmı, pusula fetva kâğıdıdır.
+? 11 | Fıkıh âlimlerine göre fetvada delil ve kaynak gösterilmesi hakkında hangisi doğrudur?
++ İlmî seviyesi olanların istediği fetvalarda şart koşulmuş, avamın istemesi hoş görülmemiştir
+- Avam her fetvada delil istemelidir
+- Osmanlı şeyhülislâmları kaynak göstermek zorundaydı
+- Delil hiçbir fetvada gösterilmez
+= Avam fetvayı aldıktan sonra şifahen delil isteyebilir; Osmanlı'da müftüler kaynak gösterir, şeyhülislâmlar göstermek zorunda değildi.

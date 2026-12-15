@@ -1,0 +1,50 @@
+# Eser–müellif listesi. Biçim: ünite | bölüm başlığı | eser | müellif | not
+1 | Fetva Literatürü | el-Fakîh ve'l-mütefakkih | Hatîb el-Bağdâdî | ilk iki asırdan sonra müftülerin iftâ kaynağı
+1 | Fetva Literatürü | el-Furûk | Şehâbeddin el-Karâfî | el-İhkâm da onundur
+1 | Fetva Literatürü | İ'lâmü'l-muvakkıîn | İbn Kayyim el-Cevziyye
+1 | Fetva Literatürü | Risâle fî âdâbi'l-müftî | Muhammed ed-Destinâî | fetva âdâbı
+1 | Fetva Literatürü | Edebü'l-fütyâ | Celâleddîn es-Süyûtî | fetva âdâbı
+1 | Fetva Literatürü | Resmü'l-müftî | Kadızâde Tahir | fetva âdâbı
+1 | Fetva Literatürü | Fetâvâ Kādîhân | Fahrüddîn Kādîhân el-Özkendî | diğer adı el-Hâniyye
+1 | Fetva Literatürü | el-Fetâva'l-Bezzâziyye | Hâfızüddîn el-Bezzâzî | asıl adı el-Câmiu'l-vecîz
+1 | Fetva Literatürü | el-Fetâva't-Tatarhâniyye | Âlim b. Alâ el-Enderpetî
+1 | Fetva Literatürü | el-Fetâva'l-Hindiyye | Şeyh Nizâm el-Burhânpûrî (heyet başkanı) | el-Âlemgîriyye
+1 | Fetva Literatürü | Fetâvâ-yı Minkārîzâde | Minkārîzâde Yahyâ Efendi
+1 | Fetva Literatürü | Fetâvâ-yı Ankaravî | Ankaravî Mehmed Emin Efendi
+1 | Fetva Literatürü | el-Fetâva'l-hadîsiyye | İbn Hacer el-Heytemî | Şâfiî
+1 | Fetva Literatürü | Fetâvâ muâsıra | Yûsuf el-Kardâvî | çağdaş
+1 | Fetva Literatürü | Yes'elûneke fi'd-dîn ve'l-hayât | Ahmed eş-Şerebâsî | çağdaş
+2 | Tasnife Yöneltilen Eleştiriler | Nâzûratü'l-hak | eş-Şihâb el-Mercânî | tasnifi eleştirir
+2 | Tasnife Yöneltilen Eleştiriler | Umdetü'r-ri'âye | el-Leknevî | tasnifi eleştirir
+2 | Tasnife Yöneltilen Eleştiriler | Hüsnü't-tekāzî | el-Kevserî | tasnifi eleştirir
+3 | Kaynak Olarak Kullanılmayacak Eserler | ed-Dürrü'l-muhtâr | Haskefî | aşırı kısa
+3 | Kaynak Olarak Kullanılmayacak Eserler | el-Eşbâh ve'n-nezâir | İbn Nüceym | aşırı kısa
+3 | Kaynak Olarak Kullanılmayacak Eserler | Câmiu'r-rumûz | Kuhistânî | Şerhu'n-Nukāye; yazarın durumu bilinmez
+3 | Kaynak Olarak Kullanılmayacak Eserler | Kunyetü'l-münye | Zâhidî | zayıf rivayetler
+3 | Kaynak Olarak Kullanılmayacak Eserler | el-Binâye şerhu'l-Hidâye | Bedreddin el-Aynî | nüshası nadir ve hatalı
+3 | Kaynak Olarak Kullanılmayacak Eserler | Mirkātü'l-mefâtîh | Aliyyü'l-Kārî | fıkıh dışı
+3 | Kaynak Olarak Kullanılmayacak Eserler | Mebâriku'l-ezhâr | İbn Melek | fıkıh dışı
+3 | Yanlış Nakil ve Mercûh Görüşle Hüküm Örnekleri | eş-Şifâ | Kādî İyâz | Mâlikî
+3 | Yanlış Nakil ve Mercûh Görüşle Hüküm Örnekleri | es-Sârimü'l-meslûl | İbn Teymiyye | Hanbelî
+3 | Yanlış Nakil ve Mercûh Görüşle Hüküm Örnekleri | el-Cevhere | el-Haddâd | Kudûrî şerhi
+4 | Şâfiî Mezhebi: Müteahhirûn Hiyerarşisi | Tuhfetü'l-muhtâc | İbn Hacer el-Heytemî | Minhâc şerhi; Hicaz, Yemen, Şam
+4 | Şâfiî Mezhebi: Müteahhirûn Hiyerarşisi | Nihâyetü'l-muhtâc | Şemseddin er-Remlî | Minhâc şerhi; Mısır
+4 | Şâfiî Mezhebi: Şeyhayn Arasındaki Hiyerarşi | el-Minhâc | İmam Nevevî | mezhebin omurgası
+4 | Birinci Tabaka: Zâhirü'r-Rivâye (Mesâilü'l-Usûl) | el-Kâfî | Hâkim eş-Şehîd | altı kitabı toplar
+4 | Birinci Tabaka: Zâhirü'r-Rivâye (Mesâilü'l-Usûl) | el-Mebsût (el-Kâfî şerhi) | Şemsüleimme es-Serahsî | 30 cilt; Özkent hapishanesinde
+4 | Birinci Tabaka: Zâhirü'r-Rivâye (Mesâilü'l-Usûl) | es-Siyerü'l-kebîr | İmam Muhammed eş-Şeybânî | son eseri
+4 | Birinci Tabaka: Zâhirü'r-Rivâye (Mesâilü'l-Usûl) | el-Mebsûtu'l-kebîr | Hâherzâde (Şeyhülislâm Bekir) | el-Asl şerhi
+4 | İkinci Tabaka: Nâdirü'r-Rivâye (Mesâilü'n-Nevâdir) | el-Mücerred | Hasan b. Ziyâd | nevâdir
+4 | İkinci Tabaka: Nâdirü'r-Rivâye (Mesâilü'n-Nevâdir) | el-Emâlî | Ebû Yûsuf | nevâdir
+4 | Üçüncü Tabaka: Vâkıât ve Nevâzil (Fetâvâ) | Kitâbü'n-Nevâzil | Ebü'l-Leys es-Semerkandî | ilk nevâzil derlemesi
+4 | Üçüncü Tabaka: Vâkıât ve Nevâzil (Fetâvâ) | Mecmau'n-nevâzil | Ahmed b. Mûsâ el-Keşşî
+4 | Üçüncü Tabaka: Vâkıât ve Nevâzil (Fetâvâ) | el-Hulâsa | İftihârüddîn el-Buhârî
+4 | İbn Âbidîn'in Fetva Metodolojisi ve Tercih Kuralları | Şerhu Ukūdi Resmi'l-Müftî | İbn Âbidîn | Reddü'l-muhtâr da onundur
+6 | İftâ Yetkisi ve Mukallidin Durumu | Edebü'l-müftî ve'l-müsteftî | İbnü's-Salâh
+6 | İftâ Yetkisi ve Mukallidin Durumu | el-Muvâfakât | Şâtıbî
+8 | Lafızlar Arasındaki Üstünlük | el-Hidâye | Merğînânî
+8 | Lafızlar Arasındaki Üstünlük | el-Kâfî (şerh) | Nesefî | Hidâye ile birlikte anılır
+2 | 6. Ayırt Edebilen Mukallitler Tabakası (Ashâbü't-Temyîz) | Kenzü'd-dekāik | Ebü'l-Berekât en-Nesefî | dört muteber metin
+2 | 6. Ayırt Edebilen Mukallitler Tabakası (Ashâbü't-Temyîz) | el-Muhtâr | Mevsılî | dört muteber metin
+2 | 6. Ayırt Edebilen Mukallitler Tabakası (Ashâbü't-Temyîz) | el-Vikāye | Burhânü'ş-şerîa | dört muteber metin
+2 | 6. Ayırt Edebilen Mukallitler Tabakası (Ashâbü't-Temyîz) | Mecma'u'l-bahreyn | İbnü's-Sââtî | dört muteber metin

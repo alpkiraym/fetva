@@ -1,0 +1,239 @@
+# Müftî, Fetva, Fetva Emini ve Fetva Tarihi
+> Fetva ve ilgili kavramlar; fetvanın dinî-hukukî işlevi; müftînin mesuliyeti, nitelikleri ve uyması gereken kurallar; fetva emini; Hz. Peygamber'den Cumhuriyet'e fetva tarihi; Din İşleri Yüksek Kurulu ve heyet içtihadı; fetva literatürü.
+
+## Giriş
+¶ Bir fetvanın hem teorik açıdan sağlıklı olması hem de pratik hayatta uygulanabilir olması, onun muhakkak surette belirli bir metot çerçevesinde üretilmesini gerektirir. Bu bağlamda, fetvayı verecek şahsın dinî birikimi ve ilmî liyakati, ortaya konan hükmün doğruluğunu ve muhataplarca benimsenmesini doğrudan etkileyen en önemli husustur.
+
+## Fetva ve Temel Kavramlar
+¶ "Yiğit, delikanlı" anlamındaki fetâ kökünden türeyen fetva (fütyâ, çoğulu fetâvâ, fetâvî), sözlükte "bir olayın hükmünü açıklayan veya hükmünü koyan, güçlükleri çözen kuvvetli cevap" demektir. Fıkıh terminolojisinde ise yetkin (fakih) bir kişinin, fıkhî bir meseleye dair verdiği yazılı veya sözlü cevabı ifade eder. Örfte müftülerin sorulara verdiği yazılı cevaplar olarak bilinir.
+: Fetva = Fakih bir kişinin sorulan fıkhî bir meseleye yazılı veya sözlü olarak verdiği cevap, ortaya koyduğu hüküm.
+: İstiftâ = Fıkhî bir meselenin hükmünü fetvaya yetkili kişilerden sormak (suâl).
+: Müsteftî = Fetvayı isteyen, soruyu soran kişi (sâil).
+: İftâ = Bir meseleyi açıklamak veya meselenin hükmünü sözlü ya da yazılı olarak cevaplandırmak; şer'î bir delile dayanarak bir mesele hakkında hüküm açıklama işi.
+: Müftî = Verdiği fetva ile hükmü açıklayan kişi (mucîb).
+: Müftâ-bih = Kendisine dayanılarak fetva verilen şer'î hüküm veya bir hadise hakkında ortaya konulan çeşitli görüşlerden fetva için tercih edileni.
+: Âdâbü'l-müftî = Müftünün fetva verirken ve müsteftînin fetva isterken bilmeleri ve riayet etmeleri gereken usul ve kaideler; âdâbü'l-fetvâ, edebü'l-fetvâ ve resmü'l-müftî adlarıyla da anılır.
+: Alâmâtü'l-iftâ = Bir mesele hakkındaki muhtelif fıkhî görüşlerden hangisinin fetvaya daha elverişli olduğunu gösteren tabirler; "Bununla fetva verilir, fetva bunun üzerinedir, bugün amel bunun üzerinedir, sahih olan budur" gibi.
+: Vâkıa = Hakkında hüküm sorulan yeni olay; hâdise ve nâzile de denir.
+: Fetva usulü = Müslümanın karşılaştığı amelî sorunun çözümünü bilgisi ve yeterliliği varsa bizzat araştırması, yoksa bir bilene sorması ve sorulan uzmanın da belli şartlar doğrultusunda Kitap ve Sünnet'ten çıkaracağı ya da bu ikisinden onay alacağı bir çözüm bulmaya çalışması sırasında takip edilen yol ve yöntem.
+¶ Kur'an-ı Kerîm'de fetva ve türevleri, "görüş sorma, rüya yorumlama" gibi anlamlarda yirmi dört farklı âyette geçmektedir. İslâm'ın ilk dönemlerinde daha çok "fütyâ" kelimesi kullanılmış, fetvanın fıkhî bir kurumu ifade eden terim haline gelmesi sonraki asırlarda gerçekleşmiştir.
+* Fetva sözlükte "güçlükleri çözen kuvvetli cevap", terimde fakihin fıkhî bir meseleye verdiği yazılı veya sözlü cevaptır.
+* İstiftâ soru sormak, müsteftî soran, iftâ cevaplamak, müftî cevaplayandır (mucîb).
+* Fetva için tercih edilen görüşe müftâ-bih, fetvaya elverişli görüşü gösteren tabirlere alâmâtü'l-iftâ denir.
+* Fetva ve türevleri Kur'an'da yirmi dört âyette geçer; ilk dönemde daha çok "fütyâ" kelimesi kullanılmıştır.
+
+## Fetvanın Dinî ve Hukukî İşlevi
+¶ İslâm toplumunda bireylerin dini kuralları doğrudan Kur'an ve Sünnet'ten öğrenmesi ideal olsa da, herkesin bu yetkinliğe sahip olması mümkün değildir. Bu zorunluluk, toplumda dini ilimlerde ihtisaslaşmış bir kesimin yetişmesini (farz-ı kifâye) gerektirmiştir. Kur'ân-ı Kerîm'de de işaret edildiği gibi (et-Tevbe 9/122) her toplumda belli bir kesimin dinî ilimlerde ihtisaslaşması ve böylece dinin anlaşılması, yorumlanması, ferdî ve içtimaî hayatta insanlara yön verecek ilke ve hükümlerin onun aslî kaynaklarından çıkarılması işini üstlenmesi gereklidir.
+¶ Ruhban sınıfının bulunmadığı İslâm'da, nasların sınırlı, olayların ise sınırsız olması sebebiyle "ictihad" kurumu doğmuş; fetva da bu ictihad faaliyetinin genel adı olmuştur. Fetva, bazen açık bir dini hükmün aktarılması, bazen de hakkında açık hüküm bulunmayan konularda fıkhî yorum ve ictihad yapılması şeklinde uygulanarak İslâm hukukunun canlılığını korumasını ve gelişmesini sağlamıştır.
+| Verilen fetvanın mahiyeti | Taşıdığı değer
+| Dinin açık ve yerleşik bir hükmünün aktarılması veya açıklanması | Şâriin hükmünü beyan
+| Kur'an ve Sünnet'te hakkında hüküm bulunmayan bir konuda dinî hükmün araştırılması | Fıkhî yorum, re'y ve ictihad
+¶ İslâm âlimlerinin genel kabulüne göre müftünün fetvası "şer'-i müevvel"dir ve "şer'-i münzel" olan Kitap ve Sünnet'in açıklamasıdır. Buna göre müftü, "Helâldir, haramdır, câizdir, câiz değildir, bu işin dinî hükmü şudur" gibi ifadelerle şâriin helâl, haram, sıhhat, fesad vb. hükümlerini nakletmekte veya açıklamaktadır.
+* Âlimlerin yetişmesi farz-ı kifâyedir (et-Tevbe 9/122); nasların sınırlı, olayların sınırsız olması ictihadı doğurmuş, fetva bu faaliyetin genel adı olmuştur.
+* Müftünün fetvası "şer'-i müevvel"dir; "şer'-i münzel" olan Kitap ve Sünnet'in açıklamasıdır.
+
+## Fetva ve Kazâ (Yargı) Arasındaki Farklar
+¶ Müftü ve kadı, hükümlerini Kur'an ve Sünnet çerçevesinde verse de iftâ (fetva) ile kazâ (yargı) arasında temel farklılıklar bulunur:
+| Fark | İftâ (fetva) | Kazâ (yargı)
+| Bağlayıcılık | Şer'î hükmü açıklamak ve haber vermek olup istişârî (tavsiye niteliğinde) bir işlemdir; müsteftîyi amel etmeye zorlamaz | Bağlayıcıdır ve devlet gücüyle icra edilir
+| Kapsam (genellik / bireysellik) | Dinî hükmün açıklanması niteliğinde olduğundan geneldir; soranı ilgilendirdiği kadar diğer mükellefleri de ilgilendirir (deniz suyunun temizliği hakkındaki hüküm gibi) | Bireyseldir ve sadece davanın taraflarını bağlar
+| Uygulama alanı | Yargı konularının yanı sıra ibadetler ve kişinin özel hayatını ilgilendiren tüm dinî hususları kapsar | Sadece yargılama ve kanunlaştırma konusu olabilen ihtilaflı durumlarda geçerlidir; ibadetlerin sıhhati yargı konusu yapılamaz
+| Yetki kaynağı | İlmî bir yetenek işidir; ehliyeti olan her müslüman fetva verebilir, ancak zamanla resmî müftülük kurumları da oluşturulmuştur | Devletin hakkıdır, kadı devlet otoritesi adına hüküm verir; yetki verilmemiş bir müctehid yargılama yapamaz
+! Bu ayrım 10. ünitede (Fetvada Kazâî ve Diyânî Ayrımı) ayrıntılı olarak işlenmektedir.
+* İftâ istişârî ve genel, kazâ bağlayıcı ve ferdîdir; fetva ibadetleri de kapsar, kazâ yalnız yargılanabilen konularda geçerlidir.
+* Kazâ devletin hakkıdır; iftâ ilmî bir yetenek işidir.
+
+## Müftî: Fetvanın Ağır Mesuliyeti ve Sahâbenin Tutumu
+¶ İslâm fıkhında iftâ, ilâhî vahyin müftü tarafından yorumlanarak açıklanması işlemidir ve bir tür ictihad olarak kabul edilir. Bu durum, fetvaya mânevî bir değer katarken aynı zamanda ağır bir uhrevî sorumluluk yükler. Kur'an ve Sünnet'in metodolojisine, delillerden hüküm çıkarma yöntemlerine vâkıf olmayan kişilerin fetva vermesi dinde ağır bir vebal, Allah'a karşı yalan uydurma ve İslâm'a saygısızlık olarak görülmüştür.
+¶ Kur'ân-ı Kerîm'de, "Allah bilmediğiniz şeyleri söylemenizi haram kılmıştır" (el-A'râf 7/33); "Dillerinizin uydurduğu yalana dayanarak, 'Bu helâldir, şu da haramdır' demeyin, çünkü Allah'a karşı yalan söylemiş olursunuz. Şüphesiz Allah'a karşı yalan uyduranlar hiçbir zaman kurtuluşa eremezler" (en-Nahl 16/116) denilmek suretiyle kişinin yeterli bilgiye sahip olmadan dinî konularda hüküm vermesinin ağır bir vebal olduğu bildirilmiştir.
+?? Hadis: Hz. Peygamber bilmedikleri şeyler hakkında hemen fetva vermeye cüret edenler hakkında ne buyurmuştur? | Açıklama: "Bir kimseye ilimsiz fetva verilirse bunun günahı sadece bu fetvayı verene ait olur" (Ebû Dâvûd, "İlim", 8); "Sizin fetva vermeye en cüretkâr olanınız, cehenneme atılmaya en cesaretli olanınızdır" (Dârimî, "Mukaddime", 20). Ayrıca ilmin âlimlerin ruhunun kabzedilmesiyle kalkacağını, âlim kalmayınca halkın cahilleri önder edineceğini, onların da ilimsiz fetva vererek hem kendilerini hem halkı saptıracaklarını bildirmiştir (Buhârî, "İlim", 34; Müslim, "İlim", 13).
+¶ Bu ağır mesuliyet sebebiyle, asr-ı saâdette sahâbîler ve on binlerce hadis ezberlemiş büyük muhaddisler dahi fetva vermekten kaçınmış, soruları birbirlerine veya uzman fakihlere havale etmişlerdir.
+~ Abdurrahman b. Ebû Leylâ: "Hz. Peygamber'in ashabından 120 kişiye yetiştim ki onlardan birine bir mesele sorulunca diğerine gönderir, o da bir başkasına havale eder, nihayet mesele ilk sahâbîye döner gelirdi."
+* İftâ bir tür ictihaddır; ehliyetsiz fetva Allah'a karşı yalan uydurma sayılmıştır (el-A'râf 7/33; en-Nahl 16/116).
+* Sahâbe ve büyük muhaddisler fetva vermekten çekinmiş, soruları fakihlere havale etmiştir.
+
+## Müftînin Nitelikleri
+¶ Fıkıh ve usul âlimlerine göre ictihad ve fetva kelimeleri gibi müctehid, müftü ve fakih de esasında eş anlamlı kelimelerdir. Buna göre gerçek müftü müctehid olan kişidir. İctihad şartlarını taşımayan, başka bir müctehidin görüşünü naklederek fetva veren fıkıh âlimine müftü denmesi ise mecaz yoluyladır.
+?? Görüş: İbnü'l-Hümâm müftü kavramını nasıl sınırlar? | Açıklama: "Usul âlimlerinin re'yi şu noktada birleşmiştir: Müftü ancak müctehid olan kişidir. Müctehidlerin görüşlerini ezberleyen, fakat kendisi müctehid olmayan kimse müftü sayılmaz. Böylesinin görevi, İmâm-ı Âzam gibi bir müctehidin görüşünü nakil suretiyle zikretmektir." Böyle bir nakil için iki şeyden biri gerekir: ya müctehide kadar uzanan bir senedi olacak ya da İmam Muhammed'in kitapları gibi elden ele dolaşan bir kitaptan nakletmiş olacak.
+¶ Fakihler müftünün Kur'an, Sünnet, Arap grameri, önceki müctehidlerin birleştikleri ve ayrıldıkları hususları ve kıyası bilmesi gerektiğinde görüş birliği içindedirler. Kendisine dinî bir meselenin hükmü sorulan müftü o meseleyle ilgili olarak Kur'an ve Sünnet'in nâsih ve mensuhunu, nüzûl ve vürûd sebeplerini, âm ve hâssını, muhkem ve müteşâbihini, mücmel ve müfesserini, sünnetin mütevâtir, meşhur ve âhâd, kavlî, fiilî ve takrirî kısımlarını, sahih, hasen ve zayıf nevilerini bilmeli veya bunları araştırıp öğrenebilecek bir metot ve bilgi birikimine sahip bulunmalıdır. Delillerden hüküm çıkarma yollarını gösteren fıkıh usulü ilmini de iyi bilmelidir. Bunlardan başka müftünün sağlam düşünceli, dindar, zeki ve anlayışlı olması, duygularına kapılmaması, zengin bir kültüre sahip bulunması da gerekir.
+### Şurût-ı Ehliyyet-i Müftî
+¶ Müftî akıllı, bâliğ, mâhir hocalardan ilim okumuş, ilimde tecrübe kazanmış, adalet sahibi ve ulemanın güvendiği bir müctehid olmalıdır; bu ilk anlayışa göre mukallidin fetva vermesi caiz değildir. Daha sonraları ictihad şartlarının bulunamamasından dolayı bu husus genişletilmiş; müctehid olmayan ancak mezhepte mütebahhir, mezhebin içtihatlarını delilleri ve illetleri ile bilen ve muteber kitapları diğerlerinden ayırt edebilen kimselerin mezhep imamının metoduna göre tahrîc yoluyla fetva vermelerine cevaz verilmiştir. Buradaki cevaz, mezhep imamının fetvasından yola çıkarak fetva vermektir; bizzat yeni bir içtihat yaparak fetva vermek değildir.
+* Gerçek müftü müctehiddir; müctehidin görüşünü nakleden âlime müftü denmesi mecazdır.
+* Müftünün Kur'an, Sünnet, Arapça, ihtilaf ve icmâ yerlerini, kıyası ve fıkıh usulünü bilmesi gerekir.
+* İctihad şartlarının bulunamaması üzerine mezhepte mütebahhir olanlara tahrîc yoluyla fetva verme izni verilmiştir.
+
+## Müftînin Kendi Mezhebine Bağlılığı
+¶ Müftünün sadece kendi mezhebine bağlı kalıp kalamayacağı tartışmalıdır. Bazı âlimler bunu zorunlu görürken; Seyfeddin el-Âmidî, İbnü'l-Hümâm, Nevevî gibi birçok fakih belli şartlarla başka mezhepten fetva verilebileceğini savunmuştur.
+¶ Dört mezhebin fıkıh âlimleri, müctehid olan müftünün Kur'an ve Sünnet'e dayanarak ictihad etmesi, müctehid olmayanın ise bir müctehidin görüşünü aktararak fetva verebileceği konusunda görüş birliğine varmışlardır. Bazı âlimlere göre mukallidin bir mezhebe bağlanması şarttır; onun karşılaştığı her konuda veya bazı meselelerde kendi mezhebinden ayrılıp başka bir mezhebe göre fetva vermesi günah sayılır. Zira haklı bir sebep yokken başka bir mezhebin hükmüyle amel etmek veya bu yönde fetva vermek bir bakıma dini hafife almak demektir. Diğer bir grup fakih ise bir mezhepten diğerine genel ve sürekli geçişin câiz olacağını, fakat bazı meselelerde başka mezhebin hükmüyle amel etmenin veya buna dair fetva vermenin doğru olmadığını söylemişlerdir.
+¶ Gazzâlî'nin de içinde bulunduğu bir grup âlim, mezhebinde derinleşmiş bir fakihin kendi mezhebine aykırı bir meselede başka bir müctehidi taklit etmesinin câiz olmadığını ifade etmiş, büyük bir grup âlim ise böyle bir fakihin -birtakım şartlara uymak kaydıyla- bazı meselelerde kendi mezhebinin hükmünü bırakıp başka mezhebin görüşüyle amel edebileceğini söylemiştir.
+¶ Mustafa Ahmed ez-Zerkā, Ebû Zehre, Mustafa es-Sibâî, Muhammed Yûsuf Mûsâ, Abdülkerîm Zeydân, Abdülkādir Ûdeh, Mahmûd Şeltût, Ali es-Sâyis, Zekiyyüddin Şa'bân gibi XX. yüzyıl âlimleri ise tüm mezheplerin Kur'an ve Sünnet'e dayandığını belirterek muteberlikte eşit olduklarını ve ilim ehlinin en uygun görüşü tercih edebileceğini vurgulamışlardır. Bu âlimlere göre Allah ve Resulü, belli bir mezhebe uymayı veya bir müctehidi taklit etmeyi değil ilim ehline başvurmayı emretmiştir.
+! Fetva ile mezhep ilişkisi ve mezhep dışına çıkmayı gerektiren sebepler 5. ünitede ayrıntılı olarak ele alınmaktadır.
+### Mezheplere Göre Mukallid Müftînin Fetva Vermesi
+| Mezhep | Mukallid müftünün yolu
+| Hanefî | Ebû Hanîfe'nin "zâhirü'r-rivâye" kitaplarındaki görüşünü, orada bulamazsa sırasıyla Ebû Yûsuf'un ve İmam Muhammed'in görüşünü nakleder; sonraki fakihlerce tercih edilen görüşe göre fetva verir. Çatışan görüşlerde önce el-Bidâye, el-Muhtâr, Vikāyetü'r-rivâye, Kenzü'd-dekāik, Mülteka'l-ebhur gibi muteber metinlere, sonra şerhlerine, daha sonra fetva kitaplarına bakar
+| Mâlikî | Mezhep âlimlerinin ittifak ettiği, mezhebe aidiyeti kesin olan veya daha öncekilerin tercih ettiği hükümle fetva verir
+| Şâfiî | Mezhepte ittifak veya tercih edilen görüşe uygun fetva verir. İmam Şâfiî'nin iki görüşü varsa birini kendisi tercih edemez; ya önceki tahrîc ehlinin tercihine uyar ya da rivayetlerden en doğrusunu alır. Büveytî, Rebî' ve Müzenî'nin Şâfiî'den rivayetleri büyük önem taşır
+| Hanbelî | Herhangi bir müctehidin görüşüne bağlı kalmaz; delillerden hüküm çıkarma derecesine ulaşamayan müftü özellikle Ahmed b. Hanbel'in görüşünü nakleder
+* Âmidî, İbnü'l-Hümâm ve Nevevî gibi fakihler belli şartlarla başka mezhepten fetva verilebileceğini savunmuştur.
+* XX. yüzyıl âlimlerine göre (Zerkā, Ebû Zehre vb.) mezhepler muteberlikte eşittir; Allah ve Resulü ilim ehline başvurmayı emretmiştir.
+
+## Müftînin Uyması Gereken Kurallar (Âdâbü'l-Müftî)
+¶ Müftünün uyması gereken kurallar başlıca şunlardır: sınırlarını bilmek ve istişare, orta yol ve alternatif üretme, örf ve âdeti gözetme, kişilik ve duruş.
+1. Müftü sorulan soruyu iyice anladıktan sonra meseleyi çeşitli yönlerinden ele alıp incelemeli ve şer'î hükmünü eksiksiz ve doğru olarak soranın anlayabileceği bir şekilde açıklamalıdır. Cevabını bilmediği bir mesele ile karşılaşınca bunu açıkça belirtmeli ve meseleyi uzmanına havale etmelidir.
+2. Müftü ilmine ve dindarlığına güvendiği kimselerle istişare etmelidir. İstişare Kitap, Sünnet ve sahâbe ameli ile sabittir. Endülüs'te fakihlerin on altı kişilik danışma heyeti vardı; bugün de İslâm ülkelerinde fetva heyetleri vardır. Ülkemizde bu vazifeyi Diyanet İşleri Başkanlığı bünyesindeki Din İşleri Yüksek Kurulu yürütmektedir. İslâm Konferansı Teşkilatı'na bağlı İslâm Fıkıh Akademisi de periyodik ilmî toplantılarla fetvalar üretmektedir. Tüm bunlar heyet içtihadının yeni şekilleridir.
+3. Fetvalarında orta yolu tercih etmesi gereken müftü, fazla katı veya fazla yumuşak davranışlardan kaçınmalıdır.
+4. İmam Şâfiî'nin de belirttiği gibi fetva isteyen kişi bir bakıma şifa arayan bir hasta, müftü ise bir doktordur. Doktor nasıl hastasının durumuna göre reçete düzenlerse müftü de soranın durumunu ve niyetini göz önüne alarak fetva vermelidir.
+5. Müftünün kendisine sorulan bir soruya daha açıklayıcı olması için fazlasıyla cevap vermesi câizdir.
+6. Müftünün fetva ve tercihinde yanılmış olması mümkündür ve bu da tabii karşılanmalıdır. Müftü gerektiğinde fetvasından dönerek yeni delil ve durumlara göre fetva verebilir.
+7. Müftü örf ve âdetini bilmediği bir bölgeden gelen müsteftîye özellikle yemin, ikrar ve talâk konularında, o örfte lafızların kazandığı manaları öğrenmeden hemen fetva vermemelidir.
+8. Müftünün fetva makamını temsil yeteneği de olmalıdır. Vakur, tatlı dilli, güler yüzlü olmalı, görev ve konumuna uygun bir kıyafet taşımalı, müsteftîlere karşı âdil ve eşit davranmalı; aşırı öfke, keder, aşırı sevinç, açlık ve uykusuzluk gibi sağlıklı düşünmeyi engelleyecek durumlarda fetva vermemelidir.
+9. Fetva isteyen kimse kendisinden korkulan veya saygı duyulan iktidar sahibi bir kişi de olsa müftü ona gerçeği apaçık söylemeli, Allah için yapacağı görevde kınanmaktan korkmamalıdır.
+~ Hz. Peygamber "İhrama giren kimse ne giymelidir?" sorusuna "Ne gömlek ne don ne başlıklı aba ne de za'feran ve benzeri şeyle boyanmış bir kumaş giyebilir ne de sarık sarabilir. Terlik bulamazsa mest giysin. Mest giydiği takdirde onları topuklarına kadar kessin" buyurarak sorulandan fazlasıyla cevap vermiştir.
+: Teemmül = Müftünün acele etmeyip derinlemesine düşünmesi.
+: Tevakkuf = Bilmediği veya emin olamadığı konuda "bilmiyorum" deyip hüküm vermekten durmak.
+: Rücû' = Verilen hatalı fetvadan dönmek ve bunu ilan etmek.
+: Kitmân = İlmi gizlemek; fetva vermekten kaçınmak yasaktır.
+### Müsteftînin Uyması Gereken Kurallar
+¶ İstiftâ gerçeği öğrenme, bilgisizlikten kurtulma ve gereğiyle amel etme gibi meşru bir amaçla olmalı; başkasının ilmini denemek, cehaletini ortaya koymak, elde edilecek bilgiyi haksız yere kullanmak, gereksiz tartışmalarda bulunmak için olmamalıdır.
+* Müftü soruyu iyice anlamalı, bilmediğini açıkça söyleyip uzmanına havale etmeli ve güvendiği kimselerle istişare etmelidir.
+* İmam Şâfiî'ye göre müsteftî hasta, müftü doktordur; müftü soranın durumuna ve niyetine göre fetva verir.
+* Müftü sorulandan fazlasıyla cevap verebilir; örfünü bilmediği bölgeden gelen yemin, ikrar ve talâk sorularına hemen fetva vermez.
+* Müftü öfke, keder, aşırı sevinç, açlık ve uykusuzlukta fetva vermez; iktidar sahibine de gerçeği söyler.
+* İstiftâ meşru bir amaçla olmalı; ilmi denemek veya tartışma için yapılmamalıdır.
+
+## Fetva Emini
+: Fetva emini = Fetva konusunda kendisine güvenilen kişi; resmî unvan olarak Fetvâhâne'nin başında bulunan, şeyhülislama yöneltilen şer'î meselelerin fetvalarını hazırlamakla veya hazırlatmakla ve şer'iyye mahkemelerinden verilen ilâmları tetkik etmekle veya ettirmekle mükellef kimse.
+¶ Osmanlı Devleti'nin kuruluşundan itibaren şeyhülislâmlık (müftülük) müessesesi var olmakla birlikte (ilk müftünün Molla Fenârî olduğu kabul edilir), iftâ işlemleri uzun süre şeyhülislâmların kendi konaklarında yürütülmüştür. Kurumsal anlamda ilk fetvahâne nüvesinin Kanûnî Sultan Süleyman devrinde, Şeyhülislâm Zenbilli Ali Efendi döneminde atıldığı belirtilmektedir. Sınırların genişlemesi ve sosyal hayatın karmaşıklaşması, fetva taleplerini olağanüstü artırmıştır (örneğin Ebüssuûd Efendi'nin günde 1400'ün üzerinde fetva verdiği rivayet edilir). Zamanla fetva işlerinin takibi için fıkıh âlimleri arasından "fetva kâtibi" ve "fetva emini" unvanıyla özel görevliler tayin edilmiştir. Kayıtlara göre Osmanlı'da görev yapan 124 şeyhülislâma karşılık 69 fetva emini tespit edilmiştir; bu kişilerin bazıları sonradan şeyhülislâmlık makamına da yükselmiştir (Atâullah Mehmed Efendi gibi).
+¶ Osmanlı'da şeyhülislam her soruya bizzat cevap yazmazdı. Fetva emini, soruları inceleyen, fıkıh kitaplarını tarayan ve cevabı hazırlayıp şeyhülislamın onayına sunan bürokratik dairenin başıdır; fetvanın "mutfağındaki" en önemli kişidir.
+### Fetva Emininin Görevleri
+- Fetvahâne'nin genel idaresi.
+- Mahkeme kararlarını denetlemek ve onaylamak.
+- Şeyhülislâm ile alt kurullar arasında köprü görevi görmek.
+- Personel atamalarında görüş bildirmek.
+: Fetvahâne = Fetvaların verildiği resmî daire (Dârü'l-iftâ); Osmanlı'da Bâb-ı Meşîhat içindeydi.
+* İlk Osmanlı müftüsü Molla Fenârî kabul edilir; ilk fetvahâne nüvesi Kanûnî devrinde Zenbilli Ali Efendi döneminde atılmıştır.
+* Osmanlı'da 124 şeyhülislâma karşılık 69 fetva emini tespit edilmiştir; Ebüssuûd Efendi'nin günde 1400'ü aşkın fetva verdiği rivayet edilir.
+* Fetva emini cevabı hazırlayıp şeyhülislamın onayına sunar; mahkeme ilâmlarını da tetkik eder.
+
+## Fetva Tarihi: Hz. Peygamber Dönemi
+¶ Hz. Peygamber, vahiy yoluyla aldığı Kur'an âyetlerini insanlara olduğu gibi tebliğ etmesinin (risâlet) yanı sıra yerine göre onları tefsir etmek, âyetlerin delâlet ve işaretlerinden anlaşılan hükümleri bildirmek, kapalı olan yönlerini açıklamak, insanların sorularına cevap vermek (fetva), halk arasında vuku bulan ihtilâfları halletmek (kazâ) ve kamu işlerini tedvîr ve tanzim etmekle de (imâmet) görevliydi. Buna göre o hem peygamber hem devlet başkanı hem müftü hem de bir kadı durumunda olup şer'î hükümlerdeki tasarrufları bu sıfatlardan biriyle yapıyordu. Hangi sıfatla olursa olsun verdiği hükümler ve fetvalar İslâm'ın ikinci derecede kaynağı ve müctehidler için şer'î esas kabul edilmiştir.
+¶ Resûl-i Ekrem, dinî bir hükmün bildirilmesini isteyen bir soru ile karşılaştığında ya vahiy gelmesini bekler veya bizzat kendisi cevaplandırırdı. Bu ikinci gruptaki açıklamaların ne ölçüde vahiy mahsulü olduğu tartışılmışsa da bunları da bir nevi vahiy (vahy-i gayr-i metlüv) sayan âlimlerin sayısı hayli çoktur. Asr-ı saâdet döneminde fethedilen şehirlere vali, âmil, kadı, muallim statüsünde görevliler gönderilmiş, bunlar gittikleri yerde aynı zamanda fetva işlerini de yürütmüşlerdir.
+* Hz. Peygamber risâletin yanında müftü, kadı ve devlet başkanı (imâmet) sıfatlarını taşıyordu; fetva niteliğindeki açıklamalarının çoğu "vahy-i gayr-i metlüv" sayılmıştır.
+
+## Fetva Tarihi: Sahâbe Dönemi
+¶ Sahâbe içinde hadis rivayet edenlerin tümü hüküm çıkarma yetisine sahip değildi; ashabın içindeki râviler fakihlerinden çoktu. Rivayetlerden hüküm çıkarabilme dirâyetine sahip olanların sayısı 150 civarındaydı. Kur'an'la birlikte birçok hadisi de ezberlemiş, nasların mânalarını, nâsih ve mensuhunu ve diğer delâlet yönlerini bilen bu grup fetva ehli ve fakih olarak kabul ediliyordu. Bu sahâbîler naslarda açık hüküm bulamadıklarında Hz. Peygamber'in öğrettiği gibi nasların genel çerçevesini, ilke ve amaçlarını gözeterek cevap ararlardı.
+| Grup | Sahâbîler | Fetvalarının hacmi
+| Birinci grup (yedi sahâbî) | Hz. Ömer, Hz. Ali, Abdullah b. Mes'ûd, Abdullah b. Ömer, Abdullah b. Abbas, Zeyd b. Sâbit, Hz. Âişe | Her birinin fetvaları birer büyük cilt teşkil eder
+| İkinci grup (yirmi civarı) | Hz. Ebû Bekir, Hz. Osman, Enes b. Mâlik, Ebû Hüreyre ve diğerleri | Her birinin fetvalarıyla birer küçük kitap oluşturulabilir
+| Üçüncü grup (120 kadar) | Ebü'd-Derdâ, Übey b. Kâ'b, Ebû Zer el-Gıfârî, Ebû Ubeyde b. Cerrâh, Hz. Hasan ve Hüseyin, Safiyye, Hafsa, Fâtıma | Çok az fetva nakledilmiştir; tamamı bir cilde sığar
+¶ Hz. Ebû Bekir ve Hz. Ömer, ihtilâfı azaltıp birliği sağlamak ve isabet ihtimalini artırmak amacıyla özellikle kamu hukukunda şûra ictihadı yaptırarak icmâ oluşturmaya önem vermişlerdir. İlk iki halife döneminde sahâbîler zaruret bulunmadığı veya resmî bir göreve tayin edilmedikleri sürece Medine'den ayrılmıyorlardı; rivayete göre Hz. Ömer ashabın Medine'den ayrılmasını yasaklamıştı. Bu sebeple icmâ kolayca oluşabiliyordu. Hz. Osman ise ashabın Medine'den ayrılmasına izin vermiş, bunun üzerine 2000 kadar sahâbî Kûfe, Basra, Dımaşk gibi şehirlere giderek oralarda yerleşmiştir. Her bölge halkı kendi bölgelerine gelen sahâbîlere özel ilgi gösteriyor ve dinî konularda onlardan fetva istiyordu.
+¶ Sonraki dönemlerde yetişen fıkıh âlimleri sahâbenin ferdî görüşleriyle amel edilip edilmeyeceğini tartışma konusu yapmış olmakla birlikte sahâbe fetvaları her dönemde ayrı bir önem ve değer taşımıştır.
+* Sahâbede fetva ehli fakihlerin sayısı 150 civarıdır; fetva hacmine göre üç gruba ayrılırlar (7, yirmi kadar, 120 kadar).
+* Hz. Ebû Bekir ve Hz. Ömer şûra ictihadı yaptırmış; Hz. Ömer ashabın Medine'den ayrılmasını yasaklamış, Hz. Osman izin vermiştir (2000 kadar sahâbî dağılmıştır).
+
+## Fetva Tarihi: Tâbiîn Dönemi
+¶ Hz. Osman'ın ashabın Medine'den ayrılmasına izin vermesiyle fakih sahâbîler farklı şehirlere yerleşmiştir. Bu durum, tâbiîn neslinde üstat, metot, muhit ve mâlûmat farkına dayalı iki ekol doğurmuştur:
+| | Ehl-i hadîs (Hicazlılar) | Ehl-i re'y (Iraklılar)
+| İmamları | Saîd b. Müseyyeb (ö. 94/712) | İbrâhim en-Nehaî (ö. 96/714)
+| Takip ettikleri sahâbîler | Zeyd b. Sâbit, Abdullah b. Ömer, Abdullah b. Abbas, Hz. Âişe | Hz. Ömer, Hz. Ali, Abdullah b. Mes'ûd, Sa'd b. Ebû Vakkās
+| Fetva yöntemi | Kur'an ve Sünnet'e, ondan sonra sahâbe fetva ve hükümlerine başvururlardı; ehl-i Medîne teamülüne (amel-i ehl-i Medîne) büyük önem verir, zaruret bulunmadıkça re'ye itibar etmezlerdi | Kur'an, Sünnet, icmâ ve sahâbe kavline dayanmakla birlikte muhitleri gereği re'ye sıkça başvururlardı
+* Tâbiîn döneminde Hicaz'da Saîd b. Müseyyeb önderliğinde ehl-i hadîs, Irak'ta İbrâhim en-Nehaî önderliğinde ehl-i re'y ekolü oluştu.
+* Hicazlılar amel-i ehl-i Medîne'ye önem verip zaruret olmadıkça re'ye itibar etmez, Iraklılar re'ye sıkça başvururdu.
+
+## Mezheplerin Kurumsallaşması ve Kazâ–Fetva Ayrımı
+¶ Tebeu't-tâbiîn devrinde Ebû Hanîfe ve Mâlik b. Enes gibi büyük müctehidlerin yetiştiği dönemde fetva henüz resmî bir memuriyet değildi. Bu devirde gerek kadılar gerekse müftüler umumiyetle bizzat ictihad yapabilecek dirayette olup belli bir kişi veya ekole bağlı kalmamışlardır. İctihad kabiliyetine sahip olmayan kimseler de kendilerini herhangi bir mezhebe bağlanma mecburiyetinde görmeden diledikleri müftülerden fetva istemişlerdir. Abbâsî halifeleri hukukî düzenleme yaparken fakihlerin görüşlerine başvurmayı ihmal etmiyorlardı.
+¶ Fetvanın resmî bir makam haline gelmesi, fıkıh mezheplerinin teşekkül edip gerek devlet gerekse halk nezdinde kurumlaşmasıyla başlamıştır. Taklit ve duraklama döneminde ictihad mertebesini elde etmiş yüzlerce, binlerce âlim yetişmişse de bunların büyük çoğunluğu kendilerini müstakil müctehid olarak görmeyip Ebû Hanîfe, İmam Şâfiî, İmam Mâlik gibi müctehidlerden birine tâbi olmayı tercih etmiştir. Ancak her asırda az sayıda da olsa herhangi bir mezhep imamına tâbi olmayarak ictihad yapan âlimler de çıkmıştır. Bu devirdeki müftüler fetva verirken, kadılar hükmederken genellikle tâbi oldukları mezhep imamının prensipleri dışına çıkmamaya özen göstermişlerdir.
+¶ Abbâsîler döneminden itibaren adlî işlere kadıların, dinî işlere müftülerin bakması ilkesi yerleşmiş; bu ilke sonraki dönemlerde de ana çizgisini korumuş, şer'î mesele ve ihtilâflar bu kazâ–fetva ikilemi içinde çözülmeye çalışılmıştır.
+* Sahâbe, tâbiîn ve tebeu't-tâbiîn dönemlerinde müftülük resmî bir memuriyet değildi; resmîleşme mezheplerin kurumlaşmasıyla başladı.
+* Adlî işlere kadıların, dinî işlere müftülerin bakması ilkesi Abbâsîler döneminde yerleşti.
+
+## Osmanlı ve Cumhuriyet Dönemleri
+¶ Osmanlı Devleti'nin kurucusu Osman Gazi kayınpederi Edebâli'yi fetva işlerine, bacanağı Dursun Fakih'i de kazâ işlerine bakmakla görevlendirmişti. Edebâli'nin ölümü üzerine Dursun Fakih fetva işlerini de yürütmeye başladı. 15. yüzyılın başlarında şeyhülislâmlık (meşihat) makamı kurulmuş; savaş, barış, ıslahat gibi mühim meselelerde bu makamın fetvası istenmiştir. Fetva yetkisi şeyhülislâmlık makamına ait olmakla birlikte meşihat makamına bağlı olarak vilâyet, sancak ve kazalarda halkın sorularına cevap veren müftüler de bulunmaktaydı. Ebüssuûd döneminden itibaren iftâ şeyhülislâmlık makamı tarafından icra edilmiştir. II. Mahmud zamanında merkezîleştirilen Fetvahâne çeşitli birimlere ayrılarak teşkilatlanmış ve "pusula, fetva ve ilâmât" odalarından müteşekkil hale gelmiştir.
+¶ Türkiye Cumhuriyeti'nde bu görevi Diyanet İşleri Başkanlığı'na bağlı müftülük teşkilâtı üstlenmiştir. Bu teşkilât diğer resmî ve idarî görevleri yanında halkın dinî sorularını cevaplandırmakla da görevlidir. Ancak fetva vermeye yetkili bulunduğu alanlar oldukça sınırlı olup kanunlarla düzenlenmiş hukukî meseleler hakkında bir devlet organı sıfatıyla fetva veremez. Bu bakımdan bugün Diyanet İşleri Başkanlığı ve müftülükler tarihte olduğu gibi bir fetva kurumu olarak düşünülemez. Din İşleri Yüksek Kurulu fetvaya yetkili tek mercidir.
+>> 1920'li yıllarda Ankara hükûmeti bünyesindeki Şer'iyye ve Evkâf Vekâleti'ne bağlı "Fetvâ" ve "Tedkîkât ve Te'lîfât-ı İslâmiyye" heyetleri fetva işlerini üstlendi.
+>> 1923'te Vekâlet'in kaldırılması ve yerine Diyânet İşleri Reisliği'nin kurulmasıyla bu görev Reisliğe bağlı "Heyet-i Müşâvere" tarafından yürütüldü.
+>> 1950'de 5634 sayılı kanunla Heyet-i Müşâvere'nin adı "Müşâvere ve Dinî Eserleri İnceleme Kurulu" oldu.
+>> 1965'te bu heyet kaldırıldı; 633 sayılı Diyanet İşleri Başkanlığı Kuruluş ve Görevleri Hakkında Kanun ile "Din İşleri Yüksek Kurulu" kuruldu.
+>> 2010'da kanundaki "Başkanlığın en yüksek karar ve danışma organı" ibaresine "dini konularda" ibaresi eklendi ve kurul sadece dinî konularda danışılan bir kurul haline geldi.
+* Osman Gazi fetva işlerine Edebâli'yi, kazâ işlerine Dursun Fakih'i görevlendirdi; şeyhülislâmlık XV. yüzyıl başlarında kuruldu.
+* II. Mahmud döneminde Fetvahâne "pusula, fetva ve ilâmât" odalarıyla teşkilatlandı.
+* Cumhuriyet'te müftülükler kanunla düzenlenmiş hukukî meselelerde devlet organı sıfatıyla fetva veremez; fetvaya yetkili tek merci Din İşleri Yüksek Kurulu'dur.
+* Heyet-i Müşâvere (1923) → Müşâvere ve Dinî Eserleri İnceleme Kurulu (1950) → Din İşleri Yüksek Kurulu (1965, 633 sayılı kanun).
+
+## Din İşleri Yüksek Kurulu'nun Fetva Siyaseti
+### Kurulun Yapısı ve Görevleri
+¶ Kurul üye, uzman ve uzman yardımcılarından oluşur. Başlıca görevleri şunlardır:
+- Dinî konularda karar vermek, görüş bildirmek.
+- Yurt içi ve dışı uzmanlardan yararlanarak telif, tercüme ve araştırmalar yapmak veya yaptırmak, sonucu Başkanlığa sunmak.
+- Yurt içi ve dışındaki çeşitli İslâmî oluşumları incelemek; İslâm ile ilgili faaliyetleri, neşriyat ve propagandaları izleyip Başkanlığa sonuç sunmak.
+- Başkanlığa havale edilen eserleri inceleyip basılıp basılmayacağına karar vermek; özel kuruluşlarca havale edilen eserleri bedeli mukabilinde incelemek.
+- Başkanın verdiği konularda çalışıp görüş bildirmek.
+### Kurulun Fetva Stratejisi
+- Kurul, halkın birliğini muhafaza edecek bir üslup kullanmış, siyasetten uzak kalmıştır.
+- Ahvâl-i şahsiyye ve muamelât soruları mahkemeye tevdi edilmiş, cârî mevzuatla çelişmemeye çalışılmış; bu tür durumlarda fetvalar resmîyete dökülmemiş, şifahî cevaplar verilmiştir. Aşırı öfke ile üç talakla boşama sorulduğunda kurul soruyu mahkemeye tevdi etmiş; mesfûh kan ticaretinin hükmü sorulduğunda müsteftî, şifahen cevap verilmek üzere mahallî müftülüğe havale edilmiştir.
+- Bazen fetvada değişikliğe gidilmiştir: önceden vergi öşre sayılırken "devletin fukaraya tahsisi olmadığı" için fetvadan dönülmüştür.
+- Diyanet reisinin tek imzası ile fetvanın verildiği dönemlerde dahi katî hükümlere ters fetvalar verilmemiştir.
+### Kurul Fetvalarının Etkinliği
+¶ Kurul, farklı dillerde yayınlarının olmaması sebebiyle ülke dışında gereğince tanınmamaktadır; yurt içinde ise halk ve ilim camiası tarafından itibar görmektedir. Kurul fetvalarını tenkide tabi tutan bir çalışma yapılmamıştır; bu muhtemelen kararların tamamen yayımlanmamasındandır. Ancak bazı mahfillerde sigorta, TOKİ ve katılım bankası ile ev alma gibi bazı fetvalar eleştiri konusu olmaktadır.
+### Kurulun Fetva Yöntemi
+- Kurul, Ehl-i Sünnet'e, özellikle de Hanefî çizgiye bağlı kalmış; bazen müsteftînin talebi bazen de Hanefî içtihadının uygulama zorluğu nedeniyle diğer mezheplerin kanaatini tercihsiz belirtmiştir. Hanefî çizginin muhtemel sebepleri: toplumun Hanefî olması, bu çizginin Osmanlı'dan tevârüs edilip toplumun örfü ile bütünleşmesi, kurul üyelerinin genellikle Hanefî çizgide olması.
+- Hanefîlerin hükmü inşa ettiği illet değişmiş veya hükmün bina edildiği temelin zamanla isabetsiz olduğu ortaya çıkmışsa diğer mezheplerin kanaatlerine başvurulmuştur.
+- Kurul, genel olarak güncel olmayan meselelerde fukahanın görüşlerini nakletmekle yetinmiş, güncel meselelerde ise içtihat yapmıştır; ancak muayyen bir içtihat usulü belirlememiştir. Muhtemel sebepleri: kurul üyelerinin belirli sürelerle değişmesi, muayyen usulün hareket alanını daraltması, muayyen usulün gereğine inanılmaması.
+### Güncel Olmayan ve Güncel Fetvalardan Örnekler
+| Fetvanın türü | Örnek
+| Sadece Hanefî içtihadı nakledilir | Nafile de olsa başlanan bir ibadetin tamamlanması gerekir; bu nedenle bozulan nafile orucun kaza edilmesi Hanefîlere göre gereklidir
+| Diğer mezheplerin kanaati de verilir | İlk iki yaş içinde az-çok fark etmeksizin süt emmek evlenme engeli doğurur; Şâfiî ve Hanbelîlere göre ancak ayrı ayrı beş kez doyurucu şekilde emmek engel doğurur (müsteftîye adeta "dilersen bununla da amel edebilirsin" denilir)
+| Görüşler aktarılıp tercih yapılır | Hanefî ve Şâfiîlere göre bir temizlik döneminde aynı anda yapılan üç talak üç sayılır; İbn Abbas'a dayanan habere binaen tek talak sayanlar da vardır; Din İşleri Yüksek Kurulu da bu görüşü benimsemektedir
+| Güncel mesele (organ nakli) | Kitap-Sünnet'te ve ilk müctehidlerde sarih hüküm yoktur; genel kaidelere kıyasla hastanın hayatını kurtarması, dürüst bir doktorun teşhisi, tedaviye dair zann-ı galip, organ sahibinin ölmüş olması ve sağlığında izin vermiş olması veya aksine beyanı olmayıp yakınlarının rızası, ücret alınmaması ve hastanın rızası halinde caizdir
+* Din İşleri Yüksek Kurulu siyasetten uzak, birliği koruyan bir üslup kullanmış; ahvâl-i şahsiyye ve muamelât sorularında mahkemeye tevdi ve şifahî cevap yolunu izlemiştir.
+* Kurul Hanefî çizgiye bağlı kalmış, illet değiştiğinde veya hükmün dayanağı isabetsiz çıktığında diğer mezheplere başvurmuştur; muayyen bir içtihat usulü belirlememiştir.
+* Kurul aynı anda verilen üç talakın bir sayılacağı görüşünü benimsemektedir.
+
+## Heyet İçtihadı ve Fıkıh Meclisleri
+: Heyet içtihadı = Bir grup müctehidin şer'î-zannî bir hükmü elde etmek için birlikte gayret sarf etmesi.
+¶ Usûlî manada icmâ tek kişinin muhalefeti ile bozulur. Heyet içtihadı ise tüm fakihleri bir araya getirmediği için usûlî manada icmâ sayılmaz.
+¶ Günümüzdeki manası ile olmasa da heyet içtihadı sahâbeden beri uygulanagelmiştir. Hz. Ebû Bekir döneminde zekâtı vermeyenlerle savaşılması ve Kur'an'ın cem'i; Hz. Ömer döneminde fethedilen Irak arazilerinin taksimi, içki içmenin cezası, kıtlık dönemlerinde haddin uygulanıp uygulanmaması bunun örnekleridir. İmam-ı Âzam'ın talebeleri ile ders halkasında fikir teatisi yoluyla ortaya koyduğu içtihatlar da buna örnek teşkil eder.
+### Heyet İçtihadının Önemi
+¶ Usûlî manada içtihad ferdî bir ameliyedir. Ancak her şeyin hızla değiştiği günümüzde meselenin mahiyetini tespit etmek eskisi kadar kolay olmamaktadır. Hayatını İslâmî ilimlere adamış bir fakihin tıbbî konularda da yetkin olup fetva vermesini beklemek gerçekçi değildir. Klasik dönemde Kâsânî, İbn Rüşd ve Râzî gibi farklı alanlarda yetkin âlimler yetişmiştir; ancak onların dönemindeki tıp ile günümüzdeki arasında büyük fark vardır, bugün tıbbın içinde yüzü aşan uzmanlık alanı bulunmaktadır. Günümüzde Din İşleri Yüksek Kurulu gibi heyetler tıp, astronomi gibi alanlarda fetva öncesinde uzmanlara danışmaktadır. Fetva verirken alanın uzmanlarına danışma fikri klasik dönemde de mevcuttur ve "Eğer bilmiyorsanız zikir ehline sorun" âyetine dayandırılmıştır. Hallâf, Karadâvî, Zühaylî gibi birçok âlim heyet içtihadını teşvik etmiştir.
+!! Olay: Abdülazîz b. Bâz'ın "İsrail ile barış yapılabileceği" fetvası, uzmanlara danışmanın terk edilmesinin doğurduğu soruna örnek gösterilir.
+#### Değerlendirme
+- Karadâvî'ye göre hata hükmün vakıaya uygun olmamasındadır. Fetva "Şayet onlar barışa meylederlerse sen de barış taraftarı ol" âyetine uygundur; Sünnet'te de gayrimüslimlerle süreli ve süresiz anlaşmalar mevcuttur.
+- Ancak fetvayı veren, siyaset ve strateji uzmanlarını dinlememiştir; vakıa doğru tespit edilmeden verilen hüküm isabetsiz kalmıştır.
+### İçtihadın Tecezzîsi
+: İçtihadın tecezzîsi = Fıkhın sadece belirli alanlarında içtihada ehil olan şahsın müctehid sayılıp sayılmayacağı meselesi.
+¶ Günümüzde oldukça karmaşıklaşan olaylar branşlaşmayı gerektirmektedir; fetva heyetlerinde fakihler genel olarak bir alanda uzmanlaşan kişilerdir. İçtihat melekesini elde ettikten sonra her bir meselede malumat sahibi olmak gerekli değildir.
+- Medyada birçok kişinin birbirinden farklı fetvalar vermesi ulemanın insanlar nezdindeki değerine zarar vermektedir; heyet içtihadı ile halk bu başıboşluktan kurtarılmış olur.
+- Küçük bir köye dönen dünyada organ nakli ve sigorta gibi güncel meseleler tüm dünya müslümanlarını ilgilendirmektedir; ferdî içtihad meselenin ciddiyeti ile örtüşmemektedir.
+- Farklı ülkelerden âlimlerin bir araya gelmesiyle oluşan fetva heyetlerinin İslâm birliğine katkısı göz ardı edilmemelidir.
+### Fıkıh Meclislerine Dair Endişeler
+- Heyet üyelerinin ehliyeti; yerel heyetlerde üyenin devlet eliyle seçilmesi, siyasî mülahazalarla seçilip seçilmediği sorusunu gündeme getirmektedir.
+- Üyelerin şerh düşme hakkı olmalıdır.
+- Karar anında mevcut olmayan üyeler imza atarken mutlaka karar metnini okumalıdır.
+- Meclisler bağımsız olmalıdır.
+- Fıkıh meclisleri birbirleri ile iletişim halinde olmalı ve birbirinin birikiminden istifade etmelidir. Din İşleri Yüksek Kurulu'nun fetvalarına hiç atıfta bulunulmamaktadır; bu yüzden fetvalar önce ortak dil olan Arapça olarak yayınlanmalı, sonra diğer meclislerle irtibat kurulmalıdır.
+~ Zerkā, tasvip etmediği bir meselede heyetin kararında imzası bulunduğu kendisine söylenince şaşırdığını, sonra durumu anladığını söylemiştir: bazı üyeler konu tartışılırken oturumda bulunmuyor, karara onlar yokken varılıyor, oturum sonunda son hali verilmiş kararlar üyelere sunuluyor ve üyeler kararlara bakmadan imzalıyordu.
+* Heyet içtihadı bir grup müctehidin birlikte gayretidir; bütün fakihleri toplamadığı için usûlî manada icmâ sayılmaz.
+* Heyet içtihadının örnekleri sahâbe döneminden beri vardır (zekât vermeyenlerle savaş, Kur'an'ın cem'i, Irak arazileri).
+* Günümüzde uzmanlara danışmak zarurettir; İbn Bâz'ın barış fetvası vakıaya uymayan hükme örnektir.
+* Fıkıh meclislerinde üyelerin ehliyeti, şerh hakkı, bağımsızlık ve meclisler arası iletişim önemlidir.
+
+## Fetva Literatürü
+¶ Hicrî ilk iki asırdan sonra kaleme alınan fıkıh ve fetva kitapları müftülerin iftâ kaynağı olmuştur. Bunlar arasında Hatîb el-Bağdâdî'nin el-Fakîh ve'l-mütefakkih'i, Şehâbeddin el-Karâfî'nin el-İhkâm ve el-Furûk'u, İbn Kayyim el-Cevziyye'nin İ'lâmü'l-muvakkıîn'i sayılabilir. Selçuklular'da ve özellikle Osmanlı Devleti'nde Hanefî mezhebi fıkıh kitapları mukallit müftülerin başvuru eserleri haline gelmiş; genellikle her bölgede müftülerin başvuracağı fıkıh kitapları belirlenerek birlik sağlanmaya çalışılmıştır. Osmanlı ülkesinde müftüler öncelikle "zâhirü'r-rivâye" kitaplarına bakar, eski âlimlerce tercih ve kabul edilmiş (müftâ-bih, muhtâr), görüşlerin en doğrusu (esahh-ı akvâl) olarak değerlendirilen kanaatleri alırlardı.
+| Tür | Eser ve müellif
+| Fetva âdâbı | Muhammed ed-Destinâî, Risâle fî âdâbi'l-müftî · Mehmed Fıkhî el-Aynî, Risâle fî edebi'l-müftî · İbn Âbidîn, Ukûdü resmi'l-müftî ve şerhi · Celâleddîn es-Süyûtî, Edebü'l-fütyâ · Kadızâde Tahir, Resmü'l-müftî
+| Osmanlı fetva mecmuaları | Fetâvâ-yı Ebüssuûd Efendi, Fetâvâ-yı Ali Efendi, Behcetü'l-fetâvâ, Fetâvâ-yı Feyziyye, Netîcetü'l-fetâvâ, Fetâvâ-yı Abdürrahîm, Fetâvâ-yı Ankaravî, el-Fetâva'l-Hayriyye, el-Fetâva'l-Hâmidiyye, Fetâvâ-yı Minkārîzâde
+| Hanefî fetva kitapları | Fetâvâ Kādîhân, el-Fetâva't-Tatarhâniyye, el-Fetâva'l-Bezzâziyye, el-Fetâva'l-Hindiyye (el-Âlemgîriyye)
+| Diğer mezhepler | Takıyyüddin es-Sübkî, Fetâvâ · İbn Hacer el-Heytemî, el-Fetâva'l-hadîsiyye · İbn Rüşd el-Cedd, Fetâvâ İbn Rüşd
+| Çağdaş | el-Fetâva'l-İslâmiyye min Dâri'l-iftâi'l-Mısriyye · Fetâva'l-lecneti'd-dâime li'l-buhûsi'l-ilmiyye ve'l-iftâ (Suudi Arabistan) · Mahmûd Şeltût, el-Fetâvâ · Ahmed eş-Şerebâsî, Yes'elûneke fi'd-dîn ve'l-hayât · Yûsuf el-Kardâvî, Fetâvâ muâsıra
+### Fetâvâ-yı Ebüssuûd Efendi
+¶ Kanûnî Sultan Süleyman ve II. Selim devirlerinde aralıksız otuz yıl şeyhülislâmlık yapan Ebüssuûd Efendi'nin fetvaları Osmanlı Devleti'nin son zamanlarına kadar yapılan bütün hukukî düzenlemelere temel teşkil etmiştir. Fetvaları iki kısımdır: Biri ülkedeki bütün kadıları bağlayan fetvalar, diğeri onun bir müftü olarak dinî konularda sorulan sorulara verdiği cevaplardır. Birinci gruba girenler "fetvâ-yı şerîfe" adıyla padişaha sunulup tasdik edildikten sonra, devlet başkanının ictihadî meselelerden birini tercih etmesi durumunda onunla işlem yapılacağı prensibi gereği (Mecelle, md. 1801) imparatorluktaki bütün kadıları bağlayıcıdır. İkinci gruba giren fetvaları ise çeşitli kişiler tarafından klasik fıkıh kitaplarının sistematiğine uygun şekilde bir araya getirilmiştir.
+### el-Fetâva'l-Hindiyye (el-Âlemgîriyye)
+¶ Hanefî mezhebinin görüşlerini toplayan Arapça fetva kitabıdır. Sultan Evrengzîb Âlemgîr'in (1658-1707) emriyle, Burhânpûrlu Şeyh Nizâm (ö. 1090/1679) başkanlığında onar kişilik ekiplerle çalışan dört yardımcıdan oluşan âlimler heyetinin ortak çalışmasıyla 1664-1672 yılları arasında kaleme alınmıştır. Tertibinde el-Hidâye örnek alınmış; fetva için tercih edilen ve kuvvetli rivayetlere (zâhirü'r-rivâye) dayanan görüşler esas alınmış, zayıf rivayetlere (nevâdir) dayanan görüşlere ise meselenin cevabı zâhirü'r-rivâyede bulunmadığı veya nevâdir görüşün "fetva işareti"ni taşıdığı hallerde yer verilmiştir. Hükümler alındıkları yerlerdeki asıl metinleriyle ve kaynak zikredilerek verilmiştir.
+### Fetâvâ Kādîhân
+¶ Ebü'l-Mehâsin Fahrüddîn Hasen b. Mansûr el-Özkendî el-Fergānî (ö. 592/1196), Mâverâünnehir'de Fergana bölgesindeki Özkent şehrindendir ve Kādîhân lakabıyla tanınmıştır. el-Fetâva'l-Hâniyye veya kısaca el-Hâniyye olarak da anılan eser, Hanefî mezhebinde yazılan en muteber ve yaygın fetva kitaplarından biridir. Fetva verme usulüyle ilgili kısa bir girişle başlar, klasik fıkıh kitaplarının sistematiğine göre düzenlenmiştir; sıkça vuku bulan meseleler toplanmış, sahih, kuvvetli, fetvaya esas olan, ihtiyata daha yakın sayılan görüşlere işaret edilmiştir.
+### el-Fetâva'l-Bezzâziyye
+¶ Hâfızüddîn Muhammed b. Muhammed el-Kerderî el-Bezzâzî (ö. 827/1424), asıl adı el-Câmiu'l-vecîz olan ve Fetâvâ-yı Kerderî diye de bilinen bu eserini 812 (1409-10) yılında bitirmiştir. Eserde ilk Hanefî imamlarının görüşleriyle sonraki Hanefî âlimlerin fetvaları muteber kitaplardan özetlenerek derlenmiş, bunlar üzerinde değerlendirmeler yapılarak fetvaya uygun tercihler yapılmıştır. Kendi zamanında meydana gelen bazı meselelere verilen fetvalar da yer yer kaydedilmiştir.
+~ Şeyhülislâm Ebüssuûd Efendi'ye niçin önemli meseleleri toplayan bir kitap telif etmediği sorulduğunda "el-Bezzâziyye varken böyle bir şey yapmaktan hayâ ederim" cevabını vermiştir.
+* Ebüssuûd Efendi'nin padişaha sunulan "fetvâ-yı şerîfe"leri Mecelle md. 1801'deki prensip gereği bütün kadıları bağlardı.
+* el-Fetâva'l-Hindiyye, Evrengzîb'in emriyle Şeyh Nizâm başkanlığında bir heyetçe 1664-1672 arasında yazılmıştır.
+* Fetâvâ Kādîhân'ın diğer adı el-Hâniyye, el-Bezzâziyye'ninki el-Câmiu'l-vecîz'dir.

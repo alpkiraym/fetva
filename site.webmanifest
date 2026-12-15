@@ -1,0 +1,25 @@
+{
+  "name": "Fetva Usulü · Giray Akademi",
+  "short_name": "Fetva Usulü",
+  "description": "Tabakât, kaynak ve tercih hiyerarşisi, örf ve kazâ",
+  "start_url": "/fetva/",
+  "scope": "/fetva/",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1f5a45",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/fetva/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/fetva/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

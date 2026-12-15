@@ -1,0 +1,128 @@
+# Fetvada Tercih Hiyerarşisi
+> Şâfiî mezhebinde tercih kavramları ve önceliği; Hanefî mezhebinin tercih kuralları; rivayetler arasında tertip; sahibi ve konusu açısından görüşler hiyerarşisi; mukallid müftînin izleyeceği yol.
+
+## Şâfiî Mezhebinde Tercih Kavramları
+¶ Şâfiî mezhebinde bir mesele hakkında ister bir görüş olsun, ister birçok farklı görüş olsun nasıl hüküm verileceği konusu genel kavramlar içerisinde ele alınmıştır. Bu konuyu başta İmam Nevevî, daha sonra İbnü's-Salâh, Zekeriyyâ el-Ensârî, İbnü's-Sübkî, Allâme Şebrâmellisî gibi âlimler açıklamışlardır. İlgili kavramların bir kısmını İmam Nevevî el-Mecmû' eserinin mukaddimesinde şöyle açıklamıştır:
+: Kavl = İmam Şâfiî'nin kendi görüşleri (çoğulu akvâl).
+: Kavl-i kadîm = İmam Şâfiî'nin Irak dönemindeki eski görüşleri.
+: Kavl-i cedîd = İmam Şâfiî'nin Mısır dönemindeki yeni ve yerleşik görüşleri.
+: Azhar = Şâfiî'nin görüşleri arasında tercihe şayan olanı; karşısındaki görüşe zâhir denir.
+: Meşhur = Şâfiî'nin görüşlerinden tercihe şayan olanı; karşısında yer alan ve delili zayıf olan görüşe garîb denir.
+: Ashâb = İlimde belirli bir noktaya gelmiş ve kendilerine ait ictihadları bulunan Şâfiî âlimleri.
+: Vecih = Şâfiî mezhebine bağlı ve ictihad kudretine sahip âlimlerin, mezhep usulüne ve İmam Şâfiî'nin koyduğu kurallara dayanarak çıkardıkları hükümler (çoğulu vücûh ve evcüh); mezhebin çerçevesi içinde kabul edilir ama Şâfiî'ye nispet edilmez.
+: Mezheb = Mezhebin görüşünü nakil konusunda ihtilaflı görüşlerden tercih edilen görüş.
+: Esahh = Mezhebe mensup âlimlerin görüşleri arasından tercihe şayan olanı (daha doğru olan); karşısındaki görüşe sahîh denir.
+: Eşbeh = İllete en uygun olan en güçlü hüküm; iki farklı kıyasa dayalı iki hükümden illeti daha güçlü olanı için "eşbeh olan şu görüştür" denir.
+| İmam Şâfiî'nin görüşleri için | Ashâbın görüşleri için
+| Azhar ↔ zâhir | Esahh ↔ sahîh
+| Meşhur ↔ garîb | Eşbeh: illete en uygun olan
+* Kavl Şâfiî'nin kendi görüşü, vecih ashâbın mezhep usulüyle çıkardığı hükümdür; vecih Şâfiî'ye nispet edilmez.
+* Kavl-i kadîm Irak dönemi, kavl-i cedîd Mısır dönemi görüşleridir.
+* Şâfiî'nin görüşlerinde azhar–zâhir ve meşhur–garîb, ashâbın görüşlerinde esahh–sahîh çiftleri kullanılır.
+
+## Şâfiî Mezhebinde Fetvada Tercih Önceliği
+>> İmam Şâfiî'nin tek görüşü: Eğer imamın o konuda tek bir sözü varsa, tartışmasız o esas alınır.
+>> Eski–yeni görüş çatışması: İmamın hem eski hem yeni görüşü varsa, kural olarak yeni görüşü (kavl-i cedîd) tercih edilir. İstisna olarak sadece 20 kadar meselede eski görüşle fetva verilir.
+>> Râfiî ve Nevevî'nin ittifakı: Eğer bu iki büyük âlim bir görüşte birleşmişse, mezhebin en güvenilir (mu'temed) görüşü budur.
+>> Nevevî'nin tercihi: Eğer Râfiî ve Nevevî farklı düşünüyorsa, İmam Nevevî'nin görüşü tercih edilir.
+¶ Kaynak eserler ve coğrafî farklılıklar da Şâfiî mezhebinde fetva konusunda farklılık arz etmektedir:
+| Durum | Esas alınan
+| İlk bakılacak kaynaklar | İmam Nevevî'nin eserleri (el-Mecmû', Minhâcü't-tâlibîn, Ravzatü't-tâlibîn vs.)
+| Mısır Şâfiîleri | Şemseddin er-Remlî'nin (Nihâyetü'l-muhtâc) görüşleri
+| Şam ve Hicaz Şâfiîleri | İbn Hacer el-Heytemî'nin (Tuhfetü'l-muhtâc) görüşleri
+| Yukarıdaki eserlerde çözüm bulunamazsa | Zekeriyyâ el-Ensârî, Hatîb eş-Şirbînî ve diğer meşhur haşiye yazarlarının görüşleri
+* Şâfiî'de tek görüş varsa o alınır; kadîm ve cedîd çatışırsa, 20 kadar mesele dışında cedîd tercih edilir.
+* Râfiî ve Nevevî'nin ittifakı mu'temeddir; ihtilafta Nevevî tercih edilir.
+
+## Hanefî Mezhebinde Tercih Kuralları
+¶ Hanefî mezhebi, asırlar içerisinde oluşmuş zengin bir içtihat çeşitliliğine sahiptir. Bu çeşitlilik içerisinde hukuk birliğini sağlamak ve en isabetli hükme ulaşmak amacıyla zamanla belirli bir fetva hiyerarşisi ve tercih usulü şekillenmiştir. Mezhep içi tutarlılığı korumayı amaçlayan bu kurallar; konunun mahiyetine, rivayetin kuvvetine ve değişen toplumsal ihtiyaçlara göre hangi görüşün önceleneceğini belirleyen sistematik bir rehber niteliğindedir. Fetva pratiğinde esas alınan temel tercih kuralları şunlardır:
+1. İbadetlerde İmam Ebû Hanîfe'nin görüşü diğerlerine öncelenir.
+2. Kazâ / yargı ile ilgili konularda tecrübesinden dolayı İmam Ebû Yûsuf'un görüşüyle fetva verilir.
+3. Zevi'l-erhâm konularında İmam Muhammed'in görüşüne göre fetva verilir.
+4. Bazı meseleler hariç (11 veya 22 mesele) istihsan kıyasa tercih edilir.
+5. Müslümanı tekfirden koruyan rivayet, zayıf da olsa diğerlerine tercih edilir.
+6. Mercû'un anh görüş bırakılır, mercû'un ileyh görüş ile amel edilir.
+7. Metinler şerhlere, şerhler de fetva kitaplarına takdim edilir.
+8. Ebû Hanîfe'den iki kavil (kavleyn) nakledilmişse, ikisi de ona ait sayılır ve hangisinin son görüşü olduğu tespit edilemiyorsa delil bakımından en kuvvetli olanı alınır. Bu aşamada bir tercih imkânı bulunamamışsa ihtiyata en uygun olup kalbin meylettiği kavil ile fetva verilir.
+9. Ebû Hanîfe ile birlikte iki büyük öğrencisinden biri aynı görüşte birleşmişlerse o görüş tercih edilir.
+10. İmam-ı Âzam Ebû Hanîfe bir görüşte, iki meşhur öğrencisi beraberce başka bir görüşte iseler, bu durumda Ebû Hanîfe'nin görüşünün alınacağını söyleyenler veya müftîyi muhayyer bırakanlar varsa da delili kuvvetli olan içtihadın fetvaya esas alınması gerektiği görüşü daha çok benimsenmiştir.
+11. Ebû Hanîfe ile meşhur iki öğrencisi arasındaki ihtilaf, zamanın veya örfün değişmesinden kaynaklanmış ise, iki öğrencisinin görüşü tercih edilir.
+12. Zâhirü'r-rivâyede olan hüküm nâdirü'r-rivâyeye öncelenir.
+13. Meseleyle ilgili olarak zâhirü'r-rivâyede bir hüküm yoksa, Hanefî usulüyle uyumlu olması ve muteber kitaplarda nakledilmesi şartıyla nâdirü'r-rivâye olan hüküm alınır.
+14. İçinde yaşanılan zamanın gereklerine ve örfüne uygun olan, diğerine öncelenir.
+15. İnsanların veya toplumun yararına olan ve onların işlerini kolaylaştıran, böyle olmayana tercih edilir.
+16. Mezhebin önderlerinden herhangi bir naklin olmadığı konularda, sonrakilerin ittifakı varsa onunla amel edilir. Böyle bir fikir birliği yoksa müftî, kendisine en doğru gelen görüşü benimser.
+17. Sonrakilerden (müteahhirînden) de herhangi bir görüşün nakledilmediği meselelerde ise müftî eğer fıkıh ilmine gerçekten vâkıf ve hüküm çıkarma yöntemlerini bilen biri ise ehli ile istişarede bulunup kendi reyi ile ictihad eder.
+18. Söz konusu ehliyete sahip olmayan müftîye gelince "bilmiyorum" der ve meseleyi ehline havale eder.
+| İkili | Anlamı
+| Şeyhayn | Ebû Hanîfe ile Ebû Yûsuf birlikteliği
+| Tarafeyn | Ebû Hanîfe ile Muhammed eş-Şeybânî birlikteliği
+| İmameyn (Sâhibeyn) | Ebû Yûsuf ile Muhammed birlikteliği
+¶ Sonuç olarak Hanefî mezhebindeki bu tercih hiyerarşisi, fıkhın durağan bir yapı değil, aksine delil, örf ve maslahat ekseninde işleyen dinamik bir sistem olduğunu göstermektedir. Bu kurallar, bir yandan mezhep disiplinini muhafaza ederken diğer yandan değişen zamanın ihtiyaçlarına çözüm üretebilmek için müftüye tutarlı bir hareket alanı sağlar.
+: Mercû'un anh = Müctehidin kendisinden döndüğü görüş; bırakılır, mensûh hükmündedir.
+: Mercû'un ileyh = Müctehidin döndüğü, vardığı son görüş; onunla amel edilir.
+* İbadette Ebû Hanîfe, kazâda Ebû Yûsuf, zevi'l-erhâmda İmam Muhammed'in görüşüyle fetva verilir.
+* İstihsan, 11 (Necmeddin en-Nesefî'ye göre 22) mesele dışında kıyasa tercih edilir.
+* Müslümanı tekfirden koruyan rivayet zayıf da olsa tercih edilir.
+* Ebû Hanîfe'den iki kavilde sonuncusu bilinmiyorsa delili kuvvetli olan, o da yoksa ihtiyata uygun olan alınır.
+* Ebû Hanîfe ile İmameyn arasındaki ihtilaf zaman ve örften kaynaklanıyorsa İmameynin görüşü alınır.
+* Şeyhayn: Ebû Hanîfe ile Ebû Yûsuf; tarafeyn: Ebû Hanîfe ile Muhammed; imameyn: Ebû Yûsuf ile Muhammed.
+
+## Rivayetler Arasında Tertip
+¶ Hanefî mezhebi imamları bir konu hakkında ittifak ettiklerinde daha sonra gelen müctehidlerin onlara muhalefeti, zaruret haricinde caiz değildir; zira imamların içtihadı sonraki müctehidlerin içtihadından daha kıymetlidir. İmamlar ihtilaf ettiğinde şu sıra izlenir:
+>> İster öğrencilerinden biri onunla aynı görüşte olsun isterse olmasın, Ebû Hanîfe'nin tercih ettiği görüş öne alınır.
+>> Eğer İmam'ın bir tercihi (nakli) yoksa Ya'kūb'un (Ebû Yûsuf) seçtiği görüş tercih edilir.
+>> Eğer Ebû Yûsuf'tan da bir tercih yoksa İmam Muhammed'in görüşü alınır.
+>> Daha sonra Züfer ile Hasan b. Ziyâd'ın ihtiyarı alınır. Züfer ile Hasan b. Ziyâd'ın görüşlerinin aynı derecede olduğu da söylenmiştir.
+### İmam'a İki Öğrencisi Muhalefet Ettiğinde
+¶ Ebû Hanîfe ve iki öğrencisi bir cevap üzerinde ittifak ettiklerinde, zaruret haricinde bu görüşten ayrılmak caiz değildir; iki öğrencisinden biri İmam'a muvafık olduğunda da aynı şekildedir. İmam bir tarafta, aynı görüşte ittifak eden Sâhibeyn bir tarafta olur ve meşâyihin bunlardan birini tercih ettiğine dair bir bilgi de bulunmazsa üç görüş söz konusu olur:
+| Görüş | Açıklama
+| Birincisi | Muhayyerlik olmaksızın mutlak olarak İmam'ın görüşüne tâbi olmak (Abdullah b. Mübârek'in görüşü)
+| İkincisi | Müftî müctehid olsun olmasın mutlak manada muhayyer olmak
+| Üçüncüsü (en sahihi) | Müctehid ile onun dışındakileri farklı değerlendirmek: müctehid müftî delillere bakarak uygun görüşü seçer, mukallid müftî Ebû Hanîfe'nin görüşünü tercih eder. Kādîhân kesin olarak bu kanaattedir
+¶ Bir gerekçe olmaksızın iki öğrencisinin veya onlardan birinin görüşü İmam'ın görüşüne tercih edilmez. Gerekçe; ya İmam'ın delilinin zayıf olması veya meselenin zaruret ve teâmül ile alakalı olmasıdır. Ya da ikisinin İmam'a muhalefeti, dönem ve zamanın değişmesinden (örf) kaynaklanmaktadır; muhakkak ki İmam onların döneminde olanları görseydi onlara katılırdı.
+~ Şahitlerin tezkiyesi meselesi: Zamanın değişmesinden dolayı adaletin tesisi için zâhir adaletle yetinilmeyip İmameynin kavli alınır, İmam-ı Âzam'ınki alınmaz; çünkü zaman değişmiş, insanların tıyneti değişmiştir.
+* İmamlar ihtilaf ederse sıra: Ebû Hanîfe → Ebû Yûsuf → İmam Muhammed → Züfer ve Hasan b. Ziyâd.
+* Sâhibeyn İmam'a muhalefet ederse en sahih görüşe (Kādîhân) göre müctehid müftî delile bakar, mukallid müftî Ebû Hanîfe'yi alır.
+* İmameyn ancak bir gerekçeyle (İmam'ın delilinin zayıflığı, zaruret ve teâmül, zaman ve örf değişimi) tercih edilir; şahitlerin tezkiyesi buna örnektir.
+
+## Sahibi Açısından Görüşler Hiyerarşisi
+¶ Râcih görüşün tespitinde görüşlerin kime ait olduğu belirleyici öneme sahiptir. Kural olarak bir zaruret olmadıkça mezhep imamlarının ittifak ettiği bir görüşün dışına çıkmanın caiz olmadığı kabul edilir. Mezhep imamlarının ihtilaf etmesi durumunda râcih görüşün belirlenmesi için şu hiyerarşinin takip edilmesi öngörülür:
+1. Bir konuda mezhep imamlarından farklı görüşler nakledilmişse öncelikle Ebû Hanîfe'nin görüşü tercih edilir. Konuyla ilgili Ebû Hanîfe'nin bir görüşü mevcut değilse, önce Ebû Yûsuf'un, ondan sonra Muhammed'in, sonra da büyükten küçüğe doğru Züfer, Hasan b. Ziyâd gibi diğer ashabın görüşleri tercih edilir.
+2. Sâhibeyn'den birisi Ebû Hanîfe ile aynı görüşü paylaşır, öbürü başka bir görüşte olursa Ebû Hanîfe'nin görüşü tercih edilir.
+3. Ebû Hanîfe bir tarafta, aynı görüşte ittifak eden Sâhibeyn bir tarafta olursa, yukarıdaki üç yaklaşım nakledilmektedir.
+4. Meşâyih, İmam'ın delilinin zayıf olması, meselenin zaruret ve teâmül ile alakasının bulunması, ihtilafın zamanın değişmesinden kaynaklanması gibi gerekçelerle karşı görüşü tercih etmişse, fetva bu görüşe göre verilir. Tercih edilen görüşün Sâhibeyn'e ait olması da şart değildir. Nitekim meşâyihin on yedi meselede Züfer'in görüşünü tercih ettiği bilinmektedir.
+5. Hakkında mezhep imamlarından bir rivayet olmayan bir meseleyi müteahhir meşâyih ele almış ve aynı görüşte ittifak etmişse, fetva buna göre verilir.
+6. Meşâyih ihtilaf etmişse çoğunluğun görüşü alınır; Ebû Hafs el-Kebîr, Ebû Ca'fer el-Hinduvânî, Ebü'l-Leys, Tahâvî gibilerin dayandıkları görüş gibi. Bu tercih bazen sarih ifadelerle, bazen de iltizâmî olarak (sarih lafızlar olmadan) olur; sarih tercih önceliklidir.
+7. Meseleyle ilgili meşâyihten bir görüş nakledilmemişse, müftî müctehidse rastgele değil, sorumluluk duygusuyla meseleyi ele alır ve kendi içtihadına göre çözüme kavuşturur. Müftî mukallit ise, kendi nazarında en fakih âlimin görüşüne başvurur, gerekirse onunla yazışır ve verdiği fetvayı ona izafe eder.
+!! Kavâid-i külliyyeden fetva verilmez; çünkü kaideler ekserîdir, küllî değildir. Ancak müctehid müftî bu kaidelerden fetva verebilir.
+* Meşâyihin on yedi meselede Züfer'in görüşünü tercih ettiği bilinir; tercih edilen görüşün Sâhibeyn'e ait olması şart değildir.
+* İmamlardan rivayet yoksa müteahhir meşâyihin ittifakı, ihtilafta çoğunluğun görüşü alınır.
+* Meşâyihten de görüş yoksa müctehid müftî ictihad eder; mukallid müftî en fakih âlime başvurur.
+* Kavâid-i külliyyeden fetva verilmez; kaideler ekserîdir.
+
+## Konusu Açısından Tercih Hiyerarşisi
+1. Muhalif bir görüş açıkça zikredilmedikçe ibadet konularında İmam-ı Âzam'ın görüşü alınır; bu tümevarım ile sabittir.
+2. Kazâ ve yargı gibi konularda İmam Ebû Yûsuf'un görüşü tercih edilir, zira Ebû Yûsuf bu konuda tecrübelidir. Aynı şekilde şahitlik konusunda da Ebû Yûsuf'un görüşü alınır.
+3. Zevi'l-erhâm konularında İmam Muhammed'in görüşüne göre fetva verilir; yani zevi'l-erhâmın mirasçı olduğu meselelerin tamamında Ebû Hanîfe'den nakledilen iki rivayetten en meşhuru olan İmam Muhammed'in görüşü ile fetva verilir.
+4. Bazı meseleler müstesna istihsan kıyasa tercih edilir. Bu on bir meseledir; Necmeddin en-Nesefî bunu yirmi ikiye kadar çıkarmıştır. İstihsan kıyastan dönüştür, konuyu ikinci defa incelemektir; ancak bazı meselelerde kıyas öncelenir.
+5. İki görüşten birisi bir müslümanı küfre düşmekten kurtarıyorsa, zayıf bile olsa bu görüş tercih edilir.
+6. İki görüşten vakıf için daha faydalı olanı tercih edilir.
+7. Açık bir şekilde aksi tercih edilmediği sürece, fetvaya esas olduğu belirtilmese bile zâhirü'r-rivâye eserlerinde yer alan görüş tercih edilen görüştür. Bu eserlerde aynı meselede birden fazla görüş yer alırsa yazılış sırası dikkate alınarak tercihte bulunulur; bunlar içerisinde ilk yazılanın el-Mebsût, son yazılanın es-Siyerü'l-kebîr olduğu kabul edilir.
+8. Zâhir rivayet varken aksi tercih edilemez. Mukallid kadının zâhirü'l-mezheb dışındaki ile hüküm vermesi caiz değildir; âlimler açıkça "fetva buna göredir" diye belirtmedikçe şâz rivayetle hüküm veremez.
+9. Delile uygun bir rivayet bulunduğunda delil terk edilmez; dirayet (delil), kendisini rivayet desteklerse ondan dönülmez.
+10. Müctehidin görüşlerinden en son benimsediği tercih edilir; müctehid rücû ettiği kavli almaz, önceki görüş mensûh gibidir.
+~ Davalı kimse hâkimin sorusuna cevap vermezse Ebû Yûsuf'a göre cevap verene kadar hapsedilir; fetva da bu görüşe göredir.
+* İstihsan kıyastan dönüş, konuyu ikinci defa incelemektir.
+* Vakıf için daha faydalı olan görüş tercih edilir.
+* Zâhirü'r-rivâye eserlerinde birden fazla görüş varsa yazılış sırası dikkate alınır: ilk el-Mebsût, son es-Siyerü'l-kebîr.
+* Mukallid kadı zâhirü'l-mezheb dışındaki ile hükmedemez; "fetva buna göredir" denmedikçe şâz rivayetle hüküm veremez.
+
+## Müctehid Olmayan Müftînin İzleyeceği Yol
+¶ Mukallit müftî, Hanefî mezhebinden ashâb-ı tercih olan meşâyihin tercih ettiği fetvayı alır, mercûh olan fetvayı alamaz. Ashâb-ı tercihin iki özelliği vardır:
+1. Hanefî mezhebinin görüşlerinin arındırılmasına kendilerini adamışlardır.
+2. İçtihat ehlidirler.
+¶ Mütekaddimîn tarafından açıkça belirlenmeyen konularda, İmam'ın görüşünden farklı bile olsa mezhepte müctehidlerin istinbatları ve tercihlerinden bize naklettiklerine uymamız gerekir. Çünkü onlar rastgele tercihte bulunmuyorlar, dayanağa vâkıf olduktan sonra tercihte bulunuyorlar.
+¶ Şayet bir meselede Hanefî fukahâsından tek bir görüş varsa ve bu rivayetin sağlam olduğu ehli tarafından tespit edilmişse mutlak olarak alınır; bu görüşün zâhirü'r-rivâye veya nâdir olması, hatta vâkıât ve fetva kitaplarında olması fark etmez.
+* Mukallid müftî ashâb-ı tercihin tercih ettiğini alır; ashâb-ı tercih mezhebin görüşlerini arındırmaya kendini adamış ve içtihat ehli kimselerdir.
+* Hanefîlerden tek bir sağlam görüş varsa, hangi tabakada olursa olsun mutlak olarak alınır.

@@ -1,0 +1,109 @@
+# Fetva Dili, Şekli ve Kayıt Usûlü
+> Fetvanın usûlî tanımı; fetva dili ve türleri; istiftâ ve iftânın şekli; iftâ vesikası ve bölümleri; bir Ebüssuûd fetvası örneği; Osmanlı fetva belgesi ve bir fetvanın yolculuğu; klasik, Osmanlı ve modern dönemde fetvanın kaydı.
+
+## Fetvanın Tanımı
+¶ Fetva, fıkhî bir meselenin hükmünü bağlayıcı olmaksızın açıklayan ilmî beyandır.
+¶ Usul literatüründe fetva "el-ihbâru bi-hukmi'ş-şer'î alâ sebîli'l-istidlâl"dir: şer'î hükmün delile dayalı olarak haber verilmesidir.
+¶ Fetva, kazâ (yargı) değildir; ictihadîdir, zann-ı gâlibe dayanır.
+* Fetva şer'î hükmün delile dayalı olarak haber verilmesidir; kazâ değildir, zann-ı gâlibe dayanır.
+
+## Fetva Dili
+¶ Fetva dili kesinlik dili değildir. Çünkü müftü, Allah adına hüküm koymaz, ilâhî hükmü anlamaya çalışır. Bu meyanda İbn Kayyim şu ilkeyi koyar:
+!! "el-Müftî muhbirun ani'llâh lâ hâkimun": Müftü Allah adına hükmeden değil, O'ndan haber verendir.
+### Fetvada Kullanılan Dil Türleri
+| Dil türü | Örnek ifadeler | Özelliği
+| Haber (ihbârî) dili | "Bu fiil câizdir", "Bu akid sahih değildir" | Bu ifadeler kesinlik iddiası değil, mezhep içi tercih bildirir
+| İhtiyat dili | "Evlâ olan...", "İhtiyaten terk edilmesi uygundur" | Özellikle şüpheli alanlarda kullanılır
+| Mezhep ve ihtilaf dili | "Hanefî mezhebine göre...", "Cumhura göre...", "Esahh olan görüş..." | Mezhep bilincini ve çoğulculuğu yansıtır
+* İbn Kayyim: Müftü Allah adına hükmeden değil, O'ndan haber verendir; bu yüzden fetva dili kesinlik dili değildir.
+* Fetva dilinin üç türü: haber (ihbârî), ihtiyat ve mezhep–ihtilaf dili.
+
+## Fetvanın Şekli: İstiftâ ve İftâ Yapısı
+### İstiftâ (Soru) Şekli
+¶ Soru gerçek vakıaya dayanmalı, hükmü etkileyen unsurlar gizlenmemeli ve farazî olmamalıdır.
+### İftâ (Cevap) Şekli
+| Fetva türü | Özelliği
+| Veciz fetva | Tek cümle olur; delil zikredilmez. Osmanlı resmî fetvaları böyledir
+| Mufassal fetva | Deliller, mezhep ihtilafı ve tercih gerekçesi detaylı sunulur
+### İktisâr İlkesi
+¶ Müftü sorulmayanı cevaplamaz, vesvese doğuracak ayrıntıya girmez.
+: İktisâr = Müftünün sorulmayanı cevaplamaması ve vesvese doğuracak ayrıntıya girmemesi ilkesi.
+* İstiftâ gerçek vakıaya dayanmalı, hükmü etkileyen unsurları gizlememeli ve farazî olmamalıdır.
+* Veciz fetva tek cümledir ve delil zikretmez (Osmanlı resmî fetvaları); mufassal fetva delil, ihtilaf ve tercih gerekçesi sunar.
+
+## İftâ Vesikası
+¶ İslâm'ın ilk dönemlerinde herhangi bir fıkhî meselenin hükmünü öğrenmek isteyen kimse sorusunu sözlü olarak soruyor, cevabını da aynı şekilde alıyordu; cevabın yazılı olarak verilmesi nadir görülen bir husustur. II. (VIII.) asırdan itibaren ictihad ürünü yazılı ve sözlü fetvalar tedvin edilmeye başlanan fıkıh literatüründe yer alır. III. (IX.) yüzyıldan sonra fetvaların genellikle yazılı şekilde verilmeye başlandığı ve fetva makamının kurumlaşmasına paralel olarak bazı geleneklerin oluştuğu görülür.
+¶ Fetvalarda mûtat olarak "es-suâl, el-mes'ele, süile" gibi ibarelerle başlayan bir soru kısmı, "el-cevâb, ücîbe" gibi tabirlerle başlayan bir de cevap kısmı bulunur. Fıkıh âlimleri, fetvalarda kullanılacak dinî tabir ve ifadeler konusunda bazı öneriler getirerek belli ölçüde ortak bir uygulama geliştirmek, açıklık ve belirliliği sağlamak istemişlerdir. İftâ vesikasını düzenleme biçimi ve içindeki tabirler zaman, bölge ve fetvayı veren kişiye bağlı olarak değişiklik göstermekteyse de bu vesikada belirli tabirlerin kullanılması geleneği büyük ölçüde hâkim olmuştur.
+### Fetvalarda Mûtat Olarak Kullanılan İbareler
+>> Dua ve münâcât: "Allāhü hüve'l-hâdî; Allāhü veliyyü'l-hidâyeti ve't-tevfîk".
+>> Soru başlangıcı: "Bu meselede eimme-i Hanefiyye'nin cevabı nasıldır?" (Mâ tekūlü sâdâtü'l-ulemâ, mâ hükmü'ş-şer').
+>> Soru (istiftâ konusu).
+>> Rica ve istirham: "Beyan buyurula, beyan buyurulup musâb oluna" (Nercû icâbeten vâfiyeten sarîhaten fî hâze'l-mevzû').
+>> Fetva başlangıcı tabiri olan "el-cevâb"dan sonra veya bazen fetvanın sonunda "Allāhü a'lem" (Allah en iyi bilendir) ibaresi.
+>> Cevap kısmı.
+>> Fetvayı verenin ismi.
+>> İmza ile birlikte "el-fakīr, el-hakīr" gibi bir tevazu ifadesi.
+>> Allah'tan af dileği: "ufiye anh".
+>> Fetvanın dayandığı kaynak.
+¶ Müftü, fetva için başvuran kimseye zikredilen maddeleri içeren bir iftâ vesikası verir. Fetvanın sonunda yazılması gereken "vallāhü a'lem" ibaresinin, Osmanlı müftülerinin fetvalarında ekseriyetle fetvanın başında, yani "el-cevâb" kelimesinden sonra yazıldığı görülür.
+### Soru ve Cevap Kısmı
+¶ Fetva metninde genellikle soru kısmı daha ayrıntılı olur; bu kısım bir veya birden fazla soru içerebilir. Sorulan soruya "Olur, olmaz, câizdir, câiz değildir" gibi bir iki kelimeyle cevap vermek mümkün olduğu gibi gerektiğinde cevap daha da uzatılabilir. Sorular birden fazla ise her biri ayrı ayrı ve sıra ile cevaplandırılır.
+¶ Fetva metninde fetvaya konu olan olayla ilgili kişilerin gerçek adları yer almaz; erkekler için Zeyd, Amr, Bekir, Hâlid, Velîd, kadınlar için de Hind, Zeyneb gibi adlar kullanılır. Soruyu soran veya olayın kahramanı erkekse "Zeyd", hasmı ise "Amr" olur; örneğin "Zeyd, Amr'a 100 akçe borç verse..." denir.
+### Delil ve Kaynak Gösterme
+¶ Fıkıh âlimleri, özellikle belli bir ilmî seviyeye ulaşmış kimselerin istediği fetvalarda delil veya kaynak gösterilmesini şart koştukları halde avamdan olanların müftüden delil ve kaynak istemesini hoş görmezler. Ancak müsteftînin mutmain olması için fetvayı aldıktan sonra müftüden şifahen delil istemesinin mümkün olduğunu ifade ederler. Osmanlı Devleti'nde müftüler fetvalarda kaynak gösterdikleri halde şeyhülislâmlar kaynak göstermek mecburiyetinde değillerdi.
+### İmza ve Fetva Mecmuaları
+¶ Fetvanın sonunda yer alacak imzada müftünün kendi adı, babasının adıyla nispesi veya sıfatı yazılmalıdır. Müftü sadece ismi veya unvanıyla meşhursa o takdirde unvanla iktifa edilebilir. Bir fetva mecmuası tek bir müftünün fetvalarını ihtiva ettiği takdirde her fetvanın sonundaki isim kaldırılır. Bu gibi fetva mecmuaları fıkıh konularına göre tasnif edilip mesele ve cevap metnine ve eğer var ise nakle inhisar ettirilir; diğer kısımların fetva mecmualarında hazfedilmesi alışılmış bir uygulamadır.
+* Fetvalar III. (IX.) yüzyıldan sonra genellikle yazılı verilmeye başlandı; soru kısmı "es-suâl, el-mes'ele", cevap kısmı "el-cevâb" ile başlar.
+* İftâ vesikasının on bölümü: dua, soru başlangıcı, soru, rica, "Allāhü a'lem", cevap, isim, tevazu ifadesi, af dileği, kaynak.
+* Osmanlı fetvalarında "vallāhü a'lem" çoğunlukla başta, "el-cevâb"dan sonra yazılırdı.
+* Fetvada gerçek isimler yerine Zeyd, Amr, Bekir, Hind, Zeyneb gibi adlar kullanılır.
+* Avamın delil istemesi hoş görülmez; Osmanlı'da müftüler kaynak gösterir, şeyhülislâmlar göstermek zorunda değildi.
+
+## Bir Fetva Örneği
+~ "Allāhümme yâ veliyye't-tevfîk nes'elüke'l-hidâyete ilâ sevâi't-tarîk. Bu mesele beyanında eimme-i Hanefiyye'de cevap ne veçhiledir ki: Başsız çakşıra Zeyd topuğu örtmez mesh kaplayıp üzerine mesh etmek şer'an câiz olur mu? Beyan buyurulup musâb oluna. el-Cevâb: Allāhü a'lem, örtmek gerektir. Ketebehû Ebü's-Suûd el-hakīr ufiye anh" (İlmiyye Salnâmesi, s. 383).
+| Bölüm | Örnekteki karşılığı
+| Dua ve münâcât | Allāhümme yâ veliyye't-tevfîk nes'elüke'l-hidâyete ilâ sevâi't-tarîk
+| Soru başlangıcı | Bu mesele beyanında eimme-i Hanefiyye'de cevap ne veçhiledir ki
+| Soru | Başsız çakşıra Zeyd topuğu örtmez mesh kaplayıp üzerine mesh etmek şer'an câiz olur mu?
+| Rica ve istirham | Beyan buyurulup musâb oluna
+| Fetva başlangıcı tabiri | Allāhü a'lem
+| el-Cevâb | Örtmek gerektir
+| Fetvayı verenin ismi | Ketebehû Ebü's-Suûd
+| Tevazu ifadesi | el-hakīr
+| Allah'tan af dileği | ufiye anh
+| Fetvanın dayandığı kaynak | İlmiyye Salnâmesi, s. 383
+* Ebüssuûd'un mest fetvasında "Allāhü a'lem" ibaresi "el-Cevâb"dan hemen sonra gelir; cevap "örtmek gerektir" şeklinde vecizdir.
+
+## Osmanlı Fetva Belgesi ve Bir Fetvanın Yolculuğu
+¶ Osmanlı fetva kâğıtları (pusula) standart bir formata sahipti; bu format günümüz hukuk dilekçelerine benzer. Fetva süreci üç ana ayak üzerine kuruludur: müsteftî, müftî ve fetva emini. Osmanlı'da müsteftî sıradan bir vatandaş olabileceği gibi bir davanın gidişatını belirlemek isteyen bir taraf veya padişahın kendisi de olabilirdi. Osmanlı hiyerarşisinde en üst müftü şeyhülislamdır; taşrada ise sancak ve kaza müftüleri bulunur.
+: Mesele = Fetva kâğıdının soru kısmı; müsteftî derdini uzun uzun anlatmaz, fetvahane kâtipleri soruyu fıkhî bir kalıba dökerdi.
+: el-Cevap = Fetva belgesinin alt kısmında cevabın yazıldığı bölüm; cevaplar genellikle "olur / olmaz", "câizdir / câiz değildir", "verir / lâzım gelir" gibi çok kısa ve nettir, tartışma yapılmaz.
+: Ketebehû = Fetvanın en altındaki imza; şeyhülislamın kendine has imzasıdır ve genelde "Allah onun kusurlarını affetsin" manasına gelen bir dua ile biter.
+: Nukūl = Verilen fetvanın fıkıh kitaplarındaki dayanağı; fetva kâğıdının altına bazen küçük harflerle "Şu kitabın şu sayfasında şöyle yazar" diye not düşülürdü.
+: Fetva mecmuası = Verilen fetvaların toplandığı kitaplar; kadılar benzer davalarda bu mecmualara bakarak karar verirdi (Behcetü'l-fetâvâ gibi).
+### Bir Fetvanın Yolculuğu
+>> Müsteftî (vatandaş) sorunu getirir.
+>> Fetvahane kâtipleri soruyu "Zeyd ve Amr"lı formata (mesele) döker.
+>> Fetva emini kitaplara bakar, cevabı hazırlar (müsvedde).
+>> Şeyhülislam (müftî) kontrol eder ve imzalar (el-Cevap).
+>> Belge vatandaşa verilir; vatandaş bunu mahkemede kadıya delil olarak sunar.
+* Osmanlı fetva kâğıdına pusula denir; soru kısmı "mesele", cevap kısmı "el-Cevap", imza "ketebehû"dur.
+* Fetvanın yolculuğu: müsteftî → kâtipler (mesele) → fetva emini (müsvedde) → şeyhülislam (imza) → mahkemede kadıya delil.
+
+## Fetvanın Kayıt Usûlü
+### Klasik Dönemde Fetva Kaydı
+- **Şifahî fetvalar:** Meclislerde, medreselerde ve benzeri yerlerde sözlü olarak verilen fetvalar.
+- **Yazılı fetvalar:** Yazılı fetvada soru metni, cevap, müftünün adı, mühür veya imza bulunur.
+### Osmanlı Fetva Bürokrasisi
+¶ Osmanlı'da fetva bürokrasisinin unsurları şunlardır: şeyhülislâm (en yüksek fetva mercii), fetva eminleri, metin standardı ve fetva defterleri (arşiv). II. Mahmud döneminde merkezîleştirilen Fetvahâne "pusula, fetva ve ilâmât" odalarından müteşekkil hale gelmiştir.
+### Modern Dönemde Fetva Dili ve Kaydı
+- Kurumsal fetva heyetleri.
+- Açıklayıcı dil.
+- Dijital arşivler.
+| Dönem | Fetvanın kaydı
+| Klasik dönem | Şifahî fetvalar (meclis, medrese) ve yazılı fetvalar (soru, cevap, müftünün adı, mühür / imza)
+| Osmanlı | Şeyhülislâm, fetva eminleri, metin standardı, fetva defterleri (arşiv)
+| Modern dönem | Kurumsal fetva heyetleri, açıklayıcı dil, dijital arşivler
+* Yazılı fetvada soru metni, cevap, müftünün adı ve mühür / imza bulunur.
+* Osmanlı fetva bürokrasisi: şeyhülislâm, fetva eminleri, metin standardı, fetva defterleri.
+* Modern dönemde kurumsal heyetler, açıklayıcı dil ve dijital arşivler öne çıkar.

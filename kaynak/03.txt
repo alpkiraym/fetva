@@ -1,0 +1,103 @@
+# Fetvada Kaynaklardan Faydalanma Usûlü
+> Fetva ile kaynak ilişkisi; kaynakların hiyerarşisi; fetvada muteber olmayan eserler; tercih ve tashihe dikkat; kaynaklardan faydalanma âdâbı; mukallid müftîde aranan şartlar; yanlış nakil örnekleri; mercûh görüşle amel.
+
+## Fetva ve Kaynak İlişkisinin Önemi
+¶ Fetva verme (iftâ) süreci, İslâm hukukunda büyük bir sorumluluk gerektiren ve belirli metodolojik kurallara bağlı olarak yürütülen bir faaliyettir. Fetva, dinî bir hükmün açıklanması veya ortaya konulmasıdır. Bu süreç, sadece bilgiye sahip olmayı değil, aynı zamanda bu bilginin doğru kaynaklardan elde edilmesini de zorunlu kılar. Fıkıh geleneğinde fetva, ya doğrudan nasslardan (Kur'an ve Sünnet) ictihad yoluyla ya da yerleşik bir mezhebin birikiminden tahrîc (var olan hükümden yeni hüküm çıkarma) veya nakil yoluyla verilir. Tarihsel süreçte müctehid imamlar devrinden sonra müftülerin ana kaynağı fıkıh kitapları ve fetva mecmuaları olmuştur.
+¶ Hanefî mezhebinde yazılan kitaplar, itibar edilip edilmeme bakımından birbirinden farklıdır. Bir araştırmacı, müftü veya kadı, araştırma, fetva ve hüküm vermede itibar edilen ve güvenilen kaynaklara başvurmalıdır. Bunun için mezhebin önde gelen âlimlerinin güvenilir olduğunu açıkladıkları kitapları bilmeleri ve bu kitapları esas almaları gerekir.
+¶ Nitekim Leknevî (ö. 1304) "Müftînin muteber kitaplara müracaat etmede çaba sarf etmesi gerekir. Her kitaba itibar etmez" der.
+* Fetva nasslardan ictihadla ya da mezhep birikiminden tahrîc veya nakil yoluyla verilir; müctehid imamlardan sonra müftülerin ana kaynağı fıkıh kitapları ve fetva mecmuaları olmuştur.
+* Leknevî'ye göre müftî muteber kitaplara başvurmalı, her kitaba itibar etmemelidir.
+
+## Kaynakların Hiyerarşisi ve Fetvada Kaynak Seçimi
+¶ Müftü, önüne gelen bir meselede rastgele bir kitaba başvuramaz. Kaynakların güvenilirliği ve mezhep içindeki derecesi hayati önem taşır.
+>> Zâhirü'r-rivâye eserleri: Hanefî mezhebi özelinde fetvada esas alınacak en temel kaynaklar İmam Muhammed'in Zâhirü'r-rivâye veya el-Usûl olarak bilinen altı kitabıdır: el-Mebsût, el-Câmiu's-sağîr, el-Câmiu'l-kebîr, es-Siyeru'l-kebîr, es-Siyeru's-sağîr ve ez-Ziyâdât. Bu eserlerdeki görüşler tevatür veya meşhur yolla nakledildiği için en güvenilir kaynak kabul edilir.
+>> Nevâdir: Eğer bir mesele bu temel eserlerde yoksa daha az güvenilir rivayetleri içeren nevâdir türü eserlere bakılır.
+>> Vâkıât / nevâzil: Sonra sonraki fakihlerin ictihadlarını içeren vâkıât ve nevâzil türü eserlere bakılır.
+¶ Mütekaddimûn ve müteahhirûn ayrımı: Kaynak seçiminde öncelik genellikle mütekaddimûn fakihlerinin eserlerine verilir. Çünkü sonraki dönem müteahhirûn eserlerinde nakil hataları veya yanlış anlamalar bulunabilmektedir.
+! Mezhep içi kaynak hiyerarşisi ve bu kitaplar 4. ünitede ayrıntılı olarak işlenmektedir.
+* Hanefî fetvasında sıra: zâhirü'r-rivâye (İmam Muhammed'in altı kitabı) → nevâdir → vâkıât / nevâzil.
+* Kaynak seçiminde mütekaddimûnun eserlerine öncelik verilir; müteahhirûn eserlerinde nakil hataları bulunabilir.
+
+## Kaynak Olarak Kullanılmayacak Eserler
+¶ Fetva usûlünde bazı kitaplardan hüküm çıkarmak veya nakilde bulunmak yasaklanmış veya uygun görülmemiştir. Sadece son dönem kitaplarından birine, özellikle de Kuhistânî'nin Şerhu'n-Nukāye'si, Haskefî'nin ed-Dürrü'l-muhtâr'ı, İbn Nüceym'in el-Eşbâh ve'n-nezâir'i ve benzerleri gibi tahkik edilmemiş olanlarına müracaat ederek verilen fetvalara güvenilmez. Bu eserler şunlardır:
+### Muhtasar ve Muğlak Eserler
+¶ İbn Âbidîn Kuhistânî, ed-Dürrü'l-muhtâr ve el-Eşbâh gibi bazı kitapların, aşırı özet olmaları ve bilmeceyi andıran ifadeleri sebebiyle yanlış anlamaya müsait olduklarını, bu yüzden sadece bu kitaplara bakarak fetva vermenin caiz olmadığını belirtir. Bu eserler, şerhlerine ve haşiyelerine bakılmadan tek başına kaynak olarak kullanılmamalıdır. Yazarları önde gelen güvenilir âlimler olmasına rağmen ifadeleri çok kısa tutulduğu için anlaşılmaları zordur; bu kitaplardan fetva verecek kişiler hataya düşebilirler. Bu kitaplarda aynı zamanda nakillerde düşmeler de vardır.
+### Fıkıh Dışı Eserler
+¶ Müellifleri büyük âlimler olsa bile, tefsir, hadis, tasavvuf, menkıbe ve tarih kitaplarından doğrudan fıkhî hüküm çıkarılarak fetva verilmemelidir. Çünkü bu eserlerin dili ve amacı fıkhî kesinlikten farklı olabilir. Bu kitaplarda bulunan görüşler çoğunlukla mezhepte tercih edilen görüşler olmaz.
+### Hatalı ve Zayıf Görüşleri Barındıran Eserler
+¶ Mezhep içinde mercûh (tercih edilmemiş, zayıf) sayılan görüşleri savunan veya sıkça nakleden kitaplara itibar edilmez. Bu gruptaki kitapların yazarları, ilim ve fıkıh ile bilinmelerine rağmen, sahih rivayetlerle yetinmeyip buldukları her görüş ve rivayeti tahkik etmeden kitaplarına almışlardır. Zâhidî'nin (ö. 658) el-Kunye'si âlimler nezdinde zayıf rivayetleriyle meşhurdur; bunun sebebi rivayetleri nakletmedeki tesahülüdür.
+### Muteber Olmayan Kaynakların Özellikleri
+| Ölçüt | Açıklama | Örnek eser
+| 1. Kitabın anlaşılamayacak derecede kısa olması | İfadeler çok kısa olduğu için anlaşılmaz, nakillerde düşmeler olur | Haskefî, ed-Dürrü'l-muhtâr · İbn Nüceym, el-Eşbâh ve'n-nezâir · Kuhistânî, Şerhu'n-Nukāye
+| 2. Yazarın ve fıkhî durumunun bilinmemesi | Yazarın güvenilir bir fakih olup olmadığı bilinmez, kitabına bulduğu her şeyi alır | Hulâsatü'l-Keydânî · Hizânetü'r-rivâyât · Kuhistânî, Câmiu'r-rumûz · Molla Miskîn, Şerhu'l-Kenz
+| 3. Yazarın zayıf rivayetleri toplaması | Tahkik etmeden her görüşü almıştır | Zâhidî, Kunyetü'l-münye
+| 4. Kitabın nüshasının çok nadir bulunması | Sahih nüshası bulunduğundan emin olunmadıkça ve nüshaları karşılaştırılıp tahkik edilmedikçe itimat edilmez; mevcut baskıları hatalarla doludur | Aynî, el-Binâye şerhu'l-Hidâye · Ebü'l-Leys es-Semerkandî, Nevâzil
+| 5. Kitabın yazara nispetinde şüphe bulunması | Tanınan bir âlime nispet edilse de nispet şüphelidir | Ebû Yûsuf'a nispet edilen el-Mehâric ve'l-hiyel (sahih olan, kitabın Ebû Yûsuf'a ait olmadığıdır)
+| 6. Kitabın fıkıh dışında başka bir ilim hakkında olması | Tasavvuf, tefsir, hadis, dua kitaplarındaki fıkhî görüşler çoğunlukla mezhepte tercih edilen görüş olmaz | Aynî, Umdetü'l-kārî · İbn Melek, Mebâriku'l-ezhâr · Aliyyü'l-Kārî, Mirkātü'l-mefâtîh
+* Fetvada muteber olmayan kaynakların altı özelliği: aşırı kısalık, yazarın bilinmemesi, zayıf rivayetleri toplama, nüshanın nadirliği, nispetin şüpheli olması, fıkıh dışı ilim kitabı olması.
+* ed-Dürrü'l-muhtâr ve el-Eşbâh şerh ve haşiyelerine bakılmadan tek başına kaynak olarak kullanılmaz.
+* Zâhidî'nin el-Kunye'si zayıf rivayetleriyle meşhurdur; el-Mehâric ve'l-hiyel'in Ebû Yûsuf'a nispeti sahih değildir.
+
+## Tercih ve Tashihe Dikkat Etmek
+¶ Müftü, kaynaklarda bulduğu her görüşle amel edemez. Mezhep imamlarının ve yetkin fakihlerin "Sahih olan budur.", "Fetva buna göredir." (bihî yüftâ), "En doğru olan budur." gibi ifadelerle tercih ettikleri râcih görüşü esas almalıdır. Eğer bir konuda farklı rivayetler varsa ve hangisinin tercih edildiği belirtilmemişse İmam-ı Âzam'ın görüşü, sonra sırasıyla Ebû Yûsuf, İmam Muhammed, Züfer ve Hasan b. Ziyâd'ın görüşleri esas alınır. Ancak bazen örfün değişmesi veya zaruret hali daha alt tabakadaki bir âlimin görüşünün veya zayıf bir kavlin tercih edilmesini gerektirebilir. Bu, ehliyetli müftünün yapabileceği bir işlemdir.
+* Müftî "sahih olan budur, fetva buna göredir" gibi ifadelerle tercih edilmiş râcih görüşü esas alır; tercih belirtilmemişse Ebû Hanîfe, Ebû Yûsuf, Muhammed, Züfer ve Hasan b. Ziyâd sırası izlenir.
+
+## Kaynaklardan Faydalanma Yöntemi ve Âdâbı
+- **Hoca faktörü:** Sadece kitap okuyarak müftü olunmaz. Fıkıh ilmini yetkin bir hocadan öğrenmeden sırf kitaplara bakarak fetva vermek caiz görülmemiştir. Kişi ne kadar okursa okusun, ilmi ehlinden almalıdır.
+- **Tahkik ve karşılaştırma:** Müftü, elindeki nüshaların doğruluğundan emin olmalıdır. Özellikle yazma eserlerde veya baskı hataları olabilecek metinlerde, hükmü birden fazla kaynaktan teyit etmek gerekir.
+- **Delillendirme:** Modern dönemde fetvaların sadece "caizdir / değildir" şeklinde değil, dayandığı âyet, hadis ve fıkıh kitaplarındaki yerlerinin belirtilerek verilmesi fetvanın güvenilirliğini artırır.
+* Sadece kitap okuyarak müftü olunmaz; ilim ehlinden alınmalıdır.
+* Müftî nüshaların doğruluğundan emin olmalı, hükmü birden fazla kaynaktan teyit etmelidir.
+
+## Mukallid Müftîde Aranan Şartlar
+¶ Mezhep imamının fetvasını nakleden mukallid müftîde şu şartlar aranır:
+1. Mezhep imamına nispet edilen görüşlerin nispetini ve sıhhatini araştırıp tashih etmesi.
+2. Mezhebe ait kitapların üslubunu, ehil hocalardan okumak suretiyle bilmesi.
+3. Muhtelif rivayetler arasından râcihini ve mercûhunu, sahihini ve zayıfını ashâb-ı tercih vasıtasıyla bilmesi.
+4. Bütün bunlardan sonra râcih görüşü kendisine sorulan cüzî meseleye indirgemesi. Bu da fıkhî meleke sayesinde olur; böylece sorulan meseleyi doğru anlamada ve hükmü tatbik etmede bir nevi ictihad etmiş olur.
+5. Güncel meseleleri, yerleşik örfü, zamanın şartlarını ve illetin yeni ortaya çıkan meselede tahakkuk edip etmediğini iyi bilmesi.
+* Mukallid müftî görüşün imama nispetini tahkik eder, kitapların üslubunu hocadan öğrenir, râcihi mercûhtan ayırır ve râcih görüşü cüzî meseleye uygular.
+
+## Yanlış Nakil ve Mercûh Görüşle Hüküm Örnekleri
+¶ Râcihe uymak vâcip olmasına rağmen, haşiye ve şerhten yoksun bazı eserlerde mercûh görüşle amel etmek nakledilmiş ve bu hata üzerine ona tâbi olanlar olmuştur. Bu kitapların çok muhtasar olmasından dolayı hazifler ve sakıtlar çoktur; dolayısıyla mezhepten hiçbir imamın demediği veya mercûh olan kavli nakletmişlerdir. Müteahhirîne ait yaklaşık yirmi kitapta bir görüşün naklinde ittifak edilmiştir; bu görüş ilk ortaya koyanın yanıldığı hatalı bir görüştür, ondan sonra gelenler de bunu ondan nakletmişlerdir.
+### Kur'an Okuması İçin Ücretle Birini Kiralama (İsti'câr) Meselesi
+¶ Kudûrî şerhi el-Cevhere sahibi (el-Haddâd), müftâ-bih olanın sırf Kur'an tilaveti için ücretle birini kiralamanın cevazı olduğunu söylemiştir. Halbuki durum aksinedir; cevaz, Kur'an'ın talimi üzerinedir. Ondan sonra gelen âlimler de bu konuda ona tâbi oldular ve onun bu görüşünü naklettiler. Bu, açık bir hatadır.
+¶ Üç imamımız Ebû Hanîfe, Ebû Yûsuf ve Muhammed'den gelen nakiller "ibadetlerde isti'cârın bâtıl olduğu" üzerinde ittifak etmektedir. Ancak onlardan sonra gelen tahrîc ve tercih ehli müctehidler, zaruretten dolayı Kur'an talimi konusunda isti'cârın sahih olduğuna fetva verdiler. Çünkü öğreticiler devlet hazinesinden istihkak alıyorlardı, ancak bu kesildi. Eğer bu konuda isti'câr ve ücret alma sahih olmazsa, öğreticilerin kazanç elde etme ihtiyaçları nedeniyle Kur'an'ın yok olması söz konusu olur ki, bu da dinin yok olması demektir.
+¶ Zikredilen zaruretler bulunmaksızın "Kur'an okuma karşılığında isti'cârın sahih olduğunun müteahhirînin görüşü olduğunu" söylemek doğru olamaz. Çünkü asırlar geçse ve bir kimse diğer bir kimseyi bu konuda ücretle kiralamasa hiçbir zarar ortaya çıkmaz. Bilakis, Kur'an kazanç kapısı ve ticareti yapılan bir meslek haline geldiği için zarar, isti'câr yapmakla meydana gelir. Bu şekilde ücret karşılığı okuyanlar, sırf Allah rızası için hiçbir şey okumazlar; bu, bir fiili Allah rızası dışında bir şey için yapmak isteme şeklindeki açık bir riyadır.
+### Peygamber Efendimize Sövenin Tövbesinin Kabul Edilmeyeceği Meselesi
+¶ el-Fetâva'l-Bezzâziyye sahibi "Bize göre öldürülmesi gerekir ve müslüman olsa dahi tövbesi kabul edilmez" şeklinde nakilde bulunur. Bu görüşü Mâlikî Kādî İyâz'ın eş-Şifâ adlı eserine ve Hanbelî İbn Teymiyye'nin es-Sârimü'l-meslûl adlı eserine dayandırır. Ondan sonra gelenlerin tamamı onun görüşüne tâbi olurlar ve bunu kitaplarında zikrederler. Hatta muhakkiklerin sonuncusu İbnü'l-Hümâm ve ed-Dürer ve'l-Gurer sahibi de eş-Şifâ ve es-Sârimü'l-meslûl'deki görüşün Şâfiîlerin ve Hanbelîlerin mezhep görüşü ve İmam Mâlik'ten gelen iki rivayetten biri olduğunu belirtir. Oysa Hanefîlere göre tövbenin kabul olacağı şeklinde bir naklin olduğu kesindir. Bu görüş Ebû Yûsuf'un Kitâbü'l-Harâc'ı, Şerhu Muhtasari't-Tahâvî, en-Nütef ve benzer erken dönem mezhep kitaplarında nakledilir.
+### Helak İddiası Bulunması Durumunda Rehnin Tazmini
+¶ ed-Dürer ve İbn Melek'in Şerhu'l-Mecma' adlı eserinde, "delil aranmaksızın helak iddiasında bulunmakla rehnin tazmininin gerekeceği" zikredilir; et-Tenvîr metninde de bu ikisine tâbi olunur. Bundan çıkan sonuç; rehnedilenin değerinin ne kadar olursa olsun tazmin edileceği, delil bulunduğunda ise hiçbir şey tazmin edilmeyeceğidir. Halbuki bu, İmam Mâlik'in görüşüdür. Hanefî mezhebine göre ise helakin sübûtuna dair delil olup olmaması arasında fark olmaksızın tazmin, rehnin kıymeti ve borcun miktarından az olanın değerince yapılır.
+| Mesele | Yanlış nakledilen (mercûh) | Râcih olan
+| Kur'an okuma karşılığı ücret | Sırf tilavet için isti'câr müftâ-bihtir | İbadetlerde isti'câr bâtıldır; zaruretten dolayı yalnız Kur'an talimi için caiz görülmüştür
+| Hz. Peygamber'e söven | Müslüman olsa da tövbesi kabul edilmez, öldürülür | Tövbesi kabul edilir (Kitâbü'l-Harâc, Şerhu Muhtasari't-Tahâvî, en-Nütef)
+| Rehnin helakı | Delil yoksa tazmin edilir, delil varsa edilmez (İmam Mâlik'in görüşü) | Delil olsun olmasın, rehnin kıymeti ile borçtan az olanı kadar borçtan düşer
+* el-Cevhere'deki "tilavet için isti'câr müftâ-bihtir" nakli hatadır; zaruretle caiz görülen yalnız Kur'an talimidir.
+* Bezzâziye'nin söven hakkındaki nakli Kādî İyâz ve İbn Teymiyye'ye dayanır; Hanefî erken dönem kitaplarında tövbenin kabul edileceği nakledilir.
+* Rehnin helakında delil şartı İmam Mâlik'in görüşüdür; Hanefîlere göre rehnin kıymeti ile borçtan az olanı tazmin edilir.
+
+## Mercûh Görüşle Amel
+¶ Fetva usulünde asıl olan mezhebin râcih (kuvvetli, tercih edilmiş) görüşüyle amel etmek ve fetva vermektir. Kendisi amel etmek veya başkasına fetva vermek isteyen kişinin, mezhebinin âlimlerinin tercihi olan görüşe uyması gerekir. Mercûh görüşle fetva verilmesi kural olarak cehalet ve icmâya muhalefet sayılmıştır. Hatta oyun ve eğlence amaçlı yapılması fısk olarak nitelendirilmiştir. İki rivayet veya görüşten meşhur olana muttali olmayanın, tercih için derinlemesine incelemede bulunmaksızın arzusuna göre hareket etmesi ve iki görüşten dilediği herhangi bir hükmü tercih etmesi söz konusu olamaz.
+¶ Ancak zaruret, maslahat, örfün değişmesi ve fesâdü'z-zamân (zamanın bozulması) gibi gerekçelerle ehliyetli müftülerin mercûh görüşle fetva verebildiği veya hüküm tesis ettiği istisnaî durumlar vardır. Mercûh görüşle verilen fetva ve hüküm örnekleri şöyledir:
+### İbadet ve Temizlik Konularında Zaruret Hali
+¶ Zor durumda kalan mükellefler için kolaylık sağlamak amacıyla bazı zayıf görüşlerin tercih edildiği görülmektedir:
+- **İhtilam ve gusül:** İmam Ebû Yûsuf'un zayıf (mercûh) sayılan bir görüşüne göre; ihtilam olan kişi uyanırken meninin çıkışını engellerse (imsak ederse) gusül gerekmez. Normal şartlarda bu görüşle amel edilmez. Ancak İbn Âbidîn ve diğer kaynaklar; misafirlikte utanma durumu, aşırı soğuk veya su bulamama gibi zaruret hallerinde, bu zayıf görüşle amel edilmesine ve fetva verilmesine cevaz vermişlerdir.
+- **Kadınların özel halleri:** Fahrulislâm Pezdevî, rahimden gelen akıntının rengi konusunda zor durumda kalan kadınlar için mezhepteki zayıf görüşlerle fetva verilmesini uygun görmüştür.
+- **Yaradan sızan sıvı:** Merğînânî'nin Muhtârâtü'n-nevâzil'de naklettiği, yaradan azar azar ama sürekli çıkan sıvının bir bezle silinse bile abdesti bozmayacağı yönündeki içtihat mezhepte mercûh sayılmıştır. Fakat özür sahibi kimselere, durumlarını kolaylaştırmak için bu içtihatla amele cevaz verilmiştir. İbn Âbidîn, geçirdiği bir cilt rahatsızlığı nedeniyle kendisinin de Merğînânî'nin içtihadıyla amel ettiğini bildirmiştir.
+### Aile Hukukunda (Nikâh ve Talâk) Değişim ve Maslahat
+¶ Aile birliğinin korunması veya suistimallerin önlenmesi amacıyla mercûh görüşlerin devreye girdiği örnekler mevcuttur:
+- **Velisiz nikâhın yasaklanması:** Hanefî mezhebinin kurucuları İmam-ı Âzam ve Ebû Yûsuf'a göre yetişkin bir kız, velisinin izni olmadan evlenebilir (râcih görüş). Ancak Osmanlı Şeyhülislâmı Ebüssuûd Efendi zamanın bozulmasını (fesâdü'z-zamân) ve suistimalleri gerekçe göstererek mezhep içinde mercûh konumda olan İmam Muhammed'in "Velisiz nikâh olmaz." görüşünü esas almış ve mahkemelere bu yönde talimat vermiştir. Böylece zayıf görüş, kamu otoritesiyle müftâ-bih hale gelmiştir.
+- **Kaybolan kocanın (mefkûd) eşinin durumu:** Hanefî mezhebinde kocası kaybolan kadının, eşinin yaşıtları ölünceye kadar beklemesi gerekir. Bu, kadınlar için büyük bir mağduriyet oluşturduğu için, Osmanlı'nın son dönemlerinde ve Fetvâhâne-i Âlî kararlarında, Mâlikî mezhebinin görüşünden (dört yıl bekleme süresi) istifade edilerek fetva verilmiştir. Ebüssuûd Efendi de nafaka zarureti oluştuğunda bu konuda Şâfiî mezhebiyle amel edilmesine (teşeffu') cevaz vermiştir.
+### Zayıf Kavil ile Amel, Fetva ve Kazâ
+| Konu | Hüküm
+| Şâfiîlere göre | Kişinin kendi şahsı için zayıf kavil ile amel etmesi caizdir; ancak fetva ve kazâda caiz değildir
+| Hanefîlere göre | Hiçbir şekilde caiz değildir; çünkü mercû'un anh ile veya mercûh ile amel edilmez, bu mensûh hükmündedir
+| Zaruret hali | Iztırar ve zaruret halinde müftî zayıf kavle göre fetva verebilir; bunu ancak müctehid yapabilir
+| Kazâ | Hâkim müctehid ise mezhebin râcih kavline göre hükmeder; müctehid değilse meşhur kavle göre hükmeder; zayıf kavil veya başka mezheple, sultanın emri hariç, hükmetmez
+!! Mercûh görüşle hüküm ve fetva vermek icmâya aykırıdır. Müftî ile kadı arasında, müftînin hükmünün bildirim, kadının hükmünün ise bağlayıcı olması dışında bu bakımdan bir fark yoktur.
+* Mercûh görüşle fetva kural olarak cehalet ve icmâya muhalefettir; oyun amaçlı yapılması fısktır.
+* İstisna gerekçeleri: zaruret, maslahat, örfün değişmesi ve fesâdü'z-zamân.
+* Ebû Yûsuf'un ihtilamda imsak görüşü zaruret halinde (misafirlik, soğuk, su yokluğu) uygulanabilir.
+* Ebüssuûd Efendi fesâdü'z-zamân gerekçesiyle İmam Muhammed'in "velisiz nikâh olmaz" görüşünü esas almıştır.
+* Mefkûdun eşi için Mâlikî mezhebinin dört yıllık bekleme süresinden istifade edilmiştir.
+* Şâfiîlere göre zayıf kavil kişinin kendi ameli için caiz, fetva ve kazâda caiz değildir; Hanefîlere göre hiçbir şekilde caiz değildir.

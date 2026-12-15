@@ -1,0 +1,130 @@
+# Mefhûm-ı Muhâlefe ve Örfün Fetvadaki Yeri
+> Mantûk ve mefhûm; mefhûm-ı muvâfaka ve mefhûm-ı muhâlefe çeşitleri ve hücciyeti; rivayetlerin mefhumu ile amel; örf ve âdetin tanımı ve delil değeri; örfün değişmesiyle hükümlerin değişmesi; örfün kısımları.
+
+## Delâlet Çeşitleri: Mantûk ve Mefhûm
+¶ Mâlikî, Şâfiî ve diğer usul bilginlerine (cumhura) göre delâlet iki nevidir: delâletü'l-mantûk ve delâletü'l-mefhûm. Hanefîler ise delâleti dörde ayırır: ibâretü'n-nass, işâretü'n-nass, delâletü'n-nass ve iktizâü'n-nass.
+: Delâletü'l-mantûk = Lafzın, sözde zikri geçen ve ifade edilen bir şeyin hükmüne delâlet etmesi; Hanefîlerdeki ibârenin, işâretin ve iktizânın delâletini kapsar.
+: Delâletü'l-mefhûm = Lafzın, sözde zikri geçmeyen ve ifade edilmeyen bir şeyin hükmüne delâlet etmesi; cumhura göre mefhûmü'l-muvâfaka ve mefhûmü'l-muhâlefe olmak üzere iki kısımdır.
+| Cumhur | Hanefîler
+| Delâletü'l-mantûk | İbâretü'n-nass, işâretü'n-nass, iktizâü'n-nass
+| Mefhûmü'l-muvâfaka | Delâletü'n-nass
+| Mefhûmü'l-muhâlefe | Şâriin sözünde hüccet kabul edilmez
+* Cumhura göre delâlet mantûk ve mefhûm olmak üzere ikidir; mefhûm da muvâfaka ve muhâlefe olarak ikiye ayrılır.
+* Hanefîler delâleti dörde ayırır: ibâre, işâret, delâlet ve iktizâ.
+
+## Mefhûmü'l-Muvâfaka
+: Mefhûmü'l-muvâfaka = Lafzın, incelemeye ve içtihada gerek duyulmaksızın sırf dil unsuruna dayanarak anlaşılan illetteki müştereklik sebebiyle mantûkun (sözde geçen durumun) hükmünün meskûtün anh (sözde geçmeyen durum) için de sabit olduğuna delâlet etmesi.
+¶ Buna mefhûmü'l-muvâfaka denmesi, meskûtün anh olan hükmün mantûkun bih olan hükme muvâfık bulunmasından ötürüdür. Bu, fahve'l-hıtâb, lahnü'l-hıtâb ve kıyâs-ı celî isimleri ile de anılır; Hanefîlerdeki "delâletü'n-nass"ın karşılığıdır.
+~ "Onlara üff bile deme" lafzının, anne babayı dövmenin haramlığına delâlet etmesi.
+* Mefhûmü'l-muvâfaka içtihada gerek duyulmadan dilden anlaşılır; Hanefîlerde delâletü'n-nass, ayrıca fahve'l-hıtâb, lahnü'l-hıtâb ve kıyâs-ı celî denir.
+
+## Mefhûmü'l-Muhâlefe ve Çeşitleri
+: Mefhûmü'l-muhâlefe = Sözün, mantûkun hükmünün, hükümde dikkate alınan kayıtlardan birini taşımaması sebebiyle meskûtün anh hakkında geçerli olmadığına delâlet etmesi; delîlü'l-hıtâb da denir.
+¶ Bunun mefhûmü'l-muhâlefe diye isimlendirilmesi, meskûtün anh olan hükmün mantûkun bih olan hükme muhalif bulunmasından ötürüdür. Mantûkun hükmüne konan kayıtlar bakımından mefhûmü'l-muhâlefenin birçok çeşidi vardır. Başlıcaları şunlardır:
+### Mefhûmü's-Sıfat
+¶ Hükmü bir vasıf ile kayıtlanmış nassın, bu vasfı taşımayan durumlar hakkında o hükmün geçerli olmadığına delâlet etmesidir.
+~ Hz. Peygamber'in "Sâime olan davardan zekât gerekir" hadisi, mantûku ile, "sâime" vasfını taşıyan yani senenin çoğunu âmmeye ait otlaklarda beslenerek geçiren koyunlardan zekât verilmesinin vâcip olduğunu göstermektedir. Hadis, mefhûm-ı muhâlifi ile de, besi koyunlarında zekâtın vâcip olmadığına delâlet etmektedir; çünkü mantûk hakkındaki hükmün kayıtlandığı vasıf bu hayvanlarda bulunmamaktadır.
+### Mefhûmü'ş-Şart
+¶ Hükmü şart edatlarından biri ile belirli bir şarta bağlanmış nassın, bu şartın bulunmadığı durumlarda o hükmün geçerli olmadığına delâlet etmesidir.
+~ "Şayet hamile iseler, doğum yapıncaya kadar nafakalarını karşılayın" (et-Talâk 65/6) âyeti, mantûku ile, bâin talâkla boşanan kadının hamile olması halinde nafakasının karşılanması gerektiğini göstermektedir. Hüküm "hamilelik" durumunun bulunmasına bağlandığına göre, nass mefhûm-ı muhâlifi ile de hamile olmayan böyle kadınlar için nafaka mükellefiyetinin bulunmadığına delâlet etmektedir.
+### Mefhûmü'l-Gāye
+¶ Hükmü belirli bir sınır ile kayıtlanmış nassın, bu sınırdan sonra o hükmün geçerli olmadığına delâlet etmesidir.
+~ "Sabahın beyaz ipliği (aydınlığı) siyah ipliğinden (karanlığından) ayırt edilinceye kadar yiyin, için. Sonra gece oluncaya kadar orucu tamamlayın" (el-Bakara 2/187) âyetinde geçen "hattâ" kelimesi, kendinden önceki mananın sınırını ve son bulduğunu gösterir. Nass, mantûku ile ramazan gecelerinde fecre kadar yiyip içmenin mubah olduğuna; mefhûm-ı muhâlifi ile de fecirden sonra yiyip içmenin haram olduğuna delâlet etmektedir. "Başka bir eşle nikâhlanıncaya kadar" ifadesi de buna örnektir.
+### Mefhûmü'l-Aded
+¶ Hükmü belirli bir sayı ile kayıtlanmış nassın, bu sayının dışında o hükmün yerine gelmeyeceğine delâlet etmesidir.
+~ "Zina eden kadın ve zina eden erkeğin her birine yüz değnek vurun" (en-Nûr 24/2) âyetinde öngörülen ceza "yüz" değnek olarak belirlenmiştir; bunun mefhûm-ı muhâlifinden, bu miktarı aşmanın câiz olmadığı anlaşılmaktadır. "Seksen değnek" ifadesi de buna örnektir.
+### Mefhûmü'l-Lakab
+¶ Hükmün müştak olmayan bir isim ile sınırlı olmasıdır.
+~ "Koyunlarda zekât vardır" sözünün mefhumu, koyun dışındakilerde zekât olmadığıdır; "Muhammed Allah'ın resulüdür" âyetinin mefhûm-ı muhâlifi ise "Muhammed dışındakiler Allah'ın resulü değildir" şeklindedir.
+| Çeşit | Kayıt | Örnek
+| Mefhûmü's-sıfat | Vasıf | Sâime olan davardan zekât gerekir
+| Mefhûmü'ş-şart | Şart edatı | Hamile iseler nafakalarını karşılayın
+| Mefhûmü'l-gāye | Sınır (hattâ) | Fecir ağarıncaya kadar yiyin, için
+| Mefhûmü'l-aded | Sayı | Yüz değnek (seksen değnek) vurun
+| Mefhûmü'l-lakab | Müştak olmayan isim | Koyunlarda zekât vardır
+* Mefhûmü'l-muhâlefenin çeşitleri: sıfat, şart, gāye, aded ve lakab.
+* Sâime hadisi sıfat, Talâk 65/6 şart, Bakara 2/187 gāye, Nûr 24/2 aded mefhumuna örnektir.
+
+## Mefhûm-ı Muhâlifin Hüccet Sayılıp Sayılmayacağı
+¶ Mefhûm-ı muvâfakaya itibar etmede ittifak vardır. Usulcüler arasındaki ihtilâf, Kur'ân ve Sünnet nasslarında mefhûm-ı muhâlife göre amel edilip edilemeyeceği hususundadır. Cumhur (Şâfiîler ve diğerleri) bunlarda da mefhûm-ı muhâlifin hüccet olduğu ve ona göre amel etmek gerektiği görüşündedir; Şâfiîlere göre mefhûm-ı lakab dışındakiler muteberdir. Hanefîlere göre ise şer'î nasslarda mefhûm-ı muhâlif hüccet değildir ve ona göre amel edilemez.
+| | Cumhurun delili | Hanefîlerin delili
+| Görüş | Nasslarda da mefhûm-ı muhâlif hüccettir | Şâriin kelâmında hüccet değildir; insanların sözünde hüccettir
+| Gerekçe | Nasslarda yer alan kayıtlar mutlaka bir maksada binaen konmuştur. Müctehid bir nasstaki kaydın hangi maksatla konulduğunu araştırdıktan sonra, hükmün kaydın bulunduğu durumlara tahsisi ve bulunmadığı durumlarda yok sayılması dışında bir maksadın olmadığını anlarsa, nassı bu kayda göre yorumlaması gerekir | Sözde yer alan kayıtlar çok çeşitli maksatlara binaen konulur. Kaydın belirli bir maksat için konulduğu ortaya çıkmazsa, bundan maksadın hükmü kaydın bulunduğu durumlara tahsis olduğu söylenemez. Beşer sözünden farklı olarak Şâriin sözündeki bütün maksatları kuşatamayız; insanların gayelerini ve maksatlarını kuşatmak ise mümkündür
+### Rivayetlerin Mefhumu ile Amel
+¶ Hanefîlerde mefhûm-ı muhâlefe bütün çeşitleriyle beraber sadece Şâriin kelâmında geçerli değildir; sahâbe kelâmında veya diğer insanların kelâmında ise mefhûm-ı lakab hariç itibar edilir. Özetle şimdi amel, Şâriin kelâmı dışındakilerde mefhuma itibar iledir. Çünkü Şâriin kelâmında bir şeyi belirlemek, o şeyin faydasının onun dışındakilerin nefyedilmesinde olduğu anlamına gelmez; onun kelâmı belâgatın madenidir, muradı belirlenen dışında bir şey olabilir. İnsanların sözlerinde bu özellik yoktur ve onların sözlerinin mefhumu ile delil getirilir; çünkü bu, onlar arasında bilinen, örf haline gelmiş bir şeydir. Şerhu's-Siyeri'l-kebîr'de örfle sabit olanın nassla sabit olmuş gibi olduğu belirtilmiştir.
+~ Yüce Allah'ın "evlerinizdeki üvey kızlarınız" sözünde "ev" ile sınırlamanın faydası üvey kızların çoğunlukla evde olmasıdır.
+¶ Fıkıh kitaplarında mefhûm-ı muhâlefe, diğer kitaplardaki sarih ifadelere ters düşmediği müddetçe itibara alınır; sarih, mefhuma takdim edilir.
+* Mefhûm-ı muvâfakaya ittifakla itibar edilir; Şâfiîler lakab hariç mefhûm-ı muhâlefeye itibar eder.
+* Hanefîlere göre mefhûm-ı muhâlefe Şâriin kelâmında hüccet değildir; insanların ve sahâbenin sözlerinde (lakab hariç) itibar edilir.
+* Fıkıh kitaplarındaki mefhum, sarih ifadelere ters düşmedikçe muteberdir; sarih mefhuma takdim edilir.
+
+## Örf ve Âdetin Tanımı ve Delil Değeri
+: Örf ve âdet = Akıllar tarafından benimsenen ve sağlıklı tabiatların kabul ettiği, toplumda yerleşmiş uygulamalar; aklıselimce kabullenilen, akıl yönünden nefislere yerleşen şey.
+¶ Âdet, aklî bir gerekçeye dayanmaksızın tekrarlanan ve insanlarda istikrar bulan davranışları ifade eder. Fıkıhta genel bir kaide olarak "âdet muhakkemdir (bağlayıcıdır, hüküm koyucudur)" kabul edilmiştir ve bu ilke Hz. Peygamber'e nispet edilen "Müslümanların güzel gördüğü şey Allah katında da güzeldir" sözüne dayandırılır.
+¶ Örf ve âdet, birçok fıkhî meselede başvurulan bir delildir; hatta bazı durumlarda lafzın hakikî anlamı, kullanım ve örf sebebiyle terk edilebilir. Ancak bir âdetin hükme esas alınabilmesi için sürekli veya yaygın olması gerekir. Örneğin farklı para birimlerinin kullanıldığı bir beldede yapılan satışlarda mutlak ifade en yaygın ve geçerli para birimine göre yorumlanır. Bu sebeple fakihler "örf ile sabit olan, nass ile sabit olan gibidir" demişlerdir.
+| Küllî kaide | Anlamı
+| Âdet muhakkemdir | Âdet hüküm koyucudur
+| İtibar gālib ve şâi' olanadır | Âdetin hükme esas olması için yaygın olması gerekir
+| Örf ile sabit olan nass ile sabit gibidir | Örfle sabit hüküm nassla sabit hüküm gibi kabul edilir
+| Âdetin ve isti'mâlin delâletiyle hakikat terk edilir | Lafzın hakikî anlamı kullanım ve örf sebebiyle terk edilebilir
+: Örf ve âdet ile fetva = Nass (âyet/hadis) olmayan konularda toplumun yerleşik uygulamasına göre fetva verme.
+* "Âdet muhakkemdir" kaidesinin dayanağı "Müslümanların güzel gördüğü Allah katında da güzeldir" sözüdür.
+* Âdetin hükme esas olması için sürekli veya yaygın olması gerekir; örfle sabit olan nassla sabit gibidir.
+
+## Örfün Değişmesiyle Hükümlerin Değişmesi
+¶ Fetvanın değişim sebeplerinden biri de o konuyla ilgili örfün değişmesidir. Mezhep imamlarının kendi zaman ve örflerine göre verdikleri bazı hükümler, zamanın değişmesi, örfün farklılaşması, zaruretlerin yaygınlaşması ve toplumsal fesadın artması sebebiyle değişmiştir. Bu değişim, mezhep dışına çıkmak değil; aksine mezhep imamı o dönemde yaşasaydı aynı hükümleri vereceği kabulüne dayanır.
+: Tegayyür-i ezmân = Zamanın değişmesi; Mecelle kuralı: "Ezmânın tagayyürü ile ahkâmın tagayyürü inkâr olunamaz."
+### Örfün Dikkate Alındığı Bazı Meseleler
+- **Kur'an talimi için isti'câr:** Ebû Hanîfe ücret karşılığı kiralamaya cevaz vermediği halde müteahhirîn, örfün ve zaruretin gerektirdiği için Kur'an öğretiminde isti'cârın cevazına fetva vermiştir.
+- **Zâhir adaletle yetinmemek:** Müteahhirîn şahitlerin zâhir adaletiyle yetinilmeyeceğine fetva vermiştir.
+- **Sultan dışındakilerin ikrahı:** Ebû Hanîfe'nin asrında sultan dışındakilerin ikrahta bulunması mümkün değildi; sonra bozulma arttı ve ikrah sultan dışındakiler tarafından da gerçekleştirilir oldu. Muhammed bunu göz önünde bulundurarak görüş bildirdi ve müteahhirîn de bununla fetva verdi.
+- **Vergi memurunun tazmini:** Mezhebin "Tazmin mübaşire aittir, mütesebbibe değil" kuralına aykırı olmasına rağmen, zamanın bozulmasının etkisiyle tazmin edeceği yönünde fetva verdiler; hatta fitne zamanında öldürülmesine fetva verdiler.
+- **Ecîr-i müşterekin tazmini** de bunlardandır.
+¶ Bunların tamamının hükümleri zamanın değişmesiyle gerek zaruret gerek örf ve gerekse o çağın şartları dolayısıyla değişir ve bunların hiçbiri mezhep dışı sayılmaz. Çünkü mezhep sahibi bu zamanda yaşasaydı aynı şeyleri söylerdi. Hamamlarda su kullanımı, mudârebe, müzâraa ve istisnâ' akitleri, bey'u'l-vefâ, şuf'a hakkının gecikmesiyle düşmesi, talak ve yemin lafızları gibi birçok meselede örfe ve zamana itibar edilmiştir; istihsanların birçoğu bu kabildendir. Bunların mezhebin genel kıyasına aykırı (istihsan) olması mezhebin dışına çıkmak manasına gelmez.
+### Günümüzden Örnekler
+- Eskiden mürüvveti gideren ve şahitlik ehliyetini etkileyen bir şey olarak görülen erkeğin başı açık gezmesi, şimdi normal karşılandığı için aynı sonucu doğurmayacaktır.
+- Garanti şartlı satışlar artık örf haline geldiği için eski fetvanın aksine akdi ifsat etmeyecektir.
+- Elektronik transfer yoluyla gerçekleşen kabz (hükmî kabz) ve internet üzerinden akit gibi işlemler artık caiz görülecektir.
+¶ İslâm hukukunda kaynağını örf ve âdetten alan hükümler, örf değiştikçe zorunlu olarak değişir. Değişen örfe rağmen eski hükümlerde ısrar etmek, icmâya aykırı olup dinin ruhunu kavrayamamaktır; zira hüküm olduğu şekliyle kalırsa bundan meşakkat doğar, insanlar zarara uğrar. Bu değişim mukallitlerin zannettiği gibi yeni bir içtihat sayılmaz ki onda ictihad ehliyeti aransın; aksine ulemanın üzerinde ittifak ettiği köklü bir kaidenin uygulanmasıdır. Müftü, fetva verirken kitaplara körü körüne bağlı kalmamalı, muhatabın beldesinin güncel örfünü esas almalıdır; aksi halde fetva ne adaletle ne de şeriatın maksadıyla örtüşür.
+* Örfün değişmesiyle hükümlerin değişmesi mezhep dışına çıkmak değildir; mezhep imamı o zamanda yaşasaydı aynı hükmü verirdi.
+* Örnekler: Kur'an talimi için isti'câr, sultan dışındakinin ikrahı, vergi memurunun ve ecîr-i müşterekin tazmini, zâhir adaletle yetinmeme.
+* Değişen örfe rağmen eski hükümde ısrar icmâya aykırıdır; bu değişim yeni bir içtihat değil, üzerinde ittifak edilmiş bir kaidenin uygulanmasıdır.
+
+## Sonradan Ortaya Çıkan Örfün Dikkate Alınması
+?? Soru: Örf tekrar tekrar değişir. Eğer geçmiş zamanda olmayan başka bir örf ortaya çıkarsa, müftînin açık ifadelere muhalefet etmesi ve yeni örfe tâbi olması mümkün müdür? | Cevap: Evet. Yukarıdaki meselelerde açık ifadelere (mansûs) muhalefet eden müteahhirîn, İmam'a onun zamanından sonra ortaya çıkan yeni örf dolayısıyla muhalefet etmişlerdir. Müftînin, örfî lafızlarda ve müctehidin zamanının örfüne dayandırdığı hükümlerde yeni örfe tâbi olması gerekir.
+¶ Ancak bunun için müftünün, şer'î kaideleri bilen, sağlam değerlendirme (sahih nazar) yeteneğine sahip, re'y sahibi ve zamanının örfünü ve toplumun hâlini iyi tanıyan biri olması gerekir; ancak böylesi üzerine hüküm bina edilebilen örf ile bunun dışındaki örfleri ayırt edebilir. Mütekaddimîn müftîde içtihadı şart koşmuşlardır; bu niteliklere sahip müftî ise zamanımızda kalmamıştır. Asgarî olarak müftînin meseleleri, meşâyihin çoğunlukla söylemedikleri ve açıkça belirtmedikleri şartlar ve kayıtlarla beraber bilmesi şarttır. Aynı şekilde zamanının örfünü, çağdaşlarının durumlarını bilmesi ve bu konuda mahir üstatlardan icazet alması gerekir.
+¶ Müftî eğer müctehid ise, hangi örfün alınıp hangisinin alınmayacağını temyiz edebiliyorsa örfe itibar edebilir ve mezhebin genel kıyasına aykırı fetva verebilir; böyle değilse mezhebin kıyasına tâbi olması gerekir. Müftü, örfü dikkate almadan yalnızca mezhebin zâhirine göre fetva veremez; fetvada örf, maslahat ve zamanın şartları esas alınır. Hükümlerin zamanla değişmesi mezhep dışına çıkmak değil, fıkhın kendi iç dinamiğinin bir sonucudur.
+* Müftî örfî lafızlarda ve müctehidin kendi zamanının örfüne dayandırdığı hükümlerde yeni örfe uymalıdır.
+* Yeni örfe uymak için şer'î kaideleri bilmek, sahih nazar ve zamanın örfünü tanımak gerekir; müftî bu konuda mahir üstatlardan icazet almalıdır.
+
+## Şer'e Aykırı Örf
+¶ Örf, şeriata aykırı olmadığı sürece dikkate alınır; faiz, haksız vergi gibi uygulamalar örf olsa bile geçerli değildir. Bu nedenle müftü ve hâkimin, insanların hâllerini ve toplumun gerçek durumunu iyi bilmesi gerekir; zira zamanın insanlarını tanımadan verilen fetvalar zulme yol açabilir.
+!! Örfü ve açık karineleri terk ederek, insanların ahvali konusunda cahil kalarak müftî veya kadının nakledilenin zâhirine takılıp kalması, birçok hakkın kaybolmasına, insanların mallarının haksız yere alınmasına ve birçok zulmün ortaya çıkmasına neden olur.
+¶ Bu yüzden fıkıhta örf, şeriata aykırı değilse ve zulme yol açmıyorsa hükümde esas alınır.
+* Faiz ve haksız vergi gibi şer'e aykırı uygulamalar örf olsa da geçerli değildir.
+* Nakledilenin zâhirine takılıp örfü ve karineleri terk etmek hak kaybına ve zulme yol açar.
+
+## Örfün Kısımları ve Hükmü
+¶ Örf ikiye ayrılır: genel (âmm) örf ve özel (hâs) örf.
+| | Genel (âmm) örf | Özel (hâs) örf
+| Doğurduğu hüküm | Genel hüküm doğurur | Sadece özel hüküm doğurur; yalnız kendi ehlini bağlar
+| Kıyas ve nass karşısında | Kıyası ve nassı tahsis edebilir | Kıyas veya nassa aykırı olmamak şartıyla dikkate alınır; nassı veya kıyası tahsis edemez
+| Nassı terk | Açık bir nassın terkini gerektiriyorsa itibar edilmez; ancak nassı tahsis ediyorsa geçerlidir | Nassı ne terk ne de tahsis etmediği sürece dikkate alınır
+¶ Örfe dayalı uygulama, nassı tamamen terk etmek değil, onu tahsis etmek için delil olur. Bu sebeple istisnâ' gibi bazı akitler örf sebebiyle caiz görülmüştür. Ancak yalnızca tek bir beldeye ait örf, nassı tahsis etmeye yeterli değildir; bu yetki ancak yaygın ve genel örfe aittir.
+### Lafızların Örfe Göre Anlaşılması
+¶ Yeminler ve akitlerde (satım, kira vb.) kullanılan lafızlar, o beldenin yerleşik örfüne göre anlaşılır; zâhirü'r-rivâyeye ters düşse bile. Bu lafızlar ve akitler her beldede kendi ahalisinin âdeti üzerine cereyan eder; fukahâ örfün gerektirdiğine aykırı olanı tasrih etse bile. Çünkü kişi sözünü kendi örfüne ve âdetine dayanarak söyler ve sözüyle bunu kasteder, fukahânın ne kastettiğine bakmaz; hüküm de buna göre verilir. Örfî lafızlar, anlam belirlemede ıstılahî hakikat gibidir.
+¶ Müftü, örf ve âdetlerini tanımadığı bir bölgeden gelen müsteftîye özellikle yemin, ikrar ve talak gibi konularda hemen fetva vermemelidir. Çünkü her bölgenin geleneği ile konuşma ve ifade tarzı farklı olabilir; bu unsurlar niyet ve maksadın tespitinde etkili olup fetvanın hükmünü değiştirebilir. Bu nedenle müftü, müsteftînin yaşadığı bölgenin örf ve âdetlerini ve kelimelerin kazandığı özel anlamları öğrendikten sonra fetva vermelidir.
+! Zaruret halinde zayıf görüşle amel edilebilir, fakat kadı zayıf görüşle hüküm veremez.
+### Fetva Değişiminde Kullanılan Kavramlar
+: Umûm-i belvâ = Bir zorluğun veya problemin toplumda kaçınılması mümkün olmayacak kadar yaygınlaşması; hafifletici sebeptir.
+: Zaruret = Yasak olan bir şeyi yapmayı zorunlu kılan hayatî tehlike veya ağır meşakkat.
+: Hâcet = Zaruret derecesinde olmasa da darlığa sebep olan durum.
+: İstihsan = Kolaylık, kamu yararı veya daha güçlü bir delil sebebiyle genel kuraldan vazgeçip özel bir hüküm vermek.
+: Hiyel-i şer'iyye = Hukukun şekil şartlarını kullanarak meşru bir amaca ulaşmak için bulunan hukukî çareler.
+* Genel örf genel hüküm doğurur, nassı ve kıyası tahsis edebilir; özel örf yalnız kendi ehlini bağlar, tahsis edemez.
+* Nassı ortadan kaldıran örf geçersiz, nassı tahsis eden örf geçerlidir; tek bir beldenin örfü nassı tahsis edemez.
+* Yemin ve akitlerdeki lafızlar o beldenin örfüne göre anlaşılır; örfî lafızlar ıstılahî hakikat gibidir.
+
+## Sonuç
+¶ Örf, İslâm hukukunda hüküm üretmede önemli bir ölçüttür; ancak mutlak değildir. Şer'î nassı ortadan kaldıran örf geçersiz, nassı tahsis eden örf ise geçerlidir. Genel örf nasları ancak tahsis edebilir; özel örf ise yalnızca kendi çevresi için, nassı ne terk ne de tahsis etmeden dikkate alınır. Fetva ve kazâda insanların örf ve âdetlerini bilmemek ciddi hak kayıplarına ve zulme yol açar. Bu sebeple müftü ve kadı, hem nasları hem de toplumun fiilî uygulamalarını birlikte değerlendirmelidir. Akitlerde ve lafızlarda esas olan, konuşanın kendi örfüyle kastettiği anlamdır. Böylece fıkıh, metne bağlı kalırken hayatın gerçeklerinden kopmadan adaleti gerçekleştirmiş olur.
+* Örf önemli bir ölçüttür ama mutlak değildir; müftü ve kadı nasları ve toplumun fiilî uygulamalarını birlikte değerlendirmelidir.

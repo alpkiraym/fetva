@@ -1,0 +1,90 @@
+# Tabakâtü'l-Fukahâ
+> Fıkhî istidlâl tabakâtı; İbn Kemal'in yedili fakih tasnifi ve her tabakanın yetkisi; Şâfiî ve diğer mezheplerde müftî taksimi; tasnife yöneltilen eleştiriler.
+
+## Tabakât Kavramı ve İbn Kemal'in Tasnifi
+¶ Fıkıh eserleri içinde hacimli olmayan bölümler halinde yer alan fıkhî istidlâl tabakâtı "tabakātü'l-müctehidîn, tabakātü'l-müftîn, tabakātü'l-fukahâ" gibi fıkıhla ilgili uzmanlaşmaya yönelik kavramları içeren başlıklara sahiptir.
+¶ İbn Kemal, ictihad ve dolayısıyla fetva ehliyetine göre sırasıyla "şeriatta müçtehit, mezhepte müçtehit, mesâilde müçtehit, ashâbü't-tahrîc, ashâbü't-tercîh, ashâbü't-temyîz ve mukallid" şeklindeki yedili fakih sınıflandırmasını (tabakâtü'l-fukahâ) bir risalesinde yapmıştır. Şeyhülislâm İbn Kemal'i takip eden Hanefî âlimleri de fukahayı ilmî güçleri bakımından bu yedi tabakaya ayırmışlardır.
+### Tasnifin Telif Gayesi
+¶ Yavuz Sultan Selim döneminde "evlâd-ı evlâda yapılan vakıf kapsamına kızdan olan oğulların girip girmediği" sorusu gündeme gelmiştir. Sultan'ın talimatı ile Kemalpaşazâde "Risâle fî duhûli veledi'l-bint fi'l-mevkûf alâ evlâdi'l-evlâd" isimli risalesini kaleme almış, konuyla ilgili Hanefî mezhebindeki iki farklı görüşten birini tercih etmiş ve bu tercihinin kuvvetini belirtmek için risalenin sonuna tabakâtü'l-müctehidîn'i eklemiştir.
+### Mukallid Müftî İçin Tabakâtı Bilmenin Önemi
+¶ Mukallid müftînin, görüşüyle fetva verdiği kişinin durumunu, rivayetlerini, dirayetteki derecesini ve fakihlerin tabakalarından hangi tabakada olduğunu bilmesi gerekir. Böylece farklı iki görüşü ayırt etmede tam basiret sahibi olur ve birbirine zıt iki görüş arasında tercih yapabilmede yeterli kudrete sahip olur. İhtilaflı konuda râcihi mercûhtan ayırt etmek ve kuvvet ve zayıflık açısından râcihin derecesini bilmek, ilim tahsiliyle uğraşanların ulaşmak istediği son noktadır. Müftî ve kadıların görevi cevaplarında dikkatli davranmak ve helali haram, haramı helal kılma şeklinde Allah'a iftira atmaktan sakınarak kazâ ve fetvada üstünkörü davranmamaktır.
+* İbn Kemal'in yedili tasnifi: şeriatta müctehid, mezhepte müctehid, mesâilde müctehid, ashâbü't-tahrîc, ashâbü't-tercîh, ashâbü't-temyîz, mukallid.
+* Kemalpaşazâde tasnifi, Yavuz döneminde vakıf meselesine dair risalesinin sonuna, yaptığı tercihin kuvvetini göstermek için eklemiştir.
+* Mukallid müftî, görüşüyle fetva verdiği kişinin hangi tabakada olduğunu bilmelidir.
+
+## 1. Şeriatta Müctehid Olanlar Tabakası
+¶ Bunlar, dört büyük imam (Ebû Hanîfe, İmam Mâlik, İmam Şâfiî, İmam Ahmed) ve onlar gibi usul (kural) koyma ve dört temel delilden (Kitap, Sünnet, İcmâ, Kıyas) fer'î hükümleri çıkarma yolunu benimseyenlerdir. Onlar ne fer'î meselelerde ne de usulde kimseyi taklit etmezler. Bu tabakada İbn Şübrüme, İbn Ebî Leylâ, Evzâî, Süfyân es-Sevrî, Leys b. Sa'd ve Dâvûd ez-Zâhirî de sayılır.
+: Müctehid-i mutlak = Usul kaidelerini kendisi oluşturan, doğrudan Kur'an, Sünnet, icmâ ve kıyastan fürû hükümleri çıkaran ve kimseyi taklit etmeyen müctehid (müctehid fi'ş-şer').
+
+## 2. Mezhep İçinde Müctehid Olanlar Tabakası
+¶ Bunlar; Ebû Yûsuf, İmam Muhammed ve hocaları Ebû Hanîfe'nin diğer ashabı (Züfer, Hasan b. Ziyâd) gibidirler. Bu âlimler, hocalarının belirlediği kurallara (usule) dayanarak, zikredilen delillerden hüküm çıkarma gücüne sahiptirler. Bazı fer'î (uygulamalı) hükümlerde hocalarına muhalefet etseler bile, usul kaidelerinde onu taklit ederler. Bunların muhalefetleri usulde mukallit oldukları için İmam Şâfiî gibi âlimlerin muhalefetinden ayrılır.
+: Müctehid fi'l-mezheb = İmamının usulüne bağlı kalarak delillerden hüküm çıkarabilen, fürûda imamına muhalefet edebilen müctehid.
+
+## 3. Hakkında Rivayet Bulunmayan Meselelerde Müctehid Olanlar Tabakası
+¶ Bunlar; Hassâf, Ebû Ca'fer et-Tahâvî, Ebü'l-Hasan el-Kerhî, Şemsü'l-eimme el-Halvânî, Şemsü'l-eimme es-Serahsî, Fahrü'l-İslâm el-Pezdevî ve Fahrüddin Kādîhân gibi âlimlerdir. Bu âlimler ne usulde ne de fer'î meselelerde imama (mezhep kurucusuna) muhalefet edemezler. Ancak, hakkında imamdan bir nas (açık hüküm) bulunmayan meselelerde, imamın belirlediği usul ve koyduğu kaideler doğrultusunda hüküm istinbat ederler (çıkarırlar).
+: Müctehid fi'l-mesâil = Mezhep kurucusundan hiçbir rivayetin nakledilmediği meselelerde, imamın usulüne göre ictihad eden fakih.
+
+## 4. Tahrîc Ehli Olan Mukallitler Tabakası (Ashâbü't-Tahrîc)
+¶ Bunlar; Râzî (el-Cessâs, ö. 370) ve emsalleri gibidir. Bunların aslında içtihat etmeye güçleri yetmez. Ancak usulü kuşatmış olmaları ve kaynaklara hakimiyetleri sayesinde; mezhep imamından veya onun müctehid talebelerinden nakledilen iki yüzlü (muğlak) bir sözü veya iki anlama gelebilecek bir hükmü, kendi görüşleri, usule bakışları ve benzer meselelere kıyaslamalarıyla tafsilatlandırabilir (açıklığa kavuşturabilir)ler.
+~ el-Hidâye kitabının bazı yerlerinde geçen "Kerhî'nin tahrici şöyledir", "Râzî'nin tahrici şöyledir" şeklindeki ifadeler bu kabildendir.
+: Ashâbü't-tahrîc = İctihad edemeyen, fakat usulü ve kaynakları kuşattıkları için imamdan veya ashabından gelen iki anlama ihtimalli mücmel bir sözü açıklayabilen ve benzer meselelere kıyas yapabilen fakihler.
+
+## 5. Tercih Ehli Olan Mukallitler Tabakası (Ashâbü't-Tercîh)
+¶ Bunlar; Ebü'l-Hüseyin el-Kudûrî, el-Hidâye sahibi (Merğînânî) ve benzerleri gibidir. Bunların görevi; "Bu daha evlâdır", "Bu rivayet daha sahihtir", "Bu daha açıktır", "Bu kıyasa daha uygundur" veya "Bu insanlar için daha kolaydır" diyerek bazı rivayetleri diğerlerine üstün tutmaktır.
+@ هذا أولى · هذا أصح رواية · هذا أوضح · هذا أوفق للقياس · هذا أرفق للناس | Tercih ehlinin kullandığı ifadeler: "Bu daha evlâdır", "Bu rivayet daha sahihtir", "Bu daha açıktır", "Bu kıyasa daha uygundur", "Bu insanlar için daha kolaydır."
+: Ashâbü't-tercîh = Aynı meselede gelen birkaç rivayetten birini "bu daha evlâdır, bu daha sahihtir" gibi ifadelerle diğerine üstün tutan mukallid fakihler.
+
+## 6. Ayırt Edebilen Mukallitler Tabakası (Ashâbü't-Temyîz)
+¶ Bunlar; en kuvvetli, kuvvetli ve zayıf olanı; zâhirü'r-rivâye (mezhebin ana görüşü), zâhirü'l-mezheb ve nâdir rivayetleri birbirinden ayırt etmeye muktedir olanlardır. Hanefî mezhebinde müteahhirîn dönemine ait muteber dört metin diye bilinen "Kenz" (Ebü'l-Berekât en-Nesefî), "Muhtâr" (Mevsılî), "Vikāye" (Burhânü'ş-şerîa) ve "Mecma'u'l-bahreyn" (İbnü's-Sââtî) gibi muteber metinlerin yazarları bu tabakadandır. Onların şanı, reddedilmiş görüşleri ve zayıf rivayetleri kitaplarına almamaktır.
+: Ashâbü't-temyîz = Kuvvetli, daha kuvvetli ve zayıf görüşleri, zâhir ve nâdir rivayetleri birbirinden ayıran mukallidler.
+
+## 7. Ayırt Edemeyen Sırf Mukallitler Tabakası
+¶ Bunlar; zikredilenleri yapmaya gücü yetmeyen, cılız ile semizi fark edemeyen, sağı solundan ayıramayan kimselerdir. Aksine bunlar, bulduğunu toplayan "gece oduncusu" (karanlıkta eline ne gelirse toplayan, eline odun mu yılan mı aldığını bilmeyen kişi) gibidirler. Onları taklit edenler eleştirilmiştir.
+@ فالويل لهم كل الويل ولمن قلدهم | "Onlara ve onları taklit edenlere bütün şiddetiyle yazıklar olsun!"
+¶ Bu tabakâtın kökeni mezhep imamları hakkında yazılan menâkıb literatürüne dayanmaktadır.
+: Mukallid-i mahz = Kuvvetli ile zayıfı ayıramayan, gece odun toplayan gibi bulduğu her şeyi toplayan sırf mukallid.
+
+## Yedi Tabaka: Toplu Bakış
+| Tabaka | Örnek isimler | Yetkisi
+| 1. Şeriatta (mutlak) müctehid | Dört imam, İbn Şübrüme, İbn Ebî Leylâ, Evzâî, Süfyân es-Sevrî, Leys b. Sa'd, Dâvûd ez-Zâhirî | Usulde ve fürûda müstakildir; kimseyi taklit etmez, kendi kaidelerini kurar
+| 2. Mezhepte müctehid | Ebû Yûsuf, İmam Muhammed, Züfer, Hasan b. Ziyâd | Delillerden hüküm çıkarır; usulde imamına tâbidir, fürûda muhalefet edebilir
+| 3. Mesâilde müctehid | Hassâf, Tahâvî, Kerhî, Halvânî, Serahsî, Pezdevî, Kādîhân | Rivayet bulunmayan meselelerde imamın usulüne göre ictihad eder; usulde ve fürûda imama muhalefet etmez
+| 4. Ashâbü't-tahrîc | Râzî (Cessâs), Cürcânî | İctihad edemez; mücmel ve muhtemel sözleri açıklar
+| 5. Ashâbü't-tercîh | Kudûrî, Merğînânî | Rivayetlerden birini "evlâ, esah, evdah, kıyasa uygun" diye tercih eder
+| 6. Ashâbü't-temyîz | Kenz, Muhtâr, Vikāye ve Mecma' sahipleri | Kavî, akvâ ve zayıfı; zâhirü'r-rivâye ve nâdirü'r-rivâyeyi ayırt eder
+| 7. Sırf mukallid | — | Hiçbirini ayırt edemez; bulduğunu toplar
+### Tabakaların Fetva Yetkisi
+| Tabakalar | Fetva yolu
+| Dinde, mezhepte ve meselede müctehid (1-3) | İctihadla hüküm çıkarabilirler
+| Ashâbü't-tahrîc (4) | Mezhep imamlarının metot ve görüşüne bağlı kalarak hüküm çıkarabilir
+| Ashâbü't-tercîh, ashâbü't-temyîz ve sırf mukallid (5-7) | Ancak zaruret durumunda ve başka bir müctehidin görüşünü nakletmek suretiyle fetva verebilirler
+* Mesâilde müctehidler (Tahâvî, Kerhî, Serahsî, Kādîhân...) imama ne usulde ne fürûda muhalefet eder; yalnız rivayet bulunmayan meselede ictihad eder.
+* Ashâbü't-tahrîc (Cessâs) mücmel sözü açıklar; el-Hidâye'deki "Kerhî'nin tahrici" ifadeleri buna örnektir.
+* Ashâbü't-tercîh (Kudûrî, Merğînânî) "bu daha evlâdır, daha sahihtir, kıyasa daha uygundur, insanlara daha kolaydır" der.
+* Ashâbü't-temyîz dört muteber metnin (Kenz, Muhtâr, Vikāye, Mecma') sahipleridir; merdûd görüşleri kitaplarına almazlar.
+* Sırf mukallid "gece oduncusu" gibidir; tabakâtın kökeni menâkıb literatürüne dayanır.
+
+## Şâfiî ve Diğer Mezheplerde Müftî Taksimi
+¶ Şâfiîler müftüleri "müstakil müftü" ve "müstakil olmayan müftü" şeklinde iki kısma ayırırlar. Müstakil müftü, mutlak müctehiddir. Müstakil olmayan müftüler de dört gruba ayrılır:
+| Grup | Fetva yolu
+| 1. Mutlak müntesip müctehid | İctihadla fetva verir
+| 2. Mezhepte mukayyet müctehid (ashâbü'l-vücûh) | Tahrîc yoluyla fetva verir
+| 3. Ashâbü'l-vücûh derecesine ulaşamayan fakihler | Nakil yoluyla fetva verir
+| 4. Mezhebi iyi anlayan ve doğru nakleden fakihler | Nakil yoluyla fetva verir
+¶ Mâlikî ve Hanbelî mezhebinde müftülerin taksimi Şâfiîler'in taksimine yakındır.
+* Şâfiîler müftüyü müstakil (mutlak müctehid) ve müstakil olmayan olarak ikiye, müstakil olmayanı da dört gruba ayırır; ashâbü'l-vücûh tahrîc yoluyla fetva verir.
+
+## Tasnife Yöneltilen Eleştiriler
+¶ İbn Kemal'in tasnifi başta eş-Şihâb el-Mercânî tarafından "Nâzûratü'l-hak" adlı eserinde, el-Leknevî tarafından "Umdetü'r-ri'âye" adlı eserinde ve el-Kevserî tarafından "Hüsnü't-tekāzî" adlı eserinde tenkide tabi tutulmuştur. Mercânî, müctehidleri mutlak ve mukayyed olarak ikiye ayırmıştır.
+### Eleştiriler
+1. 2. tabakayı oluşturanlar her ne kadar mezhepte müctehid sayılsalar da, delillerden hüküm çıkarmaya muktedir mutlak müctehidlerdir.
+2. 3. ve 4. tabakanın arasındaki farkın belirsiz olduğu iddia edilmiştir.
+3. 4. ve 5. tabaka arasındaki fark açık değildir; bu iki tabakanın birleştirilmesi gerekir.
+4. 5. ve 6. tabakalar arasında herhangi bir fark gözükmemektedir.
+5. 7. tabakadakiler fıkıh bilgisi olmadığına göre onları tabaka olarak saymamak gerekir.
+### İmameynin Konumu
+¶ İmameynin Ebû Hanîfe'ye olan muhalefetinin azımsanamayacak kadar çok olduğunu dikkate alan, hatta usulde de İmam-ı Âzam'a muhalefet ettiklerini söyleyen Leknevî, doğru olanın İmameyni de mutlak müctehid olarak kabul etmek olduğunu söyler; ancak onlar hocalarına olan saygıları sebebiyle kendilerini İmam-ı Âzam'a nispet etmişlerdir. Hatta Ebû İshak el-İsferâyînî, İmameynin daha doğru buldukları için İmam Şâfiî'nin usulüyle ictihad ettiklerini söyler. Nevevî ve İbnü's-Salâh ise İmameynin müntesip müctehid olduğunu, usulde İmam-ı Âzam'a tâbi olduklarını söyler.
+¶ "Meselede müctehid", ashâbü't-tahrîc ve ashâbü't-tercîh'in bir kişide toplanabileceğini, bunlar arasında fark olmadığını, tercihin de bir ictihad olduğunu ve bunun kolay bir şey olmadığını söyleyen âlimler de vardır. Çünkü bu tabakalarda sayılan âlimlerin de İmam-ı Âzam'a muhalefet ettikleri çokça içtihatları vardır. Bu yüzden 4. ve 5. tabakanın tek bir tabaka olması gerektiğini söyleyen ulema da vardır.
+* Tasnifi Mercânî (Nâzûratü'l-hak), Leknevî (Umdetü'r-ri'âye) ve Kevserî (Hüsnü't-tekāzî) eleştirmiştir; Mercânî müctehidi mutlak ve mukayyed diye ikiye ayırır.
+* Leknevî İmameynin mutlak müctehid sayılması gerektiğini söyler; Nevevî ve İbnü's-Salâh'a göre ise müntesip müctehiddirler.
+* Eleştirilere göre 4. ve 5., 5. ve 6. tabakalar arasındaki fark açık değildir; 7. tabaka tabaka sayılmamalıdır.

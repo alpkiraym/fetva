@@ -1,0 +1,179 @@
+# Mezhep İçi Kaynak Hiyerarşisi (Hanefî ve Şâfiî)
+> Şâfiî mezhebinde Şeyhayn ve sonrası; Hanefî literatüründe rivayet ve eser tabakaları; zâhirü'r-rivâye, nâdirü'r-rivâye ve fetâvâ kitapları; İbn Âbidîn'in fetva metodolojisi; şahıslar arası tercih; Ebû Hanîfe'den gelen farklı rivayetler.
+
+## Şâfiî Mezhebi: Şeyhayn'dan Önceki Kitapların Durumu
+¶ Şeyhayn'dan (İmam Nevevî ve İmam Râfiî'den) önceki dönemde yazılmış kitapların hiçbirine, iyice araştırma ve inceleme yapılıp o görüşün Şâfiî mezhebinin görüşü olduğuna dair baskın kanaat (zann-ı galib) oluşmadıkça güvenilmez.
+¶ Birçok kitabın bir hüküm üzerinde peş peşe sıralanmasına (aynı şeyi söylemesine) aldanılmamalıdır. Çünkü bu çokluk, aslında tek bir kaynağa, tek bir kişiye dayanıyor olabilir.
+¶ İmam Kaffâl'in veya Şeyh Ebû Hâmid'in öğrencileri (ashabı), sayıca çok olmalarına rağmen, diğer mezhep âlimlerine muhalif olsa bile, çoğunlukla sadece hocalarının yöntemine göre meseleleri temellendirip detaylandırırlar. Bu yüzden onların kitaplarını derinlemesine incelemek gerekir.
+* Şâfiî mezhebinde Şeyhayn'dan (Râfiî ve Nevevî) önceki kitaplara, mezhebin görüşü olduğuna dair zann-ı galib oluşmadıkça güvenilmez.
+* Bir hükmü birçok kitabın tekrarlaması tek bir kaynağa dayanıyor olabilir; Kaffâl ve Ebû Hâmid'in öğrencileri çoğunlukla hocalarının yöntemini izler.
+
+## Şâfiî Mezhebi: Şeyhayn Arasındaki Hiyerarşi
+¶ Mezhebin görüşlerini belirlemede iki temel otorite vardır: İmam Râfiî ve İmam Nevevî.
+| Durum | Mezhebin görüşü
+| İki imam bir konuda ittifak ederse | Mezhebin görüşü budur
+| İhtilaf ederlerse | İmam Nevevî'nin görüşü tercih edilir
+| İkisi de bir konuda görüş belirtmemişse | İmam Sübkî gibi sonraki âlimlerin tercihine bakılır
+### İmam Nevevî'nin Kitapları Arasındaki Hiyerarşi
+¶ İmam Nevevî'nin kendi kitapları arasında bir çelişki olması durumunda şu sıralama esas alınır (güçlüden zayıfa doğru):
+>> et-Tahkîk
+>> el-Mecmû'
+>> et-Tenkîh
+>> er-Ravda
+>> el-Minhâc
+>> el-Fetâvâ (Nevevî'nin fetvaları)
+>> Şerhu Müslim
+>> Tashîhu't-Tenbîh
+>> Nüketü't-Tenbîh
+! el-Minhâc bu listede 5. sırada olsa da üzerine en çok şerh yazılan ve mezhebin omurgasını oluşturan metindir. Ancak Tahkîk veya Mecmû' ile çelişirse, o kitaplardaki görüş "daha tashih edilmiş" kabul edilir.
+* Râfiî ile Nevevî ittifak ederse mezhebin görüşü budur; ihtilafta Nevevî tercih edilir; ikisi de görüş bildirmemişse Sübkî gibi sonrakilere bakılır.
+* Nevevî'nin kitaplarında sıra et-Tahkîk, el-Mecmû', et-Tenkîh, er-Ravda, el-Minhâc ile başlar; el-Minhâc mezhebin omurgasıdır.
+
+## Şâfiî Mezhebi: Müteahhirûn Hiyerarşisi
+¶ İmam Nevevî sonrasında, özellikle fetvada "mu'temed" (güvenilir) kabul edilen iki ana şerh kitabı öne çıkar. Bu iki eser İmam Nevevî'nin el-Minhâc adlı eserinin şerhleridir:
+| Eser | Müellif | Esas alan bölge
+| Tuhfetü'l-muhtâc | İbn Hacer el-Heytemî | Hicaz, Yemen, Şam ve Kürt âlimleri
+| Nihâyetü'l-muhtâc | Şemseddin er-Remlî | Mısırlı âlimler
+* Minhâc'ın iki mu'temed şerhi: İbn Hacer el-Heytemî'nin Tuhfetü'l-muhtâc'ı (Hicaz, Yemen, Şam, Kürt âlimleri) ve Şemseddin er-Remlî'nin Nihâyetü'l-muhtâc'ı (Mısırlı âlimler).
+
+## Hanefî Literatüründe Rivayet ve Eser Tabakaları
+¶ Hanefî mezhebinin hukuk metodolojisinde, bir meselenin çözümünde başvurulacak metinler, müctehid imamlara aidiyet derecelerine göre hiyerarşik bir tasnife tabi tutulur. Hanefîler fukahâyı tabakalara ayırdığı gibi meseleleri de derecelerine göre üç tabakaya ayırırlar. Bu tasnif, müftünün önüne gelen bir meselede "mezhebin asıl görüşünü" tespit etmesi ve teâruz durumunda hangisinin râcih hangisinin mercûh olduğunu bilebilmesi için en temel basamaktır.
+| Tabaka | Mahiyeti | Başlıca eserler
+| 1. Zâhirü'r-rivâye (mesâilü'l-usûl) | İmam Muhammed'den mütevâtir veya meşhur yolla gelen, mezhep imamlarının görüşleri | el-Asl (el-Mebsût), ez-Ziyâdât, el-Câmiu's-sağîr, el-Câmiu'l-kebîr, es-Siyerü's-sağîr, es-Siyerü'l-kebîr
+| 2. Nâdirü'r-rivâye (mesâilü'n-nevâdir) | Aynı imamlardan rivayet edilip öncekiler gibi mütevâtir veya meşhur yolla gelmeyenler | Keysâniyyât, Hârûniyyât, Cürcâniyyât, Rakkıyyât; Hasan b. Ziyâd'ın el-Mücerred'i; Ebû Yûsuf'un el-Emâlî'si; münferit rivayetler
+| 3. Vâkıât ve nevâzil (fetâvâ) | Müteahhirîn müctehidlerin, mütekaddimînden rivayet bulamadıkları meselelerde yaptıkları istinbatlar | Ebü'l-Leys es-Semerkandî, Kitâbü'n-Nevâzil (ilk); Fetâvâ Kādîhân; Sadrüşşehîd, el-Vâkıât; Fetâvâ-yı Hindiyye; Fetâvâ-yı Bezzâziye
+* Hanefî meseleleri üç tabakadır: zâhirü'r-rivâye (usul), nâdirü'r-rivâye (nevâdir), vâkıât / nevâzil (fetâvâ).
+
+## Birinci Tabaka: Zâhirü'r-Rivâye (Mesâilü'l-Usûl)
+¶ Zâhirü'r-rivâye, mezhep imamları olan Ebû Hanîfe (ö. 150/767), Ebû Yûsuf (ö. 182/798) ve Muhammed b. Hasan eş-Şeybânî'den (ö. 189/805) tevatür veya şöhret yoluyla, yani kesinlik arz eden bir güvenilirlikle nakledilen görüşlerdir. Bu üç imama "el-Ulemâü's-selâse" (üç âlim, üç imam) denir. Züfer (ö. 158/775), Hasan b. Ziyâd (ö. 204/819) ve fıkhı Ebû Hanîfe'den alan diğer âlimler de bunlara dahil edilir; fakat genel kabule göre zâhirü'r-rivâye ile bu üç imamın veya onlardan birinin görüşü anlaşılır.
+¶ Bu literatürün omurgasını İmam Muhammed'in telif ettiği altı kitap oluşturur: el-Asl (el-Mebsût), ez-Ziyâdât, el-Câmiu'l-kebîr, el-Câmiu's-sağîr, es-Siyerü'l-kebîr ve es-Siyerü's-sağîr. İbn Âbidîn, bu kitapların "zâhirü'r-rivâye" olarak adlandırılma sebebinin, bu eserlerin İmam Muhammed'den sika (güvenilir) râviler aracılığıyla meşhur ve zâhir bir şekilde nakledilmesi olduğunu belirtir. Hanefî mezhebinin temelini teşkil ettikleri için bunlara "mesâilü'l-usûl / el-usûl" ismi de verilmiştir.
+¶ Bu tabakadaki görüşler, mezhep sisteminin anayasası hükmündedir. Bir müftü, bu kaynaklarda yer alan bir görüş dururken, zorunlu bir gerekçe (zaruret, örf veya daha kuvvetli bir tercih) olmaksızın diğer tabakalara müracaat edemez.
+: Zâhirü'r-rivâye = Ebû Hanîfe, Ebû Yûsuf ve İmam Muhammed'in, İmam Muhammed'den sika râvilerle mütevâtir veya meşhur yolla nakledilen altı kitapta yer alan görüşleri; mesâilü'l-usûl.
+### el-Asl (el-Mebsût)
+¶ Muhammed eş-Şeybânî'nin ilk olarak kaleme aldığı el-Asl, Hanefîlerin henüz Kûfe'de çalışmalarını sürdürdüğü dönemi temsil eder ve diğer metinlere nisbetle Ebû Hanîfe'nin halkasındaki fıkhî birikimi en çok yansıtan eserdir. Âlimler "İmam Muhammed bunu el-Asl'da zikretmiştir" dediklerinde genellikle el-Mebsût'u kastederler; çünkü İmam Muhammed ilk olarak el-Mebsût'u yazmıştır. el-Mebsût'un birçok nüshası vardır; bunların en zâhiri, en güvenilir olanı Ebû Süleyman el-Cûzcânî'nin (ö. 200/816) Mebsût'udur. Şerhleri arasında Hâherzâde olarak bilinen Şeyhülislâm Bekir'in (ö. 483/1090) el-Mebsûtu'l-kebîr'i ve Şemsüleimme el-Halvânî'nin (ö. 452/1060) şerhi sayılabilir.
+### el-Câmiu's-Sağîr
+¶ Ebû Hanîfe, Ebû Yûsuf ve İmam Muhammed'in üzerinde ittifak ettiği fıkhî görüşleri ana hatlarıyla içermesi yönüyle Hanefî mezhebinin temel çizgisinin şekillenmesinde önemli rol oynamıştır. Hatîb el-Bağdâdî'nin verdiği bilgiye göre Şeybânî'nin eserleri içinde sadece el-Câmiu's-sağîr'de Ebû Yûsuf'un tesiri olmuş, diğerleri doğrudan kendi kaleminden çıkmıştır. İmam Muhammed el-Câmiu's-sağîr'i el-Asl'dan sonra tasnif ettiği için onda bulunan hükümler el-Asl'da bulunanlara tercih edilir. Pezdevî'nin söylediği gibi bu kitap 1532 meseleyi içermektedir.
+~ Telif sebebi: Ebû Yûsuf, İmam Muhammed'den, kendisinin Ebû Hanîfe'den yaptığı rivayetleri bir kitapta toplamasını istedi. Muhammed bunları bir kitapta topladı ve ona arz etti. Ebû Yûsuf kitabı çok beğendi; bütün ilmî kudretine rağmen seferde veya hazarda onu yanından ayırmadığı söylenir. Ebû Yûsuf kitapta 6 meselede hata bulmuş, İmam Muhammed ise "o unuttu" demiştir.
+### el-Câmiu'l-Kebîr
+¶ el-Câmiu's-sağîr'de sadece hocası Ebû Hanîfe'den Ebû Yûsuf vasıtasıyla gelen görüşleri bir araya getiren Şeybânî, el-Câmiu'l-kebîr'i bizzat kendisi telif etmiştir. Eseri yazdıktan sonra tekrar gözden geçirmiş, bazı bablar ve meseleler ilâve ederek daha hacimli hale getirmiştir. Eserde müellif meseleyi ve hükmünü söylemekle yetinir, hükmün dayandığı delillere yer vermez; buna karşılık Ebû Hanîfe, Ebû Yûsuf ve Şeybânî arasında görüş ayrılığı bulunan konulara işaret edilmiştir. Eserde genel olarak ibadet konuları çok kısa tutulmuş, muâmelât nisbeten genişçe ele alınmıştır.
+### es-Siyerü's-Sağîr
+¶ Siyerü's-sağîr esasen Ebû Hanîfe'nin siyer kültürünü yansıtan, hatta bazı yorumlara göre bizzat ondan rivayet edilen bir eserdir. İmam Muhammed es-Siyerü's-sağîr'i Ebû Hanîfe'nin kontrolü altında yazmış, Evzâî bunu tenkit amacıyla Siyerü'l-Evzâî'yi hazırlamış, Ebû Yûsuf er-Red alâ Siyeri'l-Evzâî ile bu eleştirilere cevap vermiş, bütün bu tartışmalarla birlikte çok sonraları Şeybânî tarafından es-Siyerü'l-kebîr telif edilmiştir.
+: Siyer = "Sîret" kelimesinin çoğulu; sözlükte işlerde takip edilen yol, ıstılahta Hz. Peygamber'in gazvelerinde takip ettiği yol.
+### es-Siyerü'l-Kebîr
+¶ Hukuk tarihinde devletler hukuku meselelerini ele alan ilk kapsamlı eser olarak bilinir; bu öncelik ve etkisi dolayısıyla müellifi Şeybânî'ye devletler hukukunun kurucusu unvanını kazandırmıştır. İmam Muhammed'in fıkıhta en son kaleme aldığı eserdir ve mu'temed bir kitaptır. Rakka kadılığı yaptığı sırada tamamladığı eserin asıl metni günümüze ulaşmamış, Şemsüleimme es-Serahsî kaleme aldığı şerhte bu eseri kendi ifadeleriyle aktarmıştır. Onun son eseri olduğunu gösteren bir delil de, Şeybânî'nin diğer bütün eserlerini rivayet eden Ebû Hafs el-Kebîr tarafından rivayet edilmemiş olmasıdır; çünkü Ebû Hafs, hocasının son yıllarında Bağdat'tan ayrılmıştı.
+~ Telif sebebi: es-Siyerü's-sağîr, Şam âlimi Abdurrahman b. Amr el-Evzâî'nin (ö. 157/774) eline geçince "Bu kitap kimindir?" diye sordu. "Iraklı Muhammed'in" denilince "Iraklılar ne biliyorlar ki bu konuda kitap yazıyorlar! Onların siyer alanında bilgileri yoktur. Resûlullah'ın ve ashabının gazveleri Şam ve Hicaz tarafındadır, Irak'ta değil; orası fetihlerle sonradan ortaya çıkmıştır" dedi. Bu söz İmam Muhammed'e ulaşınca çok kızdı ve es-Siyerü'l-kebîr'i tasnif edene kadar başka bir şeyle meşgul olmadı. Evzâî kitabı inceleyince "Bu kitabın içerdiği hadisler olmasaydı, bu bilgileri kendi kafasına göre uydurmuş derdim" demiştir. İmam Muhammed kitabın altmış deftere yazılıp halifeye götürülmesini emretti; halife buna çok sevinmiştir.
+### ez-Ziyâdât
+¶ ez-Ziyâdât, sistematik ve kapsamlı bir fıkıh eseri olmaktan çok İmam Muhammed'in önceki eserlerine yaptığı ilâvelerden meydana gelen bir çalışmadır. Kâtib Çelebi, eserin mahiyeti ve yazılış sebebiyle ilgili dört farklı rivayeti kaydeder:
+1. Ziyâdât, Ebû Yûsuf'un fıkıh konularını ayrıntılı biçimde işlediği el-Emâlî adlı eserine İmam Muhammed'in yaptığı eklerdir.
+2. İmam Muhammed el-Câmiu'l-kebîr'i bitirince burada kaydetmediği ve sonradan çözdüğü bazı fer'î meseleleri ez-Ziyâdât içinde toplamış, daha sonra başka meselelerle karşılaştığında Ziyâdâtü'z-Ziyâdât adıyla bir başka eser yazmıştır.
+3. Ebû Yûsuf'un imlâlarını (el-Emâlî) İmam Muhammed'in oğlu yazmakta, kendisi de konu başlıkları altına Ebû Yûsuf'un görüşlerini tamamlayan ilâveler yapmaktaydı.
+4. İmam Muhammed, ez-Ziyâdât'ı kendi muhtasar eserleri olan el-Câmi'lerde zikretmediği meselelere ilâve şeklinde kaleme almıştır.
+### Sağîr ile Kebîr Arasındaki Fark
+¶ Muhammed b. Hasan'ın "sağîr" olarak vasıflandırılmış tüm telifleri Ebû Yûsuf ile Muhammed'in üzerinde ittifak ettiği rivayetleri içeren eserlerdir. "Kebîr" olarak vasıflandırılanlar ise farklıdır, çünkü onları Ebû Yûsuf'a arz etmemiştir. Hocası Ebû Hanîfe'nin ictihadlarından Ebû Yûsuf kanalıyla ulaştıkları eserler "es-sağîr", herhangi bir aracı olmaksızın doğrudan Ebû Hanîfe'den aldığı hükümleri ihtiva eden eserler ise "el-kebîr" diye anılır. Öyle anlaşılıyor ki Şeybânî eserlerini âdeta iki defa yazıyor, önce kaleme aldığı nisbeten küçük hacimli olanlarını daha sonra tekrar gözden geçiriyor ve ilâvelerle geliştiriyordu.
+### Hâkim eş-Şehîd'in el-Kâfî'si ve Serahsî'nin el-Mebsût'u
+¶ Hâkim eş-Şehîd (ö. 334/945), İmam Muhammed'in zâhirü'r-rivâye olan bu altı kitabını "el-Kâfî" isimli eserinde toplamıştır. Buhara kadılığı ve vezirlik yapmış, birçok kimseden hadis dinlemiştir; 334 senesinde Rebîülevvel ayında secdede iken şehid edilmiştir. el-Kâfî, mezhebin naklinde güvenilir bir kitaptır.
+¶ Şemsüleimme es-Serahsî (ö. 483/1090) el-Kâfî adlı eseri 30 cilt halinde "el-Mebsût" olarak şerh etmiştir. Serahsî, Şemsüleimme Halvânî'ye öğrencilik yapmış ve zamanının en büyük fakihi olmuştur; el-Mebsût'u, nasihat amacıyla söylediği bir söz yüzünden girdiği Özkent (Ûzcend) hapishanesinde iken yazdırmıştır. Serahsî'nin Mebsût'una muhalif olanla amel edilmez, ondan başkasına müracaat edilmez, ondan başkasıyla fetva verilmez ve ondan başkasına itimat edilmez. Genel anlamda el-Mebsût denildiğinde bununla el-Kâfî'nin şerhi olan Serahsî'nin Mebsût'u kastedilir.
+¶ Hanefî mezhebinde Mebsûtlar çoktur: Ebû Yûsuf'un Mebsût'u, Muhammed'in el-Asl olarak isimlendirilen Mebsût'u, Cürcânî, Hâherzâde, Şemsü'l-eimme el-Halvânî, Ebü'l-Yüsr el-Pezdevî, kardeşi Fahrü'l-İslâm Ali el-Pezdevî, Seyyid Nâsırüddin es-Semerkandî ve Ebü'l-Leys'in Mebsût'u bunlardan bazılarıdır.
+### Rivâyetü'l-Usûl ile Zâhirü'r-Rivâye Arasındaki Fark
+¶ İbn Kemal Paşa el-Hidâye üzerine yazdığı şerhte, kadının haccı meselesinde rivâyetü'l-usûl ile zâhirü'r-rivâyeyi birbirinden ayırmıştır: Serahsî'nin Mebsût'unda zâhirü'r-rivâye olarak geçen görüşün, el-Muhît ve ez-Zahîre'de Hasan'ın Ebû Hanîfe'den rivayeti olarak belirtildiğinden hareketle, nevâdir rivayetinin bazen zâhirü'r-rivâye olabileceği sonucuna varmıştır. İbn Âbidîn buna itiraz eder: Hasan bir görüşü nevâdir kitaplarında, Muhammed de aynı görüşü usul kitaplarında zikretmiş olabilir; bir görüşün nevâdir kitaplarında zikredilmesi usul kitaplarında olmamasını gerektirmez. Dolayısıyla rivâyetü'l-usûl ile zâhirü'r-rivâye aynıdır.
+* İmam Muhammed'in ilk yazdığı kitap el-Asl (el-Mebsût), son yazdığı es-Siyerü'l-kebîr'dir.
+* el-Câmiu's-sağîr el-Asl'dan sonra yazıldığı için onun hükümleri el-Asl'dakilere tercih edilir; 1532 mesele içerir.
+* "Sağîr" kitaplar Ebû Yûsuf'a arz edilenler, "kebîr" kitaplar arz edilmeyenlerdir.
+* es-Siyerü'l-kebîr Evzâî'nin Iraklıları küçümsemesi üzerine yazılmıştır; Şeybânî'ye devletler hukukunun kurucusu unvanını kazandırmıştır.
+* Hâkim eş-Şehîd altı kitabı el-Kâfî'de topladı; Serahsî el-Kâfî'yi 30 ciltlik el-Mebsût olarak, Özkent hapishanesinde iken şerh etti.
+* Serahsî'nin Mebsût'una muhalif olanla amel ve fetva olmaz.
+* İbn Kemal rivâyetü'l-usûl ile zâhirü'r-rivâyeyi ayırmıştır; İbn Âbidîn'e göre ikisi aynıdır.
+
+## İkinci Tabaka: Nâdirü'r-Rivâye (Mesâilü'n-Nevâdir)
+¶ Bu tabaka, yine kurucu imamlara nispet edilen ancak zâhirü'r-rivâye kitaplarındaki kadar kuvvetli bir nakil zinciriyle gelmeyen görüşleri ifade eder. Bunlara "nâdirü'r-rivâye" denilmesi, bu kitaplardaki meselelerin rivayetinin zâhirü'r-rivâye grubundaki kitapların rivayetinden daha zayıf, âhâd tarikiyle olması sebebiyledir. Nâdirü'r-rivâye usul hiyerarşisinde ikinci sırada yer alır. İbn Âbidîn'e göre bu rivayetler zâhirü'r-rivâyeye aykırı düştüğünde, kural olarak zâhirü'r-rivâye tercih edilir. Ancak mezhep içindeki müctehid fakihler (tercih ehli), bazı özel meselelerde delil veya maslahat açısından nâdirü'r-rivâyedeki bir görüşü daha uygun bularak onunla fetva vermiş olabilirler.
+! İbn Âbidîn şöyle der: Zâhirü'r-rivâye kitaplarında geçen meselelerle, tashihi noktasında açık bir beyan olmasa da fetva verilir; nâdirü'r-rivâyede geçen meselelerle ise ancak tashih edilmeleri şartıyla fetva verilir. Mesela Merğînânî'nin Hidâye'sinde ve Serahsî'nin Mebsût'unda geçen nâdirü'r-rivâye meseleler güvenilirdir.
+### Nâdirü'r-Rivâye Kapsamındaki Metinler
+1. İmam Muhammed'in zâhirü'r-rivâye dışındaki kitapları.
+2. Ebû Hanîfe'nin Şeybânî dışındaki talebelerine ait eserler: Ebû Yûsuf'un el-Emâlî'si, İhtilâfü Ebî Hanîfe ve İbn Ebî Leylâ'sı ve el-Cevâmi'i; Hasan b. Ziyâd el-Lü'lüî'nin el-Mücerred ile el-Emâlî'si.
+3. Hanefî mezhebinin üçüncü tabakasına mensup fakihlerin, Ebû Hanîfe ve talebelerine ait olup Şeybânî'nin başlıca metinlerinde yer almamış görüşleri bir araya getirdiği "Nevâdir" başlıklı eserler: Nevâdiru Muallâ, Nevâdiru İbn Semâa gibi.
+4. Nevâdir müellifleriyle aynı dönemde yaşayan bazı fakihlerin Ebû Hanîfe'nin talebelerinden aktardıkları, müstakil metin haline getirip getirmedikleri bilinmeyen rivayetler (Bişr b. Muallâ, Muhammed b. Ebû Recâ el-Horasânî, Hasan b. Mâlik gibi).
+### İmam Muhammed'in Nâdirü'r-Rivâye Kitapları
+| Eser | Mahiyeti
+| el-Keysâniyyât | Süleyman b. Saîd el-Keysânî tarafından rivayet olunan görüşleri ihtiva eder
+| el-Hârûniyyât | İmam Muhammed bu eserini halife Hârûn er-Reşîd'le yaptığı seyahatler esnasında yazmıştır
+| el-Cürcâniyyât | Ali b. Sâlih el-Cürcânî'nin rivayet ettiği meseleleri ihtiva eder
+| er-Rakkıyyât | İmam Muhammed bunu Rakka şehrinde kadı iken yazmıştır; Muhammed b. Semâa rivayet etmiştir
+¶ el-Kesb ve Ziyâdâtü'z-Ziyâdât da İmam Muhammed'in nevâdir eserleri arasında sayılır; ancak Ziyâdâtü'z-Ziyâdât'ın zâhirü'r-rivâye mi nâdirü'r-rivâye mi olduğunda ihtilaf vardır. Bunlardan başka İbn Semâa, Dâvûd b. Rüşeyd el-Hârizmî, İbnü's-Selcî, Ebû Süleyman el-Cûzcânî, Ali b. Ca'd, Hişâm b. Ubeydullah er-Râzî, İsâm b. Yûsuf el-Belhî, İbrâhim b. Rüstem el-Mervezî, Îsâ b. Ebân ve Bişr b. Velîd el-Kindî'nin de nevâdirler kaleme aldığı kaydedilmektedir.
+: Emâlî = İmlâ kelimesinin çoğulu; âlimin oturup Allah'ın bahşettiği ilimden kalbine doğanları anlattığı, çevresindeki öğrencilerin yazıp bir araya getirdiği kitap. Şâfiîler buna et-Ta'lîka der.
+* Nâdirü'r-rivâye âhâd yolla geldiği için zâhirü'r-rivâyeden zayıftır; ona aykırı düşerse kural olarak zâhirü'r-rivâye tercih edilir.
+* İmam Muhammed'in nevâdir kitapları: Keysâniyyât, Hârûniyyât (Hârûn er-Reşîd ile seyahatlerde), Cürcâniyyât, Rakkıyyât (Rakka kadılığında).
+* Ebû Yûsuf'un el-Emâlî'si ve Hasan b. Ziyâd'ın el-Mücerred'i de nevâdir meselelerdendir.
+* Zâhirü'r-rivâyedeki meselelerle tashih beyanı olmasa da, nevâdirdekilerle ancak tashih edilmişse fetva verilir.
+
+## Üçüncü Tabaka: Vâkıât ve Nevâzil (Fetâvâ)
+¶ Mezhep imamlarından (usul) ve onların öğrencilerinden (nevâdir) herhangi bir naklin bulunmadığı, doğrudan doğruya sonraki dönem büyük fakihlerin (meşâyih) kendi içtihatlarıyla çözüme kavuşturdukları meselelerdir. Bu istinbat bazen tahrîc, bazen mezhep sahiplerinin görüşleri arasından tercih, bazen de hakkında nas bulunan meseleye kıyas şeklinde olur. Bu müctehidler Ebû Yûsuf ve Muhammed'in öğrencileri, onların öğrencilerinin öğrencileri ve bunlardan sonra gelenlerdir. Bunlar kendilerine zâhir olan sebep ve delillerden dolayı mezhep imamlarına muhalefet edebilirler.
+| Kuşak | İsimler
+| Ebû Yûsuf ve Muhammed'in öğrencileri | İsâm b. Yûsuf (ö. 210/825), İbn Rüstem (ö. 211/826), Muhammed b. Semâa (ö. 233/848), Ebû Süleyman el-Cûzcânî (ö. 200/816), Ebû Hafs el-Buhârî (ö. 217/832)
+| Onlardan sonrakiler | Muhammed b. Seleme, Muhammed b. Mukātil (ö. 242/856), Nusayr b. Yahyâ, Ebû Nasr Kāsım b. Sellâm
+¶ Bu imamların fetvalarının toplandığı bize ulaşan ilk kitap fakih Ebü'l-Leys es-Semerkandî'nin (ö. 373/983) "Kitâbü'n-Nevâzil" isimli eseridir. Ondan sonra gelen meşâyih diğer kitapları derlemişlerdir: Ahmed b. Mûsâ el-Keşşî'nin Mecmau'n-nevâzil'i, en-Nâtıfî'nin el-Vâkıât'ı, Sadrüşşehîd'in el-Vâkıât'ı gibi. Sonra Fetâvâ Kādîhân, İftihârüddîn el-Buhârî'nin el-Hulâsa'sı ve diğerlerinde olduğu gibi müteahhir âlimler bütün bu meseleleri (zâhirü'r-rivâye, nevâdir ve vâkıât) ayırmaksızın karışık olarak zikretmişlerdir.
+¶ Bu tabaka mezhebin yaşayan ve gelişen yüzünü temsil eder; çünkü burada verilen fetvalar, değişen sosyal şartlar ve ihtiyaçlar doğrultusunda şekillenmiştir. Ancak usul açısından bakıldığında, eğer bir meselede ilk iki tabakadan (imamların kavlinden) bir çözüm varsa, meşâyihin ferdî içtihadı olan bu tabakaya gidilmez.
+: Vâkıât = İlk dönem müctehidlerinden rivayet edilmeyip sonraki dönem âlimlerinin (meşâyih) verdiği hükümler; nevâzil de denir.
+: Mütûn-i erbaa = Hanefî fetvasında esas alınan en temel ve güvenilir metinler (Kenz, Muhtâr, Vikāye ve Mecma' gibi).
+* Vâkıât / nevâzil, mütekaddimînden rivayet bulunmayan meselelerde müteahhirînin istinbatlarıdır; ilk derleme Ebü'l-Leys es-Semerkandî'nin Kitâbü'n-Nevâzil'idir.
+* İlk iki tabakada çözüm varsa vâkıâta gidilmez; Kādîhân ve el-Hulâsa üç tabakanın meselelerini karışık zikreder.
+
+## İbn Âbidîn'in Fetva Metodolojisi ve Tercih Kuralları
+¶ Hanefî mezhebinin geç dönem hukuk mantığını sistemleştiren İbn Âbidîn, Şerhu Ukūdi Resmi'l-Müftî adlı eserinde, bir müftünün önüne gelen karmaşık meselelerde hangi görüşü seçeceğine dair katı ve tutarlı bir metodoloji sunar. Bu, mezhep içindeki "görüş seçme" (tercih) işleminin keyfî değil, belirli usullere bağlı olduğunu ortaya koyar.
+### Taklit ve Müftünün Bağlılığı
+¶ İbn Âbidîn'e göre, mutlak müctehid mertebesinde olmayan bir müftü (müftî-i mukallid), mezhepte tercih edilmiş olan görüşe (el-muhtâr) uymak zorundadır. Müftünün kendi reyiyle mezhepteki zayıf bir görüşü seçmesi veya delilini kuvvetli bulsa dahi imamların dışına çıkması caiz görülmemiştir. İbn Âbidîn bu durumu, "Bir kimse kendi mezhebinden olan bir imamın sözünü, delilini zayıf görse bile terk edemez; zira o imamın ulaştığı ancak kendisinin vâkıf olamadığı bir delil mutlaka vardır" ilkesiyle temellendirir.
+### Tercih ve Tashih İfadelerinin Hiyerarşisi
+¶ Metinlerde geçen bazı ifadeler, o görüşün hiyerarşik üstünlüğünü ilan eder. "Bihî yu'hazü" (bununla amel edilir), "aleyhi'l-fetvâ" (fetva bunun üzerinedir) veya "bihî ne'huzu" (biz bununla hükmederiz) gibi ifadelerin bulunduğu bir görüş, zâhirü'r-rivâye dahi olsa diğer görüşlere takdim edilir. Eğer bir meselede birden fazla tercih edilmiş görüş varsa, müftünün bölgedeki örf ve maslahatı gözeterek en uygun olanı seçmesi gerekir.
+### Zayıf Görüşle Amel Etmenin Sınırları
+¶ Kural olarak zayıf görüşle (mercûh) fetva vermek yasaktır. Ancak İbn Âbidîn, bu kuralın istisnalarını "zaruret" ve "umûmü'l-belvâ" (toplumsal kaçınılmazlık) kavramları üzerinden açıklar. İbn Âbidîn'in sisteminde "zamanın değişmesiyle hükümlerin değişeceği" ilkesi, mezhep içi hiyerarşide esnekliği sağlayan ana unsurdur. Eğer zâhirü'r-rivâyedeki bir hüküm, zamanın değişmesiyle insanların mağduriyetine yol açıyorsa, müftü mezhep içindeki nâdir veya zayıf rivayetlerden birini "tashih" ederek ona göre fetva verebilir.
+### Mütekaddimûn ve Müteahhirûn Ayrımı
+¶ İbn Âbidîn, fetva usulünde dönem farkının önemine dikkat çeker. "Müteahhirûn" olarak adlandırılan sonraki dönem fakihlerin (özellikle Burhâneddin el-Merğînânî gibi isimlerin) bir görüş hakkındaki "esah" (en sahih) nitelemesi, müftü için bağlayıcıdır. Hanefî mezhebinde fetva usulü, kurucu imamların metinleriyle sonraki dönem fakihlerin bu metinler üzerine bina ettiği tercihlerin bir sentezidir.
+* İbn Âbidîn'e göre mukallid müftî mezhepte tercih edilmiş görüşe (muhtâr) uymak zorundadır; imamın ulaştığı fakat kendisinin bilmediği bir delil mutlaka vardır.
+* "Aleyhi'l-fetvâ", "bihî yu'hazü" gibi ifadeler taşıyan görüş zâhirü'r-rivâyeye bile takdim edilir.
+* Zayıf görüşle fetva yasağının istisnaları zaruret ve umûmü'l-belvâdır.
+* Müteahhirûnun (Merğînânî gibi) "esah" nitelemesi müftî için bağlayıcıdır.
+
+## Müctehid Mertebeleri ve Şahıslar Arası Tercih Hiyerarşisi
+¶ Hanefî mezhebinde fetva usulünün bir diğer ayağı, görüşü serdeden hukukçunun mezhep içindeki otorite derecesidir. Mezhep içi hiyerarşi sadece kitaplar (literatür) üzerinden değil, aynı zamanda şahıslar arasındaki öncelik sırasıyla da belirlenir. Bu durum, özellikle kurucu imamlar arasında görüş ayrılığı (ihtilaf) yaşandığında müftüye rehberlik eder.
+### Mezhep İçi Müctehid Tabakaları
+¶ Hanefî uleması, fukahayı yedi tabakaya ayırmıştır. İbn Âbidîn, bu tasnifte "mezhepte müctehid" (müctehid fi'l-mezheb) olanların, imamın usulüne bağlı kalarak yeni meselelere hüküm getirme yetkisine vurgu yapar. Müftü, bir meselede öncelikle "müctehid fi'ş-şer'" olan mutlak imamların kavline bakmakla yükümlüdür. Eğer bu tabakada bir çözüm yoksa, tercih ehli (ashâbü't-tercîh) olan fakihlerin hangi görüşü kuvvetli bulduğuna itibar edilir.
+! Yedi tabaka 2. ünitede ayrıntılı olarak işlenmektedir.
+### İmamlar Arasındaki Öncelik Sıralaması
+1. **Asıl olan Ebû Hanîfe'nin kavli:** Müftü, her şeyden önce mezhep kurucusu olan İmam-ı Âzam'ın görüşünü esas almalıdır; zira mezhep onun usulü üzerine bina edilmiştir.
+2. **İmameynin ittifakı:** Eğer Ebû Hanîfe bir görüşte yalnız kalmış ve öğrencileri Ebû Yûsuf ile İmam Muhammed (İmameyn) ona muhalefet ederek birleşmişlerse, bazı durumlarda bu görüş tercih edilebilir. Ancak İbn Âbidîn, bu durumda dahi müftünün doğrudan Ebû Hanîfe'yi terk edemeyeceğini, ancak müteahhirûn ulemasının bu yönde bir tercihi (tashihi) varsa İmameyn ile fetva verilebileceğini belirtir.
+3. **Delil ve maslahat esası:** Ebû Yûsuf'un görüşü genellikle kazâ (yargı) ve usul konularında; İmam Muhammed'in görüşü ise miras (ferâiz) ve zevi'l-erhâm gibi teknik konularda öncelenebilir.
+### Müteahhirûn Fakihlerin Hakemliği
+¶ Mezhep içi hiyerarşideki en üst otorite aslında "fetva buna göredir" diyen müteahhirûn fakihleridir. İbn Âbidîn, müftünün kendi başına delil yarıştırmasını yasaklamış; bunun yerine mezhep içinde "muhtâr" (seçilmiş) kabul edilen görüşün peşinden gitmesini emretmiştir. Eğer sonraki dönem fakihleri, Ebû Hanîfe'nin değil de öğrencilerinin veya "meşâyih" denilen sonraki âlimlerin görüşünü toplumsal ihtiyaçlara (maslahata) daha uygun bulup "tashih" etmişlerse, müftü bu görüşe uymak zorundadır.
+### Müftünün Takdir Yetkisi
+¶ Hanefî mezhebinde müftü "nakilci" konumundadır. İbn Âbidîn, müftünün şahsî beğenisine göre görüş seçmesini "hevâya uymak" olarak nitelendirir. Hiyerarşiye uymadan zayıf görüşle verilen bir fetva, usulen geçersizdir. Ancak müftü, eğer her iki görüş de eşit derecede sahih kabul edilmişse (teâruz), o zaman bölgenin örfüne en uygun olanı seçme yetkisine sahiptir.
+* İmamlar arasında asıl olan Ebû Hanîfe'nin kavlidir; İmameynin ittifakıyla ancak müteahhirûnun tashihi varsa fetva verilir.
+* Ebû Yûsuf kazâda, İmam Muhammed ferâiz ve zevi'l-erhâmda öncelenir.
+* Hanefî mezhebinde müftü nakilcidir; şahsî beğeniyle görüş seçmek "hevâya uymak"tır; eşit sahih görüşlerde bölgenin örfüne uygun olan seçilir.
+
+## Ebû Hanîfe'den Nakledilen Farklı Rivayetler
+¶ Âlimlerin çoğunluğundan usul kitaplarında şöyle nakledilmiştir: Bir müctehid için bir meselede iki görüşünün olması çelişki doğuracağı için sahih değildir. Esasında ihtilaf müctehidin kendisinde değil, ondan yapılan nakildedir.
+>> Eğer iki görüşten sonra olanı bilinirse ilk görüşten vazgeçtiğine hükmedilir.
+>> Tarihi bilinmiyorsa, iki görüşten birini destekleyen bir nakil bulunduğunda sahih olan bu görüş olur.
+>> Nakil yoksa, mezhepte içtihada ulaşmış kişi tercih ettirici sebeplerden birine göre görüşlerden birini seçer; bulamazsa kalbinin şahadeti doğrultusunda dilediği ile amel eder.
+>> Kişi âmmî ise en bilgili ve en takvalı müftînin fetvasına tâbi olur; mütefakkih ise müteahhir âlimlere tâbi olur ve kendisine göre en doğru ve en sağlam olan ile amel eder.
+### Ebû Hanîfe'den Rivayet Edilenlerdeki İhtilafın Şekilleri
+1. İşitmede hata: Ona bir olay sorulduğunda "Caiz değildir" diye nefiy edatıyla cevap verir; râvi cevabı karıştırır ve duyduğunu nakleder.
+2. Kendisinden rücû ettiği bir görüşün olması: Onunla görüşenlerden biri ilk görüşten rücû ettiğini bilir ve ikinci görüşü rivayet eder; diğeri bunu bilmez ve ilk görüşü rivayet eder.
+3. İki görüşten biri için "Kıyasen böyledir", diğeri için "İstihsanen böyledir" demiş olması: Râvilerden her biri iki görüşten birini dinlemiş ve duyduğunu nakletmiştir.
+4. Meselenin iki yönlü bir cevabının olması: hüküm yönü ve ihtiyat yönü; her biri bunlardan işittiğini nakleder.
+¶ Birinci ihtimal dışındaki durumlarda iki rivayet arasındaki ihtilaf, kendisinden nakilde bulunulan kişiden kaynaklanmaktadır. Delillerin muhtemel olmasından dolayı müctehid hükümde tereddüt etmiş ve iki kavli olmuş da olabilir.
+### Rivayet İfadelerinin Anlamı
+| İfade | Anlamı
+| "İmam'dan iki rivayet vardır" | Hangisinin sonra olduğu bilinmemektedir
+| "İmam'dan rivayet şu şekildedir" | Ya ilk görüş bilinmektedir ya da bu rivayet usul kitapları dışında bir kitapta ondan rivayet edilmiştir; ikincisi doğruya daha yakındır
+¶ İmam Şâfiî "Araştırmada bulunmaksızın iki görüşten dilediği ile amel edebilir" demiştir; bundan dolayı onun bir meselede iki veya daha fazla görüşü vaki olmuştur. Hanefî ashabından tek bir meselede iki rivayet olmasına gelince; bu iki rivayet farklı zamanlarda söylenmiştir ve bunlardan biri sahih diğeri değildir, ancak sonra olanı bilinmemektedir.
+### Bir Müctehide İki Görüş Nispet Etme İmkânı
+1. Müctehid her iki görüşü eşit görür ve iki görüşten birinin diğerine üstün olmadığını düşünür.
+2. İki görüşten de vazgeçmez, birini tercih eder fakat diğeri de ondan rivayet edilir.
+3. Ancak diğerinden tamamen yüz çevirirse bu artık onun için görüş olarak kalmaz.
+### Ashabın Ebû Hanîfe'ye Muhalefeti
+¶ İmam Ebû Hanîfe aşırı ihtiyatı, takvası sebebiyle ve ihtilafın rahmet belirtisi olduğunu bildiğinden dolayı ashabına "Eğer sizin için bir delil ortaya çıkarsa onunla hükmedin" derdi. "Biz delilin çocuklarıyız" sözü de bu anlayışı yansıtır. Ebû Yûsuf "Ebû Hanîfe'ye muhalefet ettiğim kavlimi ancak o daha önce söylediği için söylemişimdir", Züfer de "Ebû Hanîfe'ye muhalefet ettiğim kavlim, onun daha önce deyip de rücû ettiği kavlidir" demiştir.
+?? Soru: Bir müctehid görüşünden döndüğünde o görüş artık onun görüşü olmaz; o halde ashabının ona muhalif söyledikleri nasıl İmam'a nispet edilebilir? | Cevap: İmam ashabına kendi görüşlerinden delilin onları yönlendirdiğini almalarını emrettiğinde, onların görüşleri aynı zamanda İmam'ın görüşü olur; çünkü onlar İmam'ın onlar için tesis ettiği kurallara dayanıyorlardı. Bu muhalefet onları mezhepten çıkarmaz. Ancak rivayet sarih olarak imamdan gelmiyorsa "imamın görüşü budur" denmez, "imamın mezhebinin kıyasının muktezası budur" demek gerekir.
+* Bir müctehidin bir meselede çelişen iki görüşü olmaz; sonraki bilinirse birinciden döndüğü anlaşılır.
+* Ebû Hanîfe'den gelen rivayetlerdeki ihtilafın dört şekli: işitmede hata, rücû edilen görüş, kıyas–istihsan ayrımı, hüküm–ihtiyat yönü.
+* "İmam'dan iki rivayet var" denince sonuncusu bilinmiyor; "İmam'dan bir rivayettir" denince usul kitapları dışında gelmiş demektir.
+* Ashabın İmam'a muhalefeti onları mezhepten çıkarmaz; sarih nakil yoksa "imamın mezhebinin kıyası budur" denir.

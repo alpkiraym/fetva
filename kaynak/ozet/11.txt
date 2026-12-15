@@ -1,0 +1,28 @@
+# Fetva Dili, Şekli ve Kayıt Usûlü
+> Haftalık özet: iftâ vesikası, fetvalarda kullanılan ibareler ve bir fetva örneği.
+## İftâ Vesikası
+¶ İslâm'ın ilk dönemlerinde herhangi bir fıkhî meselenin hükmünü öğrenmek isteyen kimse sorusunu sözlü olarak soruyor, cevabını da aynı şekilde alıyordu. Cevabın yazılı olarak verilmesi nâdir görülen bir husustur. II. (VIII.) asırdan itibaren ise ictihad ürünü yazılı ve sözlü fetvalar tedvin edilmeye başlanan fıkıh literatüründe yer alır. III. (IX.) yüzyıldan sonra fetvaların genellikle yazılı şekilde verilmeye başlandığı ve fetva makamının kurumlaşmasına paralel olarak bazı geleneklerin oluştuğu görülür. Fetvalarda mûtat olarak “es-suâl, el-mes'ele, süile” gibi ibarelerle başlayan bir soru kısmı, “el-cevâb, ücîbe” gibi tabirlerle başlayan bir de cevap kısmı bulunur. Fıkıh âlimleri, fetvalarda kullanılacak dinî tabir ve ifadeler konusunda bazı öneriler getirerek belli ölçüde ortak bir uygulama geliştirmek, açıklık ve belirliliği sağlamak istemişlerdir. Her ne kadar iftâ vesikasını düzenleme biçimi ve içindeki tabirler zaman, bölge ve fetvayı veren kişiye bağlı olarak değişiklik göstermekteyse de bu vesikada belirli tabirlerin kullanılması geleneği büyük ölçüde hâkim olmuştur.
+### Fetvalarda Mûtat Olarak Kullanılan İbare ve İfadeler
+>> Dua ve münâcât: “Allāhü hüve'l-hâdî; Allāhü veliyyü'l-hidâyeti ve't-tevfîḳ”.
+>> Soru başlangıcı: “Bu meselede eimme-i Hanefiyye'nin cevabı nasıldır?” (Mâ teḳūlü sâdâtü'l-ʿulemâʾ, mâ ḥükmü'ş-şerʿ).
+>> Soru (istiftâ konusu).
+>> Rica ve istirham: “Beyan buyurula, beyan buyurulup musâb oluna” (Nercû icâbeten vâfiyeten ṣarîḥaten fî hâẕe'l-mevżûʿ).
+>> Fetva başlangıcı tabiri olan “el-cevâb”dan sonra veya bazan fetvanın sonunda “Allāhü a'lem” (Allah en iyi bilendir) ibaresi.
+>> Cevap kısmı.
+>> Fetvayı verenin ismi.
+>> İmza ile birlikte “el-fakīr, el-hakīr” gibi bir tevazu ifadesi.
+>> Allah'tan af dileği: “ʿufiye ʿanh”.
+>> Fetvanın dayandığı kaynak.
+¶ Müftü, fetva için başvuran kimseye zikredilen maddeleri içeren bir iftâ vesikası verir. Fetvanın sonunda yazılması gereken “vallāhü a'lem” ibaresinin, Osmanlı müftülerinin fetvalarında ekseriyetle fetvanın başında, yani “el- cevâb” kelimesinden sonra yazıldığı görülür. Fetva metninde genellikle soru kısmı daha ayrıntılı olur. Bu kısım bir veya birden fazla soru içerebilir. Sorulan soruya, “Olur, olmaz, câizdir, câiz değildir” gibi bir iki kelimeyle cevap vermek mümkün olduğu gibi gerektiğinde cevap daha da uzatılabilir. Sorular birden fazla ise her biri ayrı ayrı ve sıra ile cevaplandırılır. Fetva metninde fetvaya konu olan olayla ilgili kişilerin gerçek adları yer almayıp erkekler için Zeyd, Amr, Bekir, Hâlid, Velîd, kadınlar için de Hind, Zeyneb gibi adlar kullanılır. Fıkıh âlimleri, özellikle belli bir ilmî seviyeye ulaşmış kimselerin istediği fetvalarda delil veya kaynak gösterilmesini şart koştukları halde avamdan olanların müftüden delil ve kaynak istemesini hoş görmezler. Ancak müsteftînin mutmain olması için fetvayı aldıktan sonra müftüden şifahen delil istemesinin mümkün olduğunu ifade ederler. Osmanlı Devleti'nde müftüler fetvalarda kaynak gösterdikleri halde şeyhülislâmlar kaynak göstermek mecburiyetinde değillerdi. Fetvanın sonunda yer alacak imzaya gelince, müftünün kendi adı, babasının adıyla nisbesi veya sıfatı yazılmalıdır. Müftü sadece ismi veya unvanıyla meşhursa o takdirde unvanla iktifa edilebilir. Bir fetva mecmuası tek bir müftünün fetvalarını ihtiva ettiği takdirde her fetvanın sonundaki isim kaldırılır. Bu gibi fetva mecmuaları fıkıh konularına göre tasnif edilip mesele ve cevap metnine ve eğer var ise nakle inhisar ettirilir. Diğer kısımların fetva mecmualarında hazfedilmesi alışılmış bir uygulamadır.
+## Bir Fetva Örneği
+~ “Allāhümme yâ veliyye't-tevfîk nes'elüke'l-hidâyete ilâ sevâi't-tarîk. Bu mesele beyanında eimme-i Hanefiyye'de cevap ne veçhiledir ki: Başsız çakşıra Zeyd topuğu örtmez mesh kaplayıp üzerine mesh etmek şer'an câiz olur mu? Beyan buyurulup musâb oluna. el-Cevâb: Allāhü a'lem, örtmek gerektir. Ketebehû Ebü's- Suûd el-hakīr ufiye anh” (İlmiyye Salnâmesi, s. 383).
+1. Dua ve münâcât: “Allāhümme yâ veliyye't-tevfîk nes'elüke'l-hidâyete ilâ sevâi't-tarîk.
+2. Soru başlangıcı: Bu mesele beyanında eimme-i Hanefiyye'de cevap ne veçhiledir ki:
+3. Soru: Başsız çakşıra Zeyd topuğu örtmez mesh kaplayıp üzerine mesh etmek şer'an câiz olur mu?
+4. Rica ve istirham: Beyan buyurulup musâb oluna.
+5. Fetva başlangıcı tabiri: Allāhü a'lem,
+6. el-Cevâb: örtmek gerektir.
+7. Fetvayı verenin ismi: Ketebehû Ebü's-Suûd
+8. Tevazu ifadesi: el-hakīr
+9. Allah'tan af dileği: ufiye anh”
+10. Fetvanın dayandığı kaynak: (İlmiyye Salnâmesi, s. 383).

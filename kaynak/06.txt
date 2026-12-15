@@ -1,0 +1,117 @@
+# Gerekçe ve Delilini Bilmeden Bir Müctehidin Kavliyle İftâ ve Tahrîc
+> Tahrîcin tanımı ve illet bilgisi zarureti; ashâbü't-tahrîcin derecesi; tahrîcin şartları, çeşitleri ve örnekleri; mukallidin fetvası (İbnü's-Salâh, Şâtıbî, İbn Âbidîn); Ebû Hanîfe'nin "delilimizi bilmedikçe" sözü; taklit yoluyla fetva.
+
+## Delil ve Gerekçe Bilgisi Olmaksızın İftâ ve Tahrîc Yetkisi
+¶ İslâm hukuk metodolojisinde (usûl-i fıkıh), şer'î hükümlerin kaynaklardan elde edilmesi süreci (istinbat) ile bu hükümlerin toplum hayatına aktarılması (iftâ ve tatbik) arasında hiyerarşik bir ilişki bulunmaktadır. Bu hiyerarşinin zirvesinde, nasslardan (Kitap ve Sünnet) doğrudan hüküm çıkarma yetkisine sahip müctehid yer alırken; tabanında, müctehidin görüşüne uymakla yükümlü olan mukallid bulunur. Bu iki kategori arasında ise, mezhep birikimini esas alarak yeni meselelere çözüm üreten tahrîc faaliyeti ve bu faaliyeti yürüten ashâbü't-tahrîc (muharric) yer alır.
+¶ "Gerekçesi ve delilini bilmeden bir müctehidin kavliyle iftâ ve tahrîc" konusu; epistemolojik temeller, metodolojik zorunluluklar ve tarihsel uygulamalar ekseninde ele alınır. Burada özellikle İbnü's-Salâh, Şâtıbî ve İbn Âbidîn gibi otoritelerin görüşleri, delil bilgisinden yoksun bir fıkhî faaliyetin meşruiyet sınırlarını (sıhhat şartlarını) belirlemede esas alınır.
+>> Müctehid: nasslardan doğrudan hüküm çıkarır.
+>> Muharric (ashâbü't-tahrîc): mezhep birikimini esas alarak yeni meselelere çözüm üretir.
+>> Mukallid: müctehidin görüşüne uymakla yükümlüdür.
+* İstinbat ile iftâ arasında hiyerarşi vardır: zirvede müctehid, ortada muharric, tabanda mukallid.
+
+## Tahrîc Metodolojisi ve İllet Bilgisi Zarureti
+### Tahrîcin Tanımı ve Mahiyeti
+¶ Tahrîc, sözlükte "bir şeyi yerinden çıkarmak" anlamına gelir.
+: Tahrîc = Hakkında nass veya mezhep imamından sarih bir rivayet bulunmayan (meskûtün anh) meselelerin hükmünü, imamın diğer meselelerdeki görüşlerinden, genel kurallarından (usûl) veya benimsediği illetlerden hareketle ortaya çıkarma faaliyeti.
+¶ Tahrîc, salt bir nakil faaliyeti olmayıp, mezhep içi bir ictihad türüdür. Muharric (tahrîc yapan fakih), mezhep imamının usulüne bağlı kalmakla birlikte, fer'î meselelerde istinbat yapabilecek bir donanıma sahip olmalıdır. Bu donanım, imamın delil alma yöntemini, tercih ettiği kıyas türlerini ve hükümlere esas teşkil eden gerekçeleri (illetleri) bilmeyi zorunlu kılar. Tahrîc, şer'î bir meselenin hükmünü elde etmede yararlanılan bir yöntemdir; doğru çalıştırıldığında usul güvencesi olduğu için çok sağlam netice verir.
+¶ Tahrîc yapan fukahâya ashâbü't-tahrîc, ehlü't-tahrîc, ashâbü'l-vücûh ve muharric denilirken asıl olan görüşe mansûs (açıkça belirtilen), tahrîc vesilesiyle ortaya çıkarılan hükme de el-kavlü'l-muharrec denilir.
+: el-Kavlü'l-muharrec = Tahrîc vesilesiyle ortaya çıkarılan hüküm; açıkça belirtilen asıl görüşe ise mansûs denir.
+### İllet Bilgisinin Ontolojik Gerekliliği
+¶ Tahrîc faaliyetinin temel vasıtası kıyastır. Kıyas, hükmü bilinen bir meselenin (asl) hükmünü, aralarındaki ortak gerekçe (illet/menât) sebebiyle hükmü bilinmeyen yeni bir meseleye (fer') uygulamaktır. Bu tanım gereği, tahrîc yapacak kişinin, imamın hükmüne dayanak oluşturan illeti bilmesi kaçınılmaz bir şarttır.
+¶ Eğer bir fakih, imamın bir meseledeki hükmünün hangi vasıf (illet) üzerine bina edildiğini bilmiyorsa (delil ve gerekçe cehaleti), bu hükmü başka bir meseleye taşıması (ta'diye) mantıken imkânsızdır. Çünkü tahrîc, "illetleri ortaya çıkarmak" ve "benzerler arası ilişki kurmak" üzerine kuruludur. Tahrîcin sıhhati, mezhep imamının usulünün ve delil değerlendirme yöntemlerinin bilinmesine bağlıdır. Dolayısıyla "gerekçesi ve delilini bilmeden tahrîc yapmak", usûl mantığı açısından bir çelişkidir. Delili bilmeyen bir kimsenin yaptığı işlem tahrîc değil, ancak zannî bir benzetme veya hatalı bir kıyas olabilir.
+### Ashâbü't-Tahrîc'in Derecesi
+¶ Hanefî tabakât kitaplarında (örneğin İbn Kemal'in tasnifinde) dördüncü tabakayı oluşturan ashâbü't-tahrîc (Râzî, Kerhî, Cessâs vb.), mutlak müctehid olmasalar da, delilleri ve illetleri analiz etme kudretine sahip âlimlerdir. Bu âlimler, imamı taklid ederken körü körüne değil, onun usulünü ve delil anlayışını benimseyerek (iltizam) taklid ederler. Bu seviyedeki bir âlimin, delil ve gerekçeden habersiz olması düşünülemez. Bunlar fıkıhta büyük meleke sahibi fakihlerdir; ictihad edemezler, ancak mezhebin usul ve kavâidini kavramış olduklarından birkaç türlü anlaşılma ihtimali olan bir kavli ihtimali kaldıracak şekilde açıklar, mezhepte hakkında hüküm bulunmayan yeni meselelerin hükmünü mezhebin usul ve kavâidine göre bulup çıkarırlar. Cessâs Ebû Bekr er-Râzî ve talebesi Ebû Abdillâh el-Cürcânî bunlardandır.
+* Tahrîc, meskûtün anh meselenin hükmünü imamın görüşlerinden, usulünden veya illetlerinden hareketle çıkarmaktır; salt nakil değil mezhep içi bir ictihaddır.
+* Tahrîcin temel vasıtası kıyastır; illeti bilmeyenin yaptığı tahrîc değil, zannî bir benzetme veya hatalı kıyastır.
+* Tahrîcle çıkarılan hükme el-kavlü'l-muharrec, asıl görüşe mansûs denir.
+* Ashâbü't-tahrîc (Râzî, Kerhî, Cessâs) imamı usulünü benimseyerek (iltizam) taklid eder.
+
+## Tahrîc Ehlinin Şartları ve Tahrîcin Çeşitleri
+### Tahrîc Ehlinde Bulunması Gereken Şartlar
+1. Mensup olduğu mezhep imamının ve mezhepte ileri gelen hukukçuların ictihadlarını, o mezhebin usul ve fıkhî kaidelerini delilleriyle birlikte; imamın hareket noktalarını, delillerini, kıyaslarını, hükmün dayandığı illetleri, bu illetlerin mertebelerini, şer'î maslahatlara nispetini ve kaidelerin şartlarını ayrıntılarıyla bilmesi.
+2. Delilleri inceleyebilecek derecede bilgili olması.
+3. İçinde bulunduğu toplumun örf ve âdetlerini, zamanın şartlarını bilmesi.
+¶ Bu şartları haiz olan fakih, tahrîcleriyle müslümanların güncel fıkıh problemlerine fıkıh usulü kaideleri ve fukahânın fer'î meselelere bağladıkları neticeler ışığında çözümler üretebilir.
+### Tahrîcle Elde Edilen Hükmün İmama Nispeti
+| Tahrîc çeşidi | Mahiyeti | İmama nispeti
+| Tahrîcü'l-usûl mine'l-fürû' | Usul kuralına ulaşmak için ilgili fıkhî meselelerin tamamının araştırılması (tam istikrâ) | Tam istikrâya dayanıyorsa kuralların imamlara nispet edileceği görüşü tercihe şayandır
+| Tahrîcü'l-fürû' ale'l-usûl | İmamın usul kaideleri işletilerek fer'î hükmün çıkarılması | Doktrinde tartışmalıdır; Hanefî fukahâsı nispet edileceği görüşündedir
+| Tahrîcü'l-fürû' ale'l-fürû' | Fer'î meseleden fer'î meseleye; kıyas yoluyla, nakil ile ve imamın görüşünün lâzımıyla olmak üzere üç yolu vardır | İzlenen yola göre değişir
+¶ Hanefî görüşüne göre Ebû Hanîfe'nin usulüne dayanarak elde edilen fıkhî bir meselenin hükmü Ebû Hanîfe'nin görüşü sayılabilir; mezhep imamlarının şer'î dayanaklarını bilen fakih, imamların usul kaidelerini işleterek tahrîc yoluyla elde ettiği hükümle mezhep imamının görüşü olarak fetva verebilir.
+- **Kıyas yoluyla tahrîc:** Yeni bir meseleyi, aralarındaki illet birliği nedeniyle hükmü belirtilmiş bir meseleye hamlederek hükmünü ortaya çıkarmaktır. Mezhep imamı asıl meselenin hükmüne ilişkin illeti belirtmişse fer'î meselenin hükmü de ona izafe edilir; aksi takdirde fer'in hükmü imama nispet edilmez.
+- **Nakil ile tahrîc:** Mezhep imamının birbirine benzeyen iki mesele hakkında farklı iki görüşü olursa bu iki meseleyi birbirine kıyas ederek her birinin hükmünü diğerine vermektir. Bu durumda her iki meselenin iki hükmü olur: biri asıl hüküm, diğeri tahrîcle elde edilen hüküm. Bu yolla elde edilen hükmün görüş kaynağı olan fakihe nispet edilmesi hususunda fikir ayrılıkları vardır.
+- **İmamın görüşünün lâzımıyla tahrîc:** Dil ve mantık gereği çıkarılan hükümdür.
+!! Tahrîc yönteminin önemli faydalarından biri, tahrîc yapan fakihin müctehidlerin istinbat ettikleri hükümlerdeki fikir ayrılıklarının gelişigüzel olmadığını, bilâkis farklı ictihad metot ve esaslarından kaynaklandığını anlamasıdır. Fetva verirken bu yöntemler taklitten uzak durmanın en güzel yollarıdır.
+* Tahrîc ehli imamın ictihadlarını, usulünü, illetlerini ve mertebelerini bilmeli, delilleri inceleyebilmeli, örfü ve zamanın şartlarını tanımalıdır.
+* Kıyas yoluyla tahrîcde imam illeti belirtmişse hüküm ona izafe edilir, belirtmemişse edilmez.
+* Nakil ile tahrîc, imamın benzer iki meseledeki farklı görüşlerini birbirine taşımaktır; nispeti tartışmalıdır.
+
+## Tahrîc Örnekleri: İmama Uyanın Namazı
+¶ Hanefî fukahâsından Ebû Zeyd ed-Debûsî (ö. 430/1038) şu kaideyi zikreder: Hanefîlere göre imama uyan kimsenin (muktedî) namazı imamın namazına bağlıdır; muktedînin namazı imamın namazının bozulmasıyla bozulur, onun namazının sahih olmasıyla da sahih olur. İmam Şâfiî'ye göre ise muktedînin namazı sıhhat ve fesad yönünden imamın namazına tâbi değildir. Debûsî bu asıl kuraldan hareketle hükmü tahrîc yoluyla elde edilen şu fer'î meseleleri zikreder:
+| Mesele | Hanefîlere göre | İmam Şâfiî'ye göre
+| Abdestli kimse cünüp veya abdestsiz olduğunu bilmediği imamın arkasında kılarsa | Muktedînin namazı da caiz olmaz | Muktedînin namazı caizdir, imamınki değildir
+| İmam sehiv secdesini unutup selam verirse | Muktedînin secdeye gitmesi gerekmez | Secdeye gitmesi gerekir
+| Muktedî imama uymaktan vazgeçip kalanını tek başına kılarsa | Namazı fasit olur | Fasit olmaz, tek başına tamamlayabilir
+| Öğleyi kılanın ikindiyi kılan imama, bâliğin bâliğ olmayana, farz kılanın nafile kılana uyması | Caiz değildir | Caizdir
+* Debûsî, "muktedînin namazı imamın namazına bağlıdır" Hanefî kaidesinden fer'î meseleleri tahrîc etmiştir; Şâfiî'ye göre bu bağlılık yoktur.
+
+## İftâ Yetkisi ve Mukallidin Durumu
+¶ Tahrîc, yüksek seviyeli bir fıkhî üretim iken, iftâ (fetva vermek) hem müctehidin hem de belirli şartlarda mukallidin icra edebildiği bir faaliyettir. Delili bilmeden iftâ konusu, "mukallidin fetvası" başlığı altında tartışılmıştır.
+### İbnü's-Salâh ve Mukallid Müftî
+¶ Şâfiî fakihi ve hadisçisi İbnü's-Salâh (ö. 643/1245), Edebü'l-müftî ve'l-müsteftî adlı eserinde, asıl olanın müftünün müctehid olması (delilleri bilmesi) olduğunu vurgular. Ancak zamanla müctehidlerin azalmasıyla, fetva görevi mukallidlere kalmıştır. İbnü's-Salâh'a göre:
+- **Hakiki müftü değildir:** Mukallid, delili ve istinbatı bilmediği için hakikatte müftü değildir; ancak iftâ makamını işgal ettiği için mecazen müftü denir.
+- **Nakil ve hikâye:** Mukallidin yaptığı iş "fetva" değil, imamının görüşünü "nakil" ve "hikâye" etmektir. "İmam Şâfiî şöyle dedi" şeklinde fetva verir.
+- **Delil bilmeme ruhsatı:** Mukallid müftünün, naklettiği hükmün delilini (âyet, hadis) bilmesi şart değildir. Şart olan, hükmün mezhep kaynaklarında sahih bir şekilde yer aldığını (naklin sıhhatini) bilmesidir.
+### Şâtıbî'nin Epistemolojik Yaklaşımı
+¶ Mâlikî usûlcüsü Şâtıbî (ö. 790/1388), el-Muvâfakât adlı eserinde, ilim talebesinin mertebelerini analiz ederken delil bilgisinin önemine değinir. Şâtıbî'ye göre:
+- **Mukallid seviyesi:** Henüz ilmin sebeplerini ve hikmetlerini (makâsıd) tam kavrayamamış, meseleleri küllî kaidelerle değil cüz'î olarak bilen bir kimsenin ictihad etmesi caiz değildir.
+- **Karanlıkta yürümek:** Delili ve gerekçeyi bilmeden hüküm üretmeye kalkışmak, "karanlıkta yürümeye" benzer. İctihad ve tahrîc, kalbin tatmin olacağı açık bir beyyine (delil) üzerine kurulu olmalıdır.
+¶ Ancak Şâtıbî de avamın müctehide uymasını (taklid) zorunlu görür ve müctehidin sözünün avam için delil (nass) mesabesinde olduğunu belirtir.
+### Hanefî Usulü ve İbn Âbidîn
+¶ Hanefî mezhebinin son dönem otoritesi İbn Âbidîn (ö. 1252/1836), Reddü'l-muhtâr mukaddimesinde "Resmü'l-müftî" (fetva usulü) kurallarını belirler. İbn Âbidîn'e göre:
+- **Müftâ-bih görüş:** Zamanımızdaki müftülerin çoğu mukalliddir. Bu kişilerin delilleri bilmesi beklenmez, ancak mezhep içindeki "müftâ-bih" (kendisiyle fetva verilen) görüşü bilmeleri şarttır.
+- **Nakil güvenilirliği:** Müftü, zâhirü'r-rivâye gibi muteber kitaplardaki hükümleri, delilini bilmese bile nakledebilir.
+- **Tahrîc yasağı:** Mukallid, delili ve illeti bilmediği için kıyas veya tahrîc yapamaz; sadece mevcut olanı nakleder.
+| Âlim | Mukallid müftî hakkındaki görüşü
+| İbnü's-Salâh (Şâfiî) | Hakikatte müftü değildir, mecazen müftüdür; işi nakil ve hikâyedir; delili bilmesi şart değil, naklin sıhhatini bilmesi şarttır
+| Şâtıbî (Mâlikî) | Cüz'î bilgiyle ictihad edemez; delilsiz hüküm "karanlıkta yürümek"tir; avam için müctehidin sözü nass mesabesindedir
+| İbn Âbidîn (Hanefî) | Müftâ-bih görüşü bilmesi şarttır; muteber kitaplardan delilini bilmeden nakledebilir; kıyas ve tahrîc yapamaz
+* İbnü's-Salâh'a göre mukallid hakikatte müftü değildir; yaptığı iş nakil ve hikâyedir.
+* Şâtıbî delilsiz hüküm üretmeyi "karanlıkta yürümeye" benzetir.
+* İbn Âbidîn'e göre mukallid müftî müftâ-bih görüşü bilmeli; kıyas ve tahrîc yapamaz.
+
+## Ebû Hanîfe'nin "Delilimizi Bilmedikçe" Sözünün Anlamı
+@ لا يصح لأحد أن يفتي بقولنا حتى يعلم من أين قلنا | "Neye dayanarak söylediğimizi bilmedikçe bir kimsenin bizim görüşümüzle fetva vermesi sahih (helal) değildir."
+¶ İmam'ın ve ashabının bu sözü iki manaya gelebilir:
+1. **İlk akla gelen mana:** İmam'ın görüşünü, mesela vitrin vâcipliği gibi bir hükmü öğrendiğinde, İmam'ın delilini bilmeksizin onunla fetva vermenin helal olmamasıdır. Şüphesiz bu, müctehid müftîye mahsustur, salt mukallid için değildir. Bu ihtimal uzaktır, çünkü imamın delilini bilmek zordur.
+2. **Tahrîc ve istinbat manası:** İmam'ın görüşüyle fetvadan kastın, onun usulünden tahrîc ve istinbatta bulunmak olmasıdır; yani imam yaşasaydı koyduğu kuralla ulaşacağı sonucun bu olacağını bilerek fetva vermektir. Bu mana daha uygundur ve mümkündür.
+: Taklit = Başkasının görüşünü onun delilini bilmeden almak.
+¶ Hulâsa: Bu söz mezhepte müctehidin istinbat ve tahrîc yoluyla verdiği fetvalara yorulur. Üçüncü, dördüncü ve beşinci tabakadakilerin bu gruba dahil olduğu açıktır; bunların dışındakiler nakil ile yetinirler. Delilini bilerek fetva vermek ancak mezhepte müctehidin görevidir.
+### Müctehid Müftî ve İctihad Ehliyetinin Şartları
+¶ Müctehid müftî bir konuda fetva verecekse ve mesele kendisinden önce mezhebin imamı tarafından çözüme kavuşturulmuşsa, mezhebin imamının verdiği fetvanın delilini bilmek zorundadır; burada taklidin önüne geçilmek istenmiştir. İbn Âbidîn ictihad ehliyetinin şartlarını şöyle sıralar: Müslüman olmak, âkıl-bâliğ olmak, yüksek anlayış kabiliyetine sahip olmak, Arapça'yı bilmek, ahkâm âyetlerini bilmek, senet ve metin bakımından hadis bilgisine sahip olmak, nâsih-mensûhu bilmek, kıyası bilmek. İbn Âbidîn'e göre bu şartlar, bütün hükümlerde fetva verme yetkisine sahip olan mutlak müctehidin şartlarıdır.
+- **Mezhepte müctehid:** Doğrudan naslardan hüküm istinbat etme salâhiyetine sahip olmakla beraber tâbi olduğu mezhep imamının usûl ve kavâidi üzere hareket eden müctehiddir (Ebû Yûsuf, İmam Muhammed, Züfer, Hasan b. Ziyâd). Bunlar delili muhakkak bilirler ve ona göre fetva verirler.
+- **Meselede müctehid:** İmamlardan bir kavil nakledilmeyen mesele hakkında hüküm verme salâhiyetine sahiptir; imamların dediklerine karşı bir şey diyemez (Hassâf, Tahâvî, Kerhî, Halvânî, Serahsî, Pezdevî, Kādîhân). İctihad edemedikleri konularda tâbi oldukları imamları taklit ederler; ancak müctehidin dayandığı delilin sıhhatini ortaya koymaları kaydıyla bu da bir ictihad sayılır, zira bu gruptakiler mukallit değildir.
+* "Delilimizi bilmedikçe bizim görüşümüzle fetva vermek helal değildir" sözü daha uygun manasıyla, imamın usulünden tahrîc ve istinbatla fetva vermeyi kasteder.
+* Bu söz 3., 4. ve 5. tabakaları kapsar; diğerleri nakille yetinir.
+* İbn Âbidîn'e göre mutlak müctehidin şartları: müslüman, âkıl-bâliğ, yüksek anlayış, Arapça, ahkâm âyetleri, hadis, nâsih-mensûh ve kıyas bilgisi.
+
+## Taklit Yoluyla Fetva Verme
+¶ "Fetva vermek" ifadesinin zımnında bir ictihad ameliyesi vardır: ya ictihad yöntemiyle delilin durumunu bilmek ya da tahrîc yöntemiyle fetva vermek. İctihad ameliyesinin dışında kalan taklittir ki bu bir fetva değil, ancak fetvayı nakilden ibarettir; bunun da belli başlı şartları vardır.
+¶ Mukallit müftînin, tâbi olduğu mezhepteki müctehid imamlar tarafından tercih edilen görüşleri veya onların koydukları tercih kurallarına göre kendi tercih ettiği görüşleri nakil yoluyla fetva vermesi caiz görülmüştür. Taklit metodunda fetvalar bir imamın mezhebine ait görüşlere dayanacağı için naklen fetva veren kişinin şunlardan emin olması önemlidir:
+1. Mezhebin görüşlerini içeren kitabın sağlam yolla geldiğinden.
+2. O görüşün imama ait olduğundan.
+* Taklit yoluyla verilen fetva gerçek fetva değil fetvanın naklidir; nakleden kitabın sağlam yolla geldiğinden ve görüşün imama aidiyetinden emin olmalıdır.
+
+## Her İçtihadı Mutlak Doğru Kabul Etmek
+¶ Zengin fıkıh mirası içinde bulunan bütün kitapların dayanak sorgulamasına ve yöntem eleştirisine tabi tutulmadan mutlak doğru kabul edilip gerektiğinde onlardan herhangi birisiyle fetva verilmesi başka bir sorundur. Bu yaklaşım fıkıh usulü geleneğinde "her müctehid isabet etmiştir" düşüncesine dayanır. Oysa bir içtihada "doğru" kararını vermek bu kadar kolay değildir. Ebû Hanîfe, Şâfiî ve Mâlik başta olmak üzere âlimlerin çoğunluğu, hatta Kâsânî'ye bakılırsa genel olarak Ehl-i sünnet, doğrunun taaddüd etmeyeceği görüşündedir. İçtihat murâd-ı ilâhîyi tespit sadedinde zandan ibarettir ve müctehidlerin hüküm ve fetvalarının çoğu re'y ve içtihat ile elde edilmiştir. Dolayısıyla fıkıh doktrinindeki hükümler ilânihaye doğrulanmış sonuçlar olarak görülmemelidir; içtihatlar bedihî bilgi değil, tahrîye bağlı zannî bilgidir.
+¶ Her bir içtihat kaynak ve yöntemi açısından ayrı ayrı değerlendirmeye tabi tutulmalı, sırf vaktiyle ehlinden sâdır olmuş olması cihetiyle fetvaya ve amele mesnet kılınmamalıdır. Selefin fetvalarını nass telakki edip onları eleştiriden muaf tutmak nasıl yanlışsa, sahiplerini küçümseyip onlara kapıyı bütünüyle kapatmak da o denli yanlıştır. Usul-i fıkıh ilkelerine göre değil de işimizi görmesi esasına göre keyfî bir ayıklama ve seçimle mirasyedi davranışı sergilemek de bir başka yanlıştır.
+?? Görüş: Karâfî ve Şâtıbî bu konuda neye dikkat çeker? | Açıklama: Karâfî'ye göre kitaplarda yazılı olanlar karşısında donup kalmak dinî anlayışta bir sapma ve selefin maksatları konusunda bir bilgisizliktir; müctehidlerden sâdır olan her fetvaya uymak caiz değildir, her mezhepte iyice araştırıldığında o mezhep imamının taklit edilmesinin caiz olmadığı meseleler vardır. Şâtıbî de ulemanın fıkıh açısından sahih olsa da onlarla fetva vermenin caiz olmadığı farazî meseleler kurguladığını tespit eder.
+* Âlimlerin çoğuna göre doğru taaddüt etmez; içtihatlar zannî bilgidir ve her biri kaynak ve yöntemi açısından değerlendirilmelidir.
+* Selefin fetvalarını nass gibi görmek de, onları küçümsemek de, keyfî seçim yapmak da yanlıştır.
+
+## Sonuç ve Değerlendirme
+| Konu | Hüküm
+| Tahrîc için imkânsızlık | Delil ve gerekçe (illet) bilgisi tahrîc metodunun varlık sebebidir; illeti ve delili bilmeyen bir kimsenin tahrîc yapması usûlen ve aklen mümkün değildir; bu yetki sadece mezhep usulüne vâkıf fakihlere aittir
+| İftâ için meşruiyet (şartlı) | Mukallid bir âlimin, delilini bilmese dahi, mezhebinin güvenilir kaynaklarında yer alan ve tercih edildiği belirtilen görüşleri halka aktarması bir "nakil faaliyeti" olarak caiz görülmüştür
+| İllet bilgisinin önemi | Fetva veren kişi mukallid olsa bile hükmün dayandığı illeti bilmemesi yanlış kıyaslara ve hükmün hatalı tatbikine (özellikle değişen şartlarda) yol açabilir; bu nedenle İbn Âbidîn gibi âlimler müftünün en azından hükmün gerekçesine ve örfî dayanağına vâkıf olmasını tavsiye etmişlerdir
+* Delilsiz tahrîc imkânsız, delilsiz iftâ nakil olarak şartlı caizdir; müftünün yine de hükmün illetine ve örfî dayanağına vâkıf olması tavsiye edilir.

@@ -1,0 +1,92 @@
+# Fetvada Kazâî ve Diyânî Ayrımı
+> Kazâî ve diyânî hüküm kavramları; fetva ile kazâ arasındaki temel farklar; ayrımın dayanağı olan hadis ve ahkâmı; ayrımı ortaya çıkaran esaslar; borç ve talak örnekleri.
+
+## Giriş
+¶ İslâm hukuku, insanın sadece dış dünyadaki eylemlerini düzenleyen kuru kurallar bütünü değildir; aksine o, bireyin vicdanını, yaratıcısı ile olan ilişkisini ve toplumsal adalet dengesini bir arada gözeten çok yönlü bir yapıya sahiptir. Bu yapının anlaşılmasında en temel ayrım noktalarından biri "kazâî" ve "diyânî" hüküm ayrımıdır. Bu konuda karşımıza çıkan temel kavramlar "fetva" ve "kazâ"dır.
+: Fetva = Sözlükte "bir olayın hükmünü açıklayan kuvvetli cevap"; fıkıh terimi olarak "dinî-hukukî bir meselenin şer'î hükmünü açıklayan cevap".
+: Kazâ = Mahkemede hâkimin (kadının) izlediği yargılama usulü ve bunun sonucu olarak belirli usullere göre verdiği, tarafları bağlayan yargı kararı.
+¶ Bu ayrım, bir müslümanın "mahkemede haklı çıkması" ile "Allah katında haklı olması" arasındaki ince çizgiyi belirlemesi açısından hayatî öneme sahiptir.
+¶ Hüküm kelimesi "şer'î bir meselenin açıklanması", "bir davanın bağlandığı karar" ve "Şâriin mükelleften uymasını istediği emir ve yasaklar" şeklinde farklı manalarda kullanılır.
+* Kazâî–diyânî ayrımı, mahkemede haklı çıkmak ile Allah katında haklı olmak arasındaki çizgiyi belirler.
+
+## Kazâî ve Diyânî Hüküm Kavramları
+¶ İslâm fıkhı, sadece devletin olduğu yerde değil, müslümanların yaşadığı her yerde varlığını sürdüren zengin bir hukuk sistemidir. İslâm hukukunun bu zenginliği ve her ortamda yaşanabilir olması, onun "diyânî" ve "kazâî" ayrımına sahip olmasına borçludur.
+¶ Şâriin işlenmesini veya terk edilmesini istediği şer'î bir hükmün iki karşılığı vardır: uyulması durumunda mükâfat, ihlal edilmesi halinde ise ceza. Mükâfat ve ceza dünyevî veya uhrevî olmak üzere iki kısma ayrılır. Verilecek hükümde uhrevî karşılık yer alırsa buna "diyânî hüküm", dünyevî karşılık yer alırsa "kazâî hüküm" denir.
+: Diyânî hüküm = Uhrevî sonuçlar ihtiva eden hüküm; meselenin Allah ile kul arasındaki gerçek yönü (diyâneten). Hırsızın cehenneme atılması gibi.
+: Kazâî hüküm = Dünyevî sonuçlar ihtiva eden hüküm; devlet otoritesini temsil eden hâkimin dış dünyaya yansıyan delillere dayanarak verdiği karar (kazâen). Hırsızın elinin kesilmesi gibi.
+~ Farz olan bir namazı kılana âhirette verilecek sevabı, terk edenin karşılaşacağı cezayı belirten hüküm "diyânî"; namazı terk edene dünyada hâkimin vereceği cezayı bildiren hüküm ise "kazâî" hükümdür.
+### Diyânî Hüküm (Diyâneten)
+¶ Diyânî hükümde esas olan "işin hakikati" ve "kişinin vicdanı"dır. Bir müftü fetva verirken, kişinin beyanına ve işin iç yüzüne bakar. Fetva, sivil bir işlemdir ve insanların vicdanî sorumluluklarına hitap eder. Müftü, şeklî ispat şartlarından ziyade, soruyu soranın dürüstlüğüne ve Allah katındaki duruma göre hüküm verir. Örneğin bir kişi borcunu ödediğini iddia ediyor ancak ispatlayamıyorsa, mahkeme (kazâ) onu borçlu sayabilir; ancak kişi gerçekten ödediyse, "diyâneten" yani Allah katında borçsuz kabul edilir.
+### Kazâî Hüküm (Kazâen)
+¶ Kazâ bağlayıcı nitelik taşır ve devlet gücüyle icra edilir. Hâkim, kalpleri veya gizli gerçekleri bilemeyeceği için, huzuruna gelen "zâhirî" (görünür) delillere (şahit, senet, ikrar) göre hüküm vermek zorundadır. Kazâî hükümde ispat ön plandadır; hâkim şahit ve ikrara bakar, vicdanî yönü ikinci planda tutmak zorunda kalabilir.
+### Kazâî ve Diyânî Hükmün Birbirine Göre Durumu
+| Durum | Örnek
+| Kazâen olumlu, diyâneten olumsuz | Bir ibadet zâhirî şartları yerine getirildiği için dünyevî hüküm itibariyle sahih olduğu halde bâtınî yönüyle geçersiz olabilir
+| Kazâen olumsuz, diyâneten olumlu | Zâhirî delillere göre suçlu olduğu tespit edilen bir kişi kazâen tazmine mahkûm edildiği halde uhrevî hüküm itibarıyla suçsuz olabilir; çünkü hâkim zâhirî delillere göre hüküm vermekle mükelleftir, Allah ise işin içyüzünü bildiği için hükmünü buna göre verir
+| Paralel | Bir kişiyi sebepsiz olarak kasten öldürene zâhirî şartlar tamam olduğunda kısas uygulandığı gibi bu kişi âhirette de cezalandırılabilir
+* Diyânî hüküm uhrevî, kazâî hüküm dünyevî sonuç doğurur; hırsızın cehenneme atılması diyânî, elinin kesilmesi kazâîdir.
+* Müftî işin hakikatine ve vicdana, hâkim zâhirî delillere (şahit, senet, ikrar) bakar.
+* Kazâî ve diyânî hükümler bazen paraleldir, bazen birbirinden farklıdır.
+
+## Fetva ile Kazâ Arasındaki Temel Farklar
+¶ Gerek müftü gerekse yargılama ve hüküm vermekle görevlendirilen kadı Kur'an ve Sünnet'in hükümlerine bağlı olup bu çerçevede hüküm vermekle birlikte kazâ ile fetva arasında bazı temel farklar bulunmaktadır:
+### 1. Bağlayıcılık
+¶ İftâ şer'î hükmü açıklamak ve haber vermekten ibarettir. Fetva istişârî mahiyette bir hüküm olduğu için müftü kendisinden fetva alıp bununla amel etmeyen müsteftîyi amel etmeye zorlayamaz; fetvanın hukukî bir zorlayıcılığı yoktur, bağlayıcılığı "dinî ve vicdanî"dir. Kazâ da şer'î hükmü haber verip açıklamakla birlikte bağlayıcı nitelik taşır; taraflar kadının verdiği hükmü yerine getirmekle yükümlüdürler, aksi halde hüküm devlet gücüyle icra edilir. Buna bağlı olarak bir müctehidin, başka bir müctehidden kendi ictihadına aykırı olarak çıkan fetva ile amel etmesi câiz değildir; fakat kendi ictihadına aykırı da olsa kadı tarafından hakkında çıkarılan hükme uymak mecburiyetindedir.
+### 2. Genel veya Özel Nitelikli Oluşu
+¶ Müftünün fetvası bir bakıma, Kitap ve Sünnet'te yer alan dinî hükmün açıklanması ve kapsamının belirlenmesi demektir. Bundan dolayı fetva mahiyetindeki cevaplar hem soranı hem de başkalarını ilgilendiren genel bir hüküm mahiyetindedir; fetva bazen genel ve küllî olabilir, yani verilen bir cevap herkes için geçerli bir kural niteliği taşıyabilir. Hâkimin verdiği hüküm ise küllî mahiyette olmayıp ferdîdir; sadece o davanın taraflarını bağlar, başkası için emsal teşkil etse de doğrudan bağlayıcı olmaz, başkaları kadının izni olmadıkça bu hükümden istifade edemez.
+~ Hz. Peygamber'in "Deniz suyu ile abdest almak câiz midir?" sorusuna verdiği "Suyu temizdir, ölüsü de (balıkları) helâldir" (Ebû Dâvûd, "Tahâret", 41) şeklindeki cevap soruyu soranı ne kadar ilgilendiriyorsa diğer mükellefleri de o kadar ilgilendirir; başka bir kişinin aynı şeyi tekrar sormasına artık gerek yoktur.
+~ Kadın sahâbîlerden Hind, kocası Ebû Süfyân'ın cimriliği yüzünden kendisi ve çocukları için yeterince harcama yapmadığından yakınmış, Hz. Peygamber de ona kocasının malından örfe göre kendilerine yetecek kadar alabileceğini söylemiştir (Buhârî, "Büyû'", 95; Müslim, "Akdıye", 4). Bu izni fetva sayan fakihlere göre kocası tarafından normal geçimi sağlanmayan bir kadın isterse bu fetvadan faydalanabilir. Bunu kazâî bir hüküm kabul eden fakihlere göre ise bir kadının kocasının malından harcama yapabilmesi hâkimden kendisi için alacağı özel hükme bağlıdır (Karâfî, el-İhkâm).
+### 3. Kapsam
+¶ Fetva, şer'î hüküm ve meselelerin tamamını kapsadığından yargılamayla ilgili konularda olduğu gibi ibadette ve benzeri dinî hususlarda da câridir; İslâm'ın tüm alanlarını (inanç, ibadet, ahlak ve hukuk) kapsar. Kazâ ise yalnız yargılama ve kanunlaştırma konusu olabilen ve insanlar arasındaki anlaşmazlıkları (muamelât, ukūbât) çözen hadiselerde cereyan eder. İbadetlerin kişinin özel hayatına, irade ve sorumluluğuna ait kısımları yargılama konusu olamaz ve bunlar kazâî anlamda hüküm altına alınamaz. Meselâ kadı "Bu namaz sahihtir, şu namaz bâtıldır" diye hüküm veremez; bir namazın huşu içinde kılınıp kılınmadığı mahkemenin konusu olamazken fetvanın konusu olabilir.
+### 4. Devlet Otoritesi
+¶ Kazâ aslında devletin hakkı olup kadı devlet otoritesi adına hükmeder. Bu sebeple kendisine kazâ görevi tevdi edilmeyen bir kişi müctehid olsa bile hüküm veremez. İftâ ise ilmî bir yetenek konusu olup bu yeteneğe sahip bulunan kadın, erkek, hür veya köle her müslüman fetva verebilir. Ancak iftâ konusunda da birtakım düzenlemeler yapılabilir ve resmî müftüler tayin edilebilir.
+### 5. Dinî veya Kazâî Olması (Delil Yapısı)
+¶ Müftünün fetvası meselenin dinî yönünü (vicdanî tarafını), hâkimin hükmü ise kazâî yönünü ilgilendirir. Birincisi dinî-ilmî, ikincisi hukukî sonuçlar doğurur. Bu bakımdan müftü fetva verirken sadece Kur'an ve Sünnet gibi delillere, hâkim ise hem bu delillere hem de şahitlik, ikrar gibi hüccetlere bağlıdır. Kazâen verilen hükümlerde "zâhirî deliller" (şahitlik, yemin, belge) esastır; hâkim, bir kişi haksız olsa bile delilleri sağlamsa onun lehine hüküm verebilir. Diyâneten fetvada ise müftü işin hakikatine göre cevap verir.
+~ Bir kimse müftüye gidip bir kişiden aldığı borcu ödediğini ifade ederek bu borçtan kurtulup kurtulmadığını sorsa müftü ona borçtan kurtulduğunu söyler. Aynı şahıs kadıya başvursa kadı kendisinden ödediğine dair delil veya şahit ister; eğer bunları sağlayamazsa kendi ikrarıyla borçlu olduğunu göz önünde tutarak borcunu ödemesini ister ve gerekirse onu ödemeye zorlar.
+| Fark | Fetva (iftâ) | Kazâ
+| Bağlayıcılık | İstişârîdir, bağlayıcılığı dinî ve vicdanîdir | Bağlayıcıdır, devlet gücüyle icra edilir
+| Genellik | Genel ve küllîdir, herkesi ilgilendirir | Ferdîdir, yalnız davanın taraflarını bağlar
+| Kapsam | Şer'î hükümlerin tamamını (ibadet dahil) kapsar | Yalnız yargılama ve kanunlaştırma konusu olabilen hadiseleri kapsar
+| Yetki | İlmî bir yetenektir; ehil her müslüman verebilir | Devletin hakkıdır; görev verilmeyen müctehid hüküm veremez
+| Yönü ve delili | Meselenin dinî (vicdanî) yönüdür; Kur'an ve Sünnet gibi delillere bağlıdır | Meselenin hukukî yönüdür; ayrıca şahitlik, ikrar gibi hüccetlere bağlıdır
+* Müctehid başka müctehidin fetvasıyla amel etmez ama kendi ictihadına aykırı da olsa kadının hükmüne uymak zorundadır.
+* Deniz suyu hadisi fetvanın genelliğine örnektir; Hind hadisi fetva sayılırsa herkes, kazâ sayılırsa yalnız hâkimden izin alan faydalanır.
+* Kadı "bu namaz sahihtir, şu bâtıldır" diye hüküm veremez.
+* Kazâ devletin hakkıdır; iftâ kadın, erkek, hür veya köle her ehil müslümanın yapabileceği ilmî bir yetenektir.
+
+## Ayrımın Dayanağı
+¶ Diyânî–kazâî ayrımı şu hadis-i şerife dayanır:
+?? Hadis: "Siz bana gelip dava açıyorsunuz. Ben de bir beşerim. Belki sizin bazınız bazınızdan daha düzgün ve beliğ bir şekilde ifadede bulunabilir. Ben de işittiğime göre hüküm veririm. Şunu iyi bilin ki zâhir delillere istinaden kime hakkı olmadığı halde kardeşinin hakkını vermiş olursam, o bunu almasın. Zira bu durumda ona cehennemden bir ateş parçası vermiş olurum." | Açıklama: Bir kimse haksız olduğu halde güzel konuşarak veya delil sunarak hâkimi yanıltıp kardeşinin hakkını alırsa, aslında "ateşten bir parça" almış olur. Bu hadis, kazâî hükmün her zaman diyânî hakikati yansıtmayabileceğini en güzel şekilde ifade eder.
+### Hadisin Ahkâmı
+1. Hâkim zâhire göre hüküm vermek zorundadır.
+2. Kazâî hüküm helali haram, haramı helal kılmaz.
+3. Diyâneten geçersiz olsa dahi kazâî hüküm geçerlidir.
+4. Haksız olan, işin iç yüzünü biliyorsa itiraf etmeli ve kazâî hükme göre hareket etmemelidir.
+* Ayrımın dayanağı "Ben de bir beşerim... ona cehennemden bir ateş parçası vermiş olurum" hadisidir.
+* Kazâî hüküm helali haram, haramı helal kılmaz; haksız olan kazâî hükümle aldığını almamalıdır.
+
+## Diyânî–Kazâî Hüküm Ayrımını Ortaya Çıkaran Esaslar
+1. **Fiillerin murakabesi esası:** Beşerî hukukta fiiller sadece beşer tarafından murakabe edilirken İslâm'da hem beşer hem de her şeyi en iyi şekilde bilen Allah tarafından murakabe edilir. Beşerin murakabesinden kaçılsa da O'ndan kaçılamaz. Bu inanç nedeniyle İslâm diyarında suç oranı diğerlerine nazaran çok düşüktür.
+2. **Fiillerin zâhir–bâtın olarak ayrımı:** İşin iç yüzü ile dış yüzü farklı olabilir. Kadı görünüşe göre karar verecek ve dünyada bu yürürlüğe girecektir. Ancak bu diyânî hükmü değiştirmez; her şeyin asıl hükmü âhirette diyânî olan hükme göre verilecektir.
+3. **Allah hakkı–kul hakkı ayrımı:** Genel olarak kul hakkının ihlalinde kazâî, Allah hakkının ihlalinde ise diyânî hüküm söz konusudur. Esasında her kul hakkı ihlali bir haram işlendiği için Allah'ın hakkının da ihlalidir; her Allah hakkı ihlali de ibadetlerin toplumsal faydaları olduğu için bir anlamda kul hakkı ihlalidir. Dolayısıyla kişi kul hakkı ihlalinde dünyada, Allah hakkı ihlalinde ise âhirette cezalandırılacaktır.
+4. **Hukukî müeyyide esası:** Kimi hakların hukukî müeyyidesi olur, kimininse olmaz. Diyânî hak, kişinin mahkemede ispat edemediği ve âhirete kalan haktır. Kazâî hak ise mahkemede ispatlanan ve lehine hüküm verilen haktır. Yine kaydedilmeyen nikâh kazâen olmasa da diyâneten hak doğurur; mehir ve nafaka sorumluluğu doğurur.
+5. **Hakkın istîfâsı (yerine getirilmesi) esası:** Allah hakkının istîfâsı ibadetlerin gereğince edası ve haramlardan gereğince kaçınılması ile olur; aksi halde kamu otoritesi mesela zekâtını ödemeyene ödettirir, haramdan kaçınmayana kazâî cezalar verir, Allah da âhirette diyânî cezalar verir. Kul hakkının istîfâsında ise devlet kulun hakkının takipçisidir; ancak bazı durumlarda ihkāk-ı hak da söz konusu olabilir: Gâsıp malı sahibine vermez ve mal bi-aynihî elinde olursa hak sahibi ittifakla gidip alabilir. Mal bi-aynihî elinde bulunmuyor ve onunla aynı cins bir mal varsa ihkāk-ı hak ile alabilir; farklı cins ise mahkemeye başvurur.
+: İhkāk-ı hak = Hak sahibinin, mahkemeye gitmeksizin hakkını kendi eliyle alması.
+* Ayrımı ortaya çıkaran beş esas: fiillerin murakabesi, zâhir–bâtın ayrımı, Allah hakkı–kul hakkı ayrımı, hukukî müeyyide, hakkın istîfâsı.
+* Diyânî hak mahkemede ispat edilemeyip âhirete kalan, kazâî hak mahkemede ispatlanan haktır; kaydedilmeyen nikâh diyâneten mehir ve nafaka doğurur.
+* Gasbedilen mal aynen elinde ise hak sahibi ittifakla alabilir; aynı cinsten mal varsa ihkāk-ı hak ile alabilir, farklı cinsten ise mahkemeye başvurur.
+
+## Konunun Anlaşılması İçin Örnekler
+### Örnek 1: Borç ve İspat Meselesi
+~ Bir kişi (Ahmet), arkadaşından (Mehmet) borç almış ve bunu ödemiş olsun. Ancak elinde ödediğine dair bir belge veya şahit bulunmasın. Mehmet kötü niyetle mahkemeye başvurup "Ahmet bana borcunu ödemedi" derse ve elindeki senedi gösterirse, hâkim "kazâî" olarak Ahmet'in borcu tekrar ödemesine hükmeder; çünkü hâkim zâhirî delile (senede) bakar. Ancak "diyânî" açıdan, yani Allah katında Ahmet borcunu ödemiştir ve Mehmet'in aldığı bu ikinci para ona haramdır.
+¶ "Müftü işin dinî / vicdanî yönüne, hâkim ise hukukî / şeklî yönüne bakar" ilkesi burada devreye girer.
+### Örnek 2: Talak (Boşanma) Meselesi
+¶ Boşanma konularında da bu ayrım çok belirgindir. Mahkeme kararı olmadan yapılan bazı işlemler hukukî sonuç doğurmayabilir.
+~ Bir erkek eşini şaka yoluyla veya baskı altında (bazı mezheplere göre değişmekle birlikte) boşasa, mahkeme bu durumu tespit edemeyebilir. Eğer kişi mahkemede "ben boşamadım" derse ve şahit yoksa, hâkim evliliğin devamına karar verir (kazâî hüküm). Fakat kişi iç dünyasında ve Allah katında eşini boşamışsa, o evlilik "diyâneten" bitmiş olabilir ve karı-koca hayatı yaşamaları haram sayılabilir.
+¶ Müftü ispat istemeden insanların vicdanına ve beyanına göre hüküm verir, hâkim ise ispata dayanır.
+* Borcunu ödeyip ispatlayamayan kişi kazâen yeniden öder, ama diyâneten borçsuzdur; alacaklının aldığı ikinci para ona haramdır.
+* Eşini boşadığı halde mahkemede inkâr eden ve şahidi olmayan kişinin evliliği kazâen devam eder, diyâneten bitmiş olabilir.
+
+## Sonuç
+¶ Fetvada kazâî ve diyânî ayrımı, İslâm hukukunun sadece bir devlet kanunu değil, aynı zamanda bir vicdan eğitimi olduğunu göstermektedir. "Kazâ" toplumsal düzeni ve adaleti "zâhirî" delillerle sağlarken, "fetva" ve "diyânî hüküm" bireyin Allah ile olan samimiyetini ve iç dünyasındaki adaleti sağlar. Bir müslüman için asıl olan, mahkemede kazanılan davadan ziyade, vicdanen ve diyâneten aklanmış olmaktır. Zira kazâî hüküm dünyevî bir çözüm sunarken, diyânî hüküm uhrevî kurtuluşu esas alır.
+* Kazâ toplumsal düzeni zâhirî delillerle, fetva ve diyânî hüküm bireyin iç adaletini sağlar; müslüman için asıl olan diyâneten aklanmaktır.

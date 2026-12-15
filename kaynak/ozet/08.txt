@@ -1,0 +1,36 @@
+# Alâmâtü'l-İftâ ve Tercih Hiyerarşisi
+> Haftalık özet: görüşlerin tercihinde belirleyici ilkeler, kitapların tercih yöntemi, tashih lafızları ve tashih edilmiş görüşlerin tercih hiyerarşisi.
+## Görüşlerin Tercihinde Belirleyici Olan İlkeler
+- İbadet konularında Ebû Hanîfe'nin görüşü tercih edilir. Muhalif bir görüş olmadığı sürece alimler ibadet konularında mutlak olarak fetvayı onun görüşüne göre verdiler. Nitekim bu tümevarım ile sabittir.
+- Yargılama ile ilgili konularda, tecrübesinin fazlalığından dolayı Ebû Yûsuf'un görüşü tercih edilir.
+- Zevi'l-erhâmın mirası konusunda İmam Muhammed'in görüşü tercih edilir. Yani zevi'l-erhamın mirasçı olduğu meselelerin tamamında, İmam Ebu Hanife'den nakledilen iki rivayetten en meşhuru olan [İmam Muhammed'in] görüşü ile fetva verilir.
+- İstihsana dayanan görüş kıyasa dayanan görüşe tercih edilir.
+- Öncelikli olarak zâhirü'r-rivâye olan görüş tercih edilir. Mukallid kadının, zahiru'l-mezheb dışındaki ile hüküm vermesi caiz değildir. Onlar açıkça "Fetva buna göredir" diye belirtmedikçe şaz rivayetle hüküm veremez.
+- Delile uygun bir rivayet bulunduğunda delil terk edilmez; delile uygun görüş tercih edilir.
+- Zayıf bile olsa, müslümandan küfrü kaldıran görüş tercih edilir.
+- Müctehidin görüşlerinden en son benimsediği tercih edilir.
+- Metinlerde yer alan görüşler şerhlerde yer alan görüşlere, şerhlerde yer alan görüşler de fetâvâda yer alan görüşlere tercih edilir. Metinlerden kasıt el-Bidaye, Muhtasaru'l-Kudûrî, el-Muhtar, en-Nukaye, el-Vikaye, el-Kenz ve el-Mülteka gibi muteber metinlerdir.
+## Bazı Fıkıh Kitaplarının Tercih Edilen Görüşleri Belirtme Yöntemi
+¶ İmam Kadihan'ın Fetavâ'sında, görüşlerden ilki üstünlük açısından diğerlerine göre ayrıcalığa sahiptir.
+¶ Mülteka'l-ebhur sahibi de güvenilir görüşü öne almayı benimsemiştir.
+¶ Bu ikisi dışındaki, el-Hidaye ve şerhleri, el-Kenz şerhleri, Nesefî'nin el-Kafi adlı eseri, el-Bedâi' ve benzer mebsut kitapları gibi görüşleri delillerle beraber zikreden kitaplarda, görüşlerin aktarılmasında şu usul takip edilir: Onlar İmam'ın görüşünü sona bırakırlar. Sonra her görüşün delilini zikrederler, sonra İmam'ın delilini onun dışındakilerin istidlaline cevabı içerecek şekilde zikrederler. Onlar açıkça başka bir tercihi belirlemedikçe bu, onun tercihidir.
+## Tashih Lafızları ve Görüşlerin Tercihine Etkileri (Alâmâtü'l-Fetvâ)
+¶ Fetva alametleri şunlardır: aleyhi'l-fetva, bihi yüfta, bihi ne'huz, aleyhi'l-i'timad, aleyhi amelü'l-yevm, aleyhi amelü'l-ümmet, huve's-sahih, huve'l-esah, huve'l-ezhar, huve'l-muhtaru fi zamanina, fetva meşayıhina, huve'l- eşbeh, huvel-evceh
+¶ Bu lafızlardan bazısı diğer bazısından üstündür. El-Fetva lafzı es-sahih, el-eşbeh ve benzerlerinden daha üstündür. Bihi yüfta lafzı el-fetva aleyhi lafzından, el-esah lafzı es-sahih lafzından, el-ahvat lafzı el-ihtiyat lafzından daha üstündür.
+¶ Meşayıhtan öğrendiğimize göre, iki muteber İmam tashihte tearuz ettiğinde biri "es-Sahih budur" diğeri "el-Esah budur" derse, "es-sahih" diyenin görüşünü almak "el-esah" diyenin görüşünü almaktan evladır. Çünkü es-sahihin karşıtı fâsittir. el-Esahhın karşıtı ise es-sahihtir. "el-Esah" diyenin sözü, sahih olma noktasında "es-sahih" diyenin sözüyle muvafıktır. Ancak "es-sahih" diyene göre diğer hüküm fasittir. Sahihliği konusunda ikisinin ittifak ettiğini almak birine göre fasit olanı almaktan evladır.
+!! Cumhur nezdinde meşhur olan el-esahhın es-sahihten üstün olmasıdır.
+¶ Bütün bunlardan anlaşılan şudur: İki rivayetten her biri tek bir lafızla tashih edildiğinde, mesela iki rivayetten her biri huve's-sahih veya el-esah veya bihi yüfta lafzıyla zikredildiğinde müfti muhayyerdir.
+## Tashih Edilmiş Görüşlerin Tercih Hiyerarşisi
+¶ Görüşlerden birinde bulunan tashih alametlerinin ve bazı tashih lafızlarının diğer bazılarından kuvvetli olduğunu zikrettik. Öyle ki bunun faydası iki görüş tashih edilirken ortaya çıkan tearuz esnasında açığa çıkar. Bu konuyu daha önce ele alınmayan bir güzellikte açıkladım. Bundan dolayı onların "Bir meselede tashih edilmiş iki görüş olduğunda müfti muhayyerdir" sözü mutlak manada değildir. Bilakis bu, görüşlerden birinde, tashihten önce veya sonra tercih ettirici bir sebep bulunmadığında söz konusudur.
+### Tercih Ettirici Sebepler
+1. tashihlerden birinin es-sahih lafzıyla, diğerinin el-esah lafzıyla yapılmasıdır. Bu durumda, yukarıda belirtildiği gibi, meşhur olan görüş el-esahhı es-sahihe tercih etmektir.
+2. [Görüşlerden] birinin fetva lafzıyla diğerinin fetva lafzı dışında bir lafızla gelmesidir. Nitekim bunun da açıklaması daha önce geçmişti.
+3. Tashih edilmiş iki görüşten birinin metinlerde, diğerinin metinler dışında bir yerde olması. Çünkü iki görüşten biri için tashih bulunmadığında, içerikleri mezhebi nakil olduğundan dolayı metinlerde olan öncellenir.
+4. Görüşlerden birinin İmam- Azam'ın görüşü, diğerinin ashabından birinin görüşü olması. Çünkü iki görüşten biri için tercih bulunmadığında İmam'ın görüşü öncelenir.
+5. Görüşlerden biri zahiru'r-rivaye olduğunda diğerine öncelenir.
+6. Tashih edilmiş görüşlerden birinin, ileri gelen meşayıhın görüşü olması.
+7. Görüşlerden birinin istihsana, diğerinin kıyasa dayanıyor olması.
+8. Görüşlerden birinin vakıf için faydalı olması
+9. Görüşlerden birinin o çağdakiler için daha uygun olması. Onların örfüne uygun olan veya onlara kolay gelen, güven duyulma açısından daha üstündür.
+10. Görüşlerden birinin delilinin daha açık ve daha zahir olması.
+¶ Bütün bunlar, tashihler çatıştığında söz konusudur. Çünkü görüşlerden her biri, sıhhat açısından diğeriyle eşittir. Görüşlerden biri diğerine göre daha kuvvetli ise onunla amel etmek, diğerine oranla daha evladır. Aynı şekilde, görüşlerden biri tashih ile açıklığa kavuşturulmamışsa, kendisinde; metinlerde bulunması, İmam'ın görüşü olması veya zahiru'r-rivaye olması vb. gibi tercih ettirici sebeplerden biri bulunan görüş öncelenir.
